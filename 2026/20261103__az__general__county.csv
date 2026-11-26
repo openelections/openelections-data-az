@@ -1,0 +1,1137 @@
+county,office,district,party,candidate,votes
+Apache,Registered Voters,,,,53295
+Cochise,Registered Voters,,,,82634
+Coconino,Registered Voters,,,,88175
+Gila,Registered Voters,,,,34245
+Graham,Registered Voters,,,,20623
+Greenlee,Registered Voters,,,,4611
+La Paz,Registered Voters,,,,11338
+Maricopa,Registered Voters,,,,2589827
+Mohave,Registered Voters,,,,146942
+Navajo,Registered Voters,,,,73154
+Pima,Registered Voters,,,,657885
+Pinal,Registered Voters,,,,291682
+Santa Cruz,Registered Voters,,,,32952
+Yavapai,Registered Voters,,,,175542
+Yuma,Registered Voters,,,,111922
+Apache,Ballots Cast,,,,27341
+Cochise,Ballots Cast,,,,46817
+Coconino,Ballots Cast,,,,56141
+Gila,Ballots Cast,,,,21130
+Graham,Ballots Cast,,,,10525
+Greenlee,Ballots Cast,,,,2088
+La Paz,Ballots Cast,,,,5343
+Maricopa,Ballots Cast,,,,1559706
+Mohave,Ballots Cast,,,,79836
+Navajo,Ballots Cast,,,,40455
+Pima,Ballots Cast,,,,413270
+Pinal,Ballots Cast,,,,161571
+Santa Cruz,Ballots Cast,,,,14238
+Yavapai,Ballots Cast,,,,121818
+Yuma,Ballots Cast,,,,48636
+Maricopa,U.S. House,1,REP,"Thomas ""Jay"" Feely IV",161118
+Maricopa,U.S. House,1,DEM,Amish Shah,185813
+Maricopa,U.S. House,1,LIB,Monica Alponte,7700
+Maricopa,U.S. House,1,IND,Dev Gupta,14
+Maricopa,U.S. House,1,NON,Gage Dylan Thunder,15
+Apache,U.S. House,2,REP,Eli Crane,7246
+Coconino,U.S. House,2,REP,Eli Crane,16530
+Gila,U.S. House,2,REP,Eli Crane,13225
+Graham,U.S. House,2,REP,Eli Crane,54
+Maricopa,U.S. House,2,REP,Eli Crane,43
+Mohave,U.S. House,2,REP,Eli Crane,62
+Navajo,U.S. House,2,REP,Eli Crane,19862
+Pinal,U.S. House,2,REP,Eli Crane,32149
+Yavapai,U.S. House,2,REP,Eli Crane,74359
+Apache,U.S. House,2,DEM,Jonathan Nez,19399
+Coconino,U.S. House,2,DEM,Jonathan Nez,37982
+Gila,U.S. House,2,DEM,Jonathan Nez,7185
+Graham,U.S. House,2,DEM,Jonathan Nez,664
+Maricopa,U.S. House,2,DEM,Jonathan Nez,353
+Mohave,U.S. House,2,DEM,Jonathan Nez,178
+Navajo,U.S. House,2,DEM,Jonathan Nez,19350
+Pinal,U.S. House,2,DEM,Jonathan Nez,30957
+Yavapai,U.S. House,2,DEM,Jonathan Nez,44016
+Apache,U.S. House,2,LIB,Curtis Goodwin,367
+Coconino,U.S. House,2,LIB,Curtis Goodwin,1028
+Gila,U.S. House,2,LIB,Curtis Goodwin,419
+Graham,U.S. House,2,LIB,Curtis Goodwin,13
+Maricopa,U.S. House,2,LIB,Curtis Goodwin,36
+Mohave,U.S. House,2,LIB,Curtis Goodwin,16
+Navajo,U.S. House,2,LIB,Curtis Goodwin,785
+Pinal,U.S. House,2,LIB,Curtis Goodwin,1346
+Yavapai,U.S. House,2,LIB,Curtis Goodwin,2032
+Maricopa,U.S. House,3,DEM,Yassamin Ansari,130716
+Maricopa,U.S. House,3,GRN,David Redkey,7782
+Maricopa,U.S. House,3,NOL,Alan Aversa,9068
+Maricopa,U.S. House,3,REP,Jacob Parkman,2020
+Maricopa,U.S. House,4,REP,Zuhdi Jasser,89811
+Maricopa,U.S. House,4,DEM,Greg Stanton,159251
+Maricopa,U.S. House,4,NOL,Tisha Benoit,5986
+Maricopa,U.S. House,4,NOL,Steven Sanders,70
+Maricopa,U.S. House,5,REP,Mark Lamb,133022
+Pinal,U.S. House,5,REP,Mark Lamb,34947
+Maricopa,U.S. House,5,DEM,Elizabeth Lee,131645
+Pinal,U.S. House,5,DEM,Elizabeth Lee,25391
+Cochise,U.S. House,6,REP,Juan Ciscomani,23229
+Graham,U.S. House,6,REP,Juan Ciscomani,6921
+Greenlee,U.S. House,6,REP,Juan Ciscomani,1181
+Pima,U.S. House,6,REP,Juan Ciscomani,113071
+Pinal,U.S. House,6,REP,Juan Ciscomani,16570
+Cochise,U.S. House,6,DEM,JoAnna Mendoza,13437
+Graham,U.S. House,6,DEM,JoAnna Mendoza,2483
+Greenlee,U.S. House,6,DEM,JoAnna Mendoza,824
+Pima,U.S. House,6,DEM,JoAnna Mendoza,157580
+Pinal,U.S. House,6,DEM,JoAnna Mendoza,15734
+Cochise,U.S. House,6,LIB,Jereme Lance Peters,711
+Graham,U.S. House,6,LIB,Jereme Lance Peters,168
+Greenlee,U.S. House,6,LIB,Jereme Lance Peters,35
+Pima,U.S. House,6,LIB,Jereme Lance Peters,3252
+Pinal,U.S. House,6,LIB,Jereme Lance Peters,348
+Cochise,U.S. House,6,GRN,"Gary Swing,",465
+Graham,U.S. House,6,GRN,"Gary Swing,",76
+Greenlee,U.S. House,6,GRN,"Gary Swing,",21
+Pima,U.S. House,6,GRN,"Gary Swing,",2448
+Pinal,U.S. House,6,GRN,"Gary Swing,",254
+Cochise,U.S. House,6,IND,Michael Dorland,21
+Graham,U.S. House,6,IND,Michael Dorland,2
+Greenlee,U.S. House,6,IND,Michael Dorland,0
+Pima,U.S. House,6,IND,Michael Dorland,62
+Pinal,U.S. House,6,IND,Michael Dorland,5
+Cochise,U.S. House,7,REP,Daniel Francis Butierez Sr.,2585
+Maricopa,U.S. House,7,REP,Daniel Francis Butierez Sr.,6898
+Pima,U.S. House,7,REP,Daniel Francis Butierez Sr.,36408
+Pinal,U.S. House,7,REP,Daniel Francis Butierez Sr.,1044
+Santa Cruz,U.S. House,7,REP,Daniel Francis Butierez Sr.,3976
+Yuma,U.S. House,7,REP,Daniel Francis Butierez Sr.,6801
+Cochise,U.S. House,7,DEM,Adelita Grijalva,5762
+Maricopa,U.S. House,7,DEM,Adelita Grijalva,20603
+Pima,U.S. House,7,DEM,Adelita Grijalva,95898
+Pinal,U.S. House,7,DEM,Adelita Grijalva,770
+Santa Cruz,U.S. House,7,DEM,Adelita Grijalva,10078
+Yuma,U.S. House,7,DEM,Adelita Grijalva,15066
+Maricopa,U.S. House,8,REP,"Abraham ""Abe"" Hamadeh",147023
+Maricopa,U.S. House,8,DEM,Bernadette Greene-Placentia,140203
+La Paz,U.S. House,9,REP,Paul Gosar,3560
+Maricopa,U.S. House,9,REP,Paul Gosar,88412
+Mohave,U.S. House,9,REP,Paul Gosar,58413
+Yuma,U.S. House,9,REP,Paul Gosar,16084
+La Paz,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",1637
+Maricopa,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",91953
+Mohave,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",19865
+Yuma,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",9674
+La Paz,U.S. House,9,IND,G. Seville Hatch,1
+Maricopa,U.S. House,9,IND,G. Seville Hatch,20
+Mohave,U.S. House,9,IND,G. Seville Hatch,4
+Yuma,U.S. House,9,IND,G. Seville Hatch,1
+La Paz,U.S. House,9,IND,William Perry,4
+Maricopa,U.S. House,9,IND,William Perry,27
+Mohave,U.S. House,9,IND,William Perry,13
+Yuma,U.S. House,9,IND,William Perry,3
+Apache,Governor,,REP,Andy Biggs,7833
+Cochise,Governor,,REP,Andy Biggs,24197
+Coconino,Governor,,REP,Andy Biggs,16462
+Gila,Governor,,REP,Andy Biggs,12786
+Graham,Governor,,REP,Andy Biggs,6651
+Greenlee,Governor,,REP,Andy Biggs,1116
+La Paz,Governor,,REP,Andy Biggs,3392
+Maricopa,Governor,,REP,Andy Biggs,630966
+Mohave,Governor,,REP,Andy Biggs,56034
+Navajo,Governor,,REP,Andy Biggs,19724
+Pima,Governor,,REP,Andy Biggs,136914
+Pinal,Governor,,REP,Andy Biggs,80729
+Santa Cruz,Governor,,REP,Andy Biggs,3731
+Yavapai,Governor,,REP,Andy Biggs,72354
+Yuma,Governor,,REP,Andy Biggs,21504
+Apache,Governor,,DEM,Katie Hobbs,18164
+Cochise,Governor,,DEM,Katie Hobbs,21005
+Coconino,Governor,,DEM,Katie Hobbs,37569
+Gila,Governor,,DEM,Katie Hobbs,7620
+Graham,Governor,,DEM,Katie Hobbs,3504
+Greenlee,Governor,,DEM,Katie Hobbs,884
+La Paz,Governor,,DEM,Katie Hobbs,1758
+Maricopa,Governor,,DEM,Katie Hobbs,881998
+Mohave,Governor,,DEM,Katie Hobbs,21355
+Navajo,Governor,,DEM,Katie Hobbs,19138
+Pima,Governor,,DEM,Katie Hobbs,264440
+Pinal,Governor,,DEM,Katie Hobbs,76211
+Santa Cruz,Governor,,DEM,Katie Hobbs,9993
+Yavapai,Governor,,DEM,Katie Hobbs,46024
+Yuma,Governor,,DEM,Katie Hobbs,25161
+Apache,Governor,,GRN,Risa Lombardo,451
+Cochise,Governor,,GRN,Risa Lombardo,564
+Coconino,Governor,,GRN,Risa Lombardo,756
+Gila,Governor,,GRN,Risa Lombardo,197
+Graham,Governor,,GRN,Risa Lombardo,101
+Greenlee,Governor,,GRN,Risa Lombardo,39
+La Paz,Governor,,GRN,Risa Lombardo,48
+Maricopa,Governor,,GRN,Risa Lombardo,12855
+Mohave,Governor,,GRN,Risa Lombardo,812
+Navajo,Governor,,GRN,Risa Lombardo,547
+Pima,Governor,,GRN,Risa Lombardo,4606
+Pinal,Governor,,GRN,Risa Lombardo,1666
+Santa Cruz,Governor,,GRN,Risa Lombardo,227
+Yavapai,Governor,,GRN,Risa Lombardo,943
+Yuma,Governor,,GRN,Risa Lombardo,832
+Apache,Governor,,NOL,Teri Ann Hourihan,355
+Cochise,Governor,,NOL,Teri Ann Hourihan,546
+Coconino,Governor,,NOL,Teri Ann Hourihan,715
+Gila,Governor,,NOL,Teri Ann Hourihan,274
+Graham,Governor,,NOL,Teri Ann Hourihan,125
+Greenlee,Governor,,NOL,Teri Ann Hourihan,27
+La Paz,Governor,,NOL,Teri Ann Hourihan,74
+Maricopa,Governor,,NOL,Teri Ann Hourihan,12682
+Mohave,Governor,,NOL,Teri Ann Hourihan,808
+Navajo,Governor,,NOL,Teri Ann Hourihan,523
+Pima,Governor,,NOL,Teri Ann Hourihan,3938
+Pinal,Governor,,NOL,Teri Ann Hourihan,1596
+Santa Cruz,Governor,,NOL,Teri Ann Hourihan,101
+Yavapai,Governor,,NOL,Teri Ann Hourihan,1289
+Yuma,Governor,,NOL,Teri Ann Hourihan,467
+Apache,Governor,,REP,Gertritrude Gonzalez,0
+Cochise,Governor,,REP,Gertritrude Gonzalez,3
+Coconino,Governor,,REP,Gertritrude Gonzalez,0
+Gila,Governor,,REP,Gertritrude Gonzalez,0
+Graham,Governor,,REP,Gertritrude Gonzalez,1
+Greenlee,Governor,,REP,Gertritrude Gonzalez,0
+La Paz,Governor,,REP,Gertritrude Gonzalez,0
+Maricopa,Governor,,REP,Gertritrude Gonzalez,6
+Mohave,Governor,,REP,Gertritrude Gonzalez,0
+Navajo,Governor,,REP,Gertritrude Gonzalez,0
+Pima,Governor,,REP,Gertritrude Gonzalez,0
+Pinal,Governor,,REP,Gertritrude Gonzalez,1
+Santa Cruz,Governor,,REP,Gertritrude Gonzalez,0
+Yavapai,Governor,,REP,Gertritrude Gonzalez,0
+Yuma,Governor,,REP,Gertritrude Gonzalez,0
+Apache,Governor,,REP,Alice Novoa,0
+Cochise,Governor,,REP,Alice Novoa,5
+Coconino,Governor,,REP,Alice Novoa,0
+Gila,Governor,,REP,Alice Novoa,0
+Graham,Governor,,REP,Alice Novoa,1
+Greenlee,Governor,,REP,Alice Novoa,0
+La Paz,Governor,,REP,Alice Novoa,0
+Maricopa,Governor,,REP,Alice Novoa,8
+Mohave,Governor,,REP,Alice Novoa,0
+Navajo,Governor,,REP,Alice Novoa,0
+Pima,Governor,,REP,Alice Novoa,3
+Pinal,Governor,,REP,Alice Novoa,1
+Santa Cruz,Governor,,REP,Alice Novoa,0
+Yavapai,Governor,,REP,Alice Novoa,0
+Yuma,Governor,,REP,Alice Novoa,0
+Apache,Secretary of State,,REP,Alexander Kolodin,8107
+Cochise,Secretary of State,,REP,Alexander Kolodin,25231
+Coconino,Secretary of State,,REP,Alexander Kolodin,16811
+Gila,Secretary of State,,REP,Alexander Kolodin,13047
+Graham,Secretary of State,,REP,Alexander Kolodin,6784
+Greenlee,Secretary of State,,REP,Alexander Kolodin,1133
+La Paz,Secretary of State,,REP,Alexander Kolodin,3474
+Maricopa,Secretary of State,,REP,Alexander Kolodin,638232
+Mohave,Secretary of State,,REP,Alexander Kolodin,57160
+Navajo,Secretary of State,,REP,Alexander Kolodin,19865
+Pima,Secretary of State,,REP,Alexander Kolodin,142361
+Pinal,Secretary of State,,REP,Alexander Kolodin,82050
+Santa Cruz,Secretary of State,,REP,Alexander Kolodin,3674
+Yavapai,Secretary of State,,REP,Alexander Kolodin,72926
+Yuma,Secretary of State,,REP,Alexander Kolodin,22318
+Apache,Secretary of State,,DEM,Adrian Fontes,17498
+Cochise,Secretary of State,,DEM,Adrian Fontes,19835
+Coconino,Secretary of State,,DEM,Adrian Fontes,36452
+Gila,Secretary of State,,DEM,Adrian Fontes,7334
+Graham,Secretary of State,,DEM,Adrian Fontes,3301
+Greenlee,Secretary of State,,DEM,Adrian Fontes,852
+La Paz,Secretary of State,,DEM,Adrian Fontes,1667
+Maricopa,Secretary of State,,DEM,Adrian Fontes,868039
+Mohave,Secretary of State,,DEM,Adrian Fontes,20085
+Navajo,Secretary of State,,DEM,Adrian Fontes,18548
+Pima,Secretary of State,,DEM,Adrian Fontes,255823
+Pinal,Secretary of State,,DEM,Adrian Fontes,74129
+Santa Cruz,Secretary of State,,DEM,Adrian Fontes,10184
+Yavapai,Secretary of State,,DEM,Adrian Fontes,44117
+Yuma,Secretary of State,,DEM,Adrian Fontes,24476
+Apache,Secretary of State,,GRN,Duwayne Collier,867
+Cochise,Secretary of State,,GRN,Duwayne Collier,903
+Coconino,Secretary of State,,GRN,Duwayne Collier,1234
+Gila,Secretary of State,,GRN,Duwayne Collier,349
+Graham,Secretary of State,,GRN,Duwayne Collier,183
+Greenlee,Secretary of State,,GRN,Duwayne Collier,51
+La Paz,Secretary of State,,GRN,Duwayne Collier,98
+Maricopa,Secretary of State,,GRN,Duwayne Collier,20378
+Mohave,Secretary of State,,GRN,Duwayne Collier,1188
+Navajo,Secretary of State,,GRN,Duwayne Collier,906
+Pima,Secretary of State,,GRN,Duwayne Collier,6766
+Pinal,Secretary of State,,GRN,Duwayne Collier,2688
+Santa Cruz,Secretary of State,,GRN,Duwayne Collier,186
+Yavapai,Secretary of State,,GRN,Duwayne Collier,1734
+Yuma,Secretary of State,,GRN,Duwayne Collier,850
+Apache,Attorney General,,REP,Warren Petersen,8612
+Cochise,Attorney General,,REP,Warren Petersen,25306
+Coconino,Attorney General,,REP,Warren Petersen,17359
+Gila,Attorney General,,REP,Warren Petersen,13188
+Graham,Attorney General,,REP,Warren Petersen,6952
+Greenlee,Attorney General,,REP,Warren Petersen,1167
+La Paz,Attorney General,,REP,Warren Petersen,3508
+Maricopa,Attorney General,,REP,Warren Petersen,650497
+Mohave,Attorney General,,REP,Warren Petersen,57506
+Navajo,Attorney General,,REP,Warren Petersen,20589
+Pima,Attorney General,,REP,Warren Petersen,144219
+Pinal,Attorney General,,REP,Warren Petersen,83534
+Santa Cruz,Attorney General,,REP,Warren Petersen,3879
+Yavapai,Attorney General,,REP,Warren Petersen,73364
+Yuma,Attorney General,,REP,Warren Petersen,22757
+Apache,Attorney General,,DEM,Kris Mayes,17982
+Cochise,Attorney General,,DEM,Kris Mayes,20630
+Coconino,Attorney General,,DEM,Kris Mayes,37373
+Gila,Attorney General,,DEM,Kris Mayes,7470
+Graham,Attorney General,,DEM,Kris Mayes,3348
+Greenlee,Attorney General,,DEM,Kris Mayes,876
+La Paz,Attorney General,,DEM,Kris Mayes,1726
+Maricopa,Attorney General,,DEM,Kris Mayes,868279
+Mohave,Attorney General,,DEM,Kris Mayes,20779
+Navajo,Attorney General,,DEM,Kris Mayes,18849
+Pima,Attorney General,,DEM,Kris Mayes,261381
+Pinal,Attorney General,,DEM,Kris Mayes,75651
+Santa Cruz,Attorney General,,DEM,Kris Mayes,10087
+Yavapai,Attorney General,,DEM,Kris Mayes,45114
+Yuma,Attorney General,,DEM,Kris Mayes,24697
+Apache,State Treasurer,,REP,Elijah Norton,8840
+Cochise,State Treasurer,,REP,Elijah Norton,26127
+Coconino,State Treasurer,,REP,Elijah Norton,17906
+Gila,State Treasurer,,REP,Elijah Norton,13532
+Graham,State Treasurer,,REP,Elijah Norton,7060
+Greenlee,State Treasurer,,REP,Elijah Norton,1195
+La Paz,State Treasurer,,REP,Elijah Norton,3574
+Maricopa,State Treasurer,,REP,Elijah Norton,668223
+Mohave,State Treasurer,,REP,Elijah Norton,58263
+Navajo,State Treasurer,,REP,Elijah Norton,20991
+Pima,State Treasurer,,REP,Elijah Norton,149196
+Pinal,State Treasurer,,REP,Elijah Norton,85526
+Santa Cruz,State Treasurer,,REP,Elijah Norton,4103
+Yavapai,State Treasurer,,REP,Elijah Norton,75166
+Yuma,State Treasurer,,REP,Elijah Norton,23198
+Apache,State Treasurer,,DEM,Nick Mansour,17555
+Cochise,State Treasurer,,DEM,Nick Mansour,19529
+Coconino,State Treasurer,,DEM,Nick Mansour,36368
+Gila,State Treasurer,,DEM,Nick Mansour,7003
+Graham,State Treasurer,,DEM,Nick Mansour,3138
+Greenlee,State Treasurer,,DEM,Nick Mansour,827
+La Paz,State Treasurer,,DEM,Nick Mansour,1637
+Maricopa,State Treasurer,,DEM,Nick Mansour,833620
+Mohave,State Treasurer,,DEM,Nick Mansour,19645
+Navajo,State Treasurer,,DEM,Nick Mansour,18113
+Pima,State Treasurer,,DEM,Nick Mansour,254018
+Pinal,State Treasurer,,DEM,Nick Mansour,72476
+Santa Cruz,State Treasurer,,DEM,Nick Mansour,9861
+Yavapai,State Treasurer,,DEM,Nick Mansour,42175
+Yuma,State Treasurer,,DEM,Nick Mansour,24052
+Apache,Superintendent of Public Instruction,,REP,Kimberly Yee,8756
+Cochise,Superintendent of Public Instruction,,REP,Kimberly Yee,26282
+Coconino,Superintendent of Public Instruction,,REP,Kimberly Yee,18335
+Gila,Superintendent of Public Instruction,,REP,Kimberly Yee,13640
+Graham,Superintendent of Public Instruction,,REP,Kimberly Yee,7087
+Greenlee,Superintendent of Public Instruction,,REP,Kimberly Yee,1174
+La Paz,Superintendent of Public Instruction,,REP,Kimberly Yee,3577
+Maricopa,Superintendent of Public Instruction,,REP,Kimberly Yee,680943
+Mohave,Superintendent of Public Instruction,,REP,Kimberly Yee,58245
+Navajo,Superintendent of Public Instruction,,REP,Kimberly Yee,21048
+Pima,Superintendent of Public Instruction,,REP,Kimberly Yee,152061
+Pinal,Superintendent of Public Instruction,,REP,Kimberly Yee,86487
+Santa Cruz,Superintendent of Public Instruction,,REP,Kimberly Yee,4007
+Yavapai,Superintendent of Public Instruction,,REP,Kimberly Yee,75605
+Yuma,Superintendent of Public Instruction,,REP,Kimberly Yee,23073
+Apache,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,17691
+Cochise,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,19406
+Coconino,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,36297
+Gila,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,6992
+Graham,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,3234
+Greenlee,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,867
+La Paz,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1624
+Maricopa,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,822333
+Mohave,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,19669
+Navajo,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,18221
+Pima,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,251294
+Pinal,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,72140
+Santa Cruz,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,9939
+Yavapai,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,42078
+Yuma,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,24348
+Apache,Superintendent of Public Instruction,,GRN,Gerard Davis,2
+Cochise,Superintendent of Public Instruction,,GRN,Gerard Davis,10
+Coconino,Superintendent of Public Instruction,,GRN,Gerard Davis,3
+Gila,Superintendent of Public Instruction,,GRN,Gerard Davis,0
+Graham,Superintendent of Public Instruction,,GRN,Gerard Davis,0
+Greenlee,Superintendent of Public Instruction,,GRN,Gerard Davis,0
+La Paz,Superintendent of Public Instruction,,GRN,Gerard Davis,1
+Maricopa,Superintendent of Public Instruction,,GRN,Gerard Davis,68
+Mohave,Superintendent of Public Instruction,,GRN,Gerard Davis,3
+Navajo,Superintendent of Public Instruction,,GRN,Gerard Davis,0
+Pima,Superintendent of Public Instruction,,GRN,Gerard Davis,22
+Pinal,Superintendent of Public Instruction,,GRN,Gerard Davis,10
+Santa Cruz,Superintendent of Public Instruction,,GRN,Gerard Davis,2
+Yavapai,Superintendent of Public Instruction,,GRN,Gerard Davis,7
+Yuma,Superintendent of Public Instruction,,GRN,Gerard Davis,3
+Apache,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,4
+Cochise,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,19
+Coconino,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,14
+Gila,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,4
+Graham,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,6
+Greenlee,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,0
+La Paz,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,2
+Maricopa,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,424
+Mohave,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,6
+Navajo,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,0
+Pima,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,84
+Pinal,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,46
+Santa Cruz,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,3
+Yavapai,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,18
+Yuma,Superintendent of Public Instruction,,NOL,Stephen Neal Jr.,10
+Apache,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",8195
+Cochise,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",26203
+Coconino,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",17966
+Gila,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",13438
+Graham,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",6935
+Greenlee,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",1200
+La Paz,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",3565
+Maricopa,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",678083
+Mohave,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",58232
+Navajo,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",20627
+Pima,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",153264
+Pinal,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",85779
+Santa Cruz,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",3970
+Yavapai,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",75415
+Yuma,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",23077
+Apache,State Mine Inspector,,DEM,Brian Matlock,18075
+Cochise,State Mine Inspector,,DEM,Brian Matlock,19300
+Coconino,State Mine Inspector,,DEM,Brian Matlock,35792
+Gila,State Mine Inspector,,DEM,Brian Matlock,7004
+Graham,State Mine Inspector,,DEM,Brian Matlock,3226
+Greenlee,State Mine Inspector,,DEM,Brian Matlock,831
+La Paz,State Mine Inspector,,DEM,Brian Matlock,1613
+Maricopa,State Mine Inspector,,DEM,Brian Matlock,799096
+Mohave,State Mine Inspector,,DEM,Brian Matlock,19348
+Navajo,State Mine Inspector,,DEM,Brian Matlock,18264
+Pima,State Mine Inspector,,DEM,Brian Matlock,247101
+Pinal,State Mine Inspector,,DEM,Brian Matlock,70722
+Santa Cruz,State Mine Inspector,,DEM,Brian Matlock,9815
+Yavapai,State Mine Inspector,,DEM,Brian Matlock,40961
+Yuma,State Mine Inspector,,DEM,Brian Matlock,23821
+Apache,Corporation Commissioner,,REP,Ralph Heap,6670
+Cochise,Corporation Commissioner,,REP,Ralph Heap,22602
+Coconino,Corporation Commissioner,,REP,Ralph Heap,14805
+Gila,Corporation Commissioner,,REP,Ralph Heap,11999
+Graham,Corporation Commissioner,,REP,Ralph Heap,6255
+Greenlee,Corporation Commissioner,,REP,Ralph Heap,1025
+La Paz,Corporation Commissioner,,REP,Ralph Heap,2927
+Maricopa,Corporation Commissioner,,REP,Ralph Heap,598255
+Mohave,Corporation Commissioner,,REP,Ralph Heap,49047
+Navajo,Corporation Commissioner,,REP,Ralph Heap,18048
+Pima,Corporation Commissioner,,REP,Ralph Heap,125910
+Pinal,Corporation Commissioner,,REP,Ralph Heap,74358
+Santa Cruz,Corporation Commissioner,,REP,Ralph Heap,3159
+Yavapai,Corporation Commissioner,,REP,Ralph Heap,66278
+Yuma,Corporation Commissioner,,REP,Ralph Heap,19581
+Apache,Corporation Commissioner,,REP,Kevin Thompson,7365
+Cochise,Corporation Commissioner,,REP,Kevin Thompson,24619
+Coconino,Corporation Commissioner,,REP,Kevin Thompson,16451
+Gila,Corporation Commissioner,,REP,Kevin Thompson,12730
+Graham,Corporation Commissioner,,REP,Kevin Thompson,6649
+Greenlee,Corporation Commissioner,,REP,Kevin Thompson,1114
+La Paz,Corporation Commissioner,,REP,Kevin Thompson,3214
+Maricopa,Corporation Commissioner,,REP,Kevin Thompson,632545
+Mohave,Corporation Commissioner,,REP,Kevin Thompson,53307
+Navajo,Corporation Commissioner,,REP,Kevin Thompson,19127
+Pima,Corporation Commissioner,,REP,Kevin Thompson,139373
+Pinal,Corporation Commissioner,,REP,Kevin Thompson,79068
+Santa Cruz,Corporation Commissioner,,REP,Kevin Thompson,3641
+Yavapai,Corporation Commissioner,,REP,Kevin Thompson,70742
+Yuma,Corporation Commissioner,,REP,Kevin Thompson,21261
+Apache,Corporation Commissioner,,DEM,Jonathon Hill,14281
+Cochise,Corporation Commissioner,,DEM,Jonathon Hill,16700
+Coconino,Corporation Commissioner,,DEM,Jonathon Hill,32742
+Gila,Corporation Commissioner,,DEM,Jonathon Hill,6340
+Graham,Corporation Commissioner,,DEM,Jonathon Hill,2763
+Greenlee,Corporation Commissioner,,DEM,Jonathon Hill,727
+La Paz,Corporation Commissioner,,DEM,Jonathon Hill,1362
+Maricopa,Corporation Commissioner,,DEM,Jonathon Hill,761115
+Mohave,Corporation Commissioner,,DEM,Jonathon Hill,16683
+Navajo,Corporation Commissioner,,DEM,Jonathon Hill,15602
+Pima,Corporation Commissioner,,DEM,Jonathon Hill,227004
+Pinal,Corporation Commissioner,,DEM,Jonathon Hill,62325
+Santa Cruz,Corporation Commissioner,,DEM,Jonathon Hill,8198
+Yavapai,Corporation Commissioner,,DEM,Jonathon Hill,38594
+Yuma,Corporation Commissioner,,DEM,Jonathon Hill,20464
+Apache,Corporation Commissioner,,DEM,Clara Pratte,13379
+Cochise,Corporation Commissioner,,DEM,Clara Pratte,18131
+Coconino,Corporation Commissioner,,DEM,Clara Pratte,33445
+Gila,Corporation Commissioner,,DEM,Clara Pratte,6497
+Graham,Corporation Commissioner,,DEM,Clara Pratte,2788
+Greenlee,Corporation Commissioner,,DEM,Clara Pratte,794
+La Paz,Corporation Commissioner,,DEM,Clara Pratte,1485
+Maricopa,Corporation Commissioner,,DEM,Clara Pratte,788381
+Mohave,Corporation Commissioner,,DEM,Clara Pratte,18078
+Navajo,Corporation Commissioner,,DEM,Clara Pratte,15287
+Pima,Corporation Commissioner,,DEM,Clara Pratte,239857
+Pinal,Corporation Commissioner,,DEM,Clara Pratte,66698
+Santa Cruz,Corporation Commissioner,,DEM,Clara Pratte,8886
+Yavapai,Corporation Commissioner,,DEM,Clara Pratte,39963
+Yuma,Corporation Commissioner,,DEM,Clara Pratte,22439
+Apache,Corporation Commissioner,,GRN,Mike Cease,670
+Cochise,Corporation Commissioner,,GRN,Mike Cease,1593
+Coconino,Corporation Commissioner,,GRN,Mike Cease,2066
+Gila,Corporation Commissioner,,GRN,Mike Cease,585
+Graham,Corporation Commissioner,,GRN,Mike Cease,263
+Greenlee,Corporation Commissioner,,GRN,Mike Cease,86
+La Paz,Corporation Commissioner,,GRN,Mike Cease,161
+Maricopa,Corporation Commissioner,,GRN,Mike Cease,41402
+Mohave,Corporation Commissioner,,GRN,Mike Cease,1845
+Navajo,Corporation Commissioner,,GRN,Mike Cease,1189
+Pima,Corporation Commissioner,,GRN,Mike Cease,11434
+Pinal,Corporation Commissioner,,GRN,Mike Cease,4615
+Santa Cruz,Corporation Commissioner,,GRN,Mike Cease,374
+Yavapai,Corporation Commissioner,,GRN,Mike Cease,2971
+Yuma,Corporation Commissioner,,GRN,Mike Cease,1550
+Coconino,State Senate,1,REP,Mark Finchem,544
+Yavapai,State Senate,1,REP,Mark Finchem,73376
+Coconino,State Senate,1,DEM,Christine Ellen Dargon,820
+Yavapai,State Senate,1,DEM,Christine Ellen Dargon,44294
+Maricopa,State Senate,2,REP,Shawnna Bolick,34385
+Maricopa,State Senate,2,DEM,Amelia Gallitano,43890
+Maricopa,State Senate,3,REP,John Kavanagh,79509
+Maricopa,State Senate,3,DEM,Jeffrey Fortney,51022
+Maricopa,State Senate,3,REP,Frank Bertone,6
+Maricopa,State Senate,4,REP,Carine Werner,56137
+Maricopa,State Senate,4,DEM,Aaron Lieberman,61825
+Maricopa,State Senate,5,DEM,Christine Marsh,61086
+Maricopa,State Senate,5,NOL,Jason LaForest,10925
+Apache,State Senate,6,REP,Lloyd Johnson,8359
+Coconino,State Senate,6,REP,Lloyd Johnson,9559
+Gila,State Senate,6,REP,Lloyd Johnson,149
+Graham,State Senate,6,REP,Lloyd Johnson,67
+Mohave,State Senate,6,REP,Lloyd Johnson,70
+Navajo,State Senate,6,REP,Lloyd Johnson,3298
+Pinal,State Senate,6,REP,Lloyd Johnson,0
+Apache,State Senate,6,DEM,Jamescita Peshlakai,18312
+Coconino,State Senate,6,DEM,Jamescita Peshlakai,24090
+Gila,State Senate,6,DEM,Jamescita Peshlakai,1059
+Graham,State Senate,6,DEM,Jamescita Peshlakai,666
+Mohave,State Senate,6,DEM,Jamescita Peshlakai,185
+Navajo,State Senate,6,DEM,Jamescita Peshlakai,13329
+Pinal,State Senate,6,DEM,Jamescita Peshlakai,0
+Coconino,State Senate,7,REP,Wendy Rogers,7281
+Gila,State Senate,7,REP,Wendy Rogers,13378
+Navajo,State Senate,7,REP,Wendy Rogers,17335
+Pinal,State Senate,7,REP,Wendy Rogers,21973
+Coconino,State Senate,7,DEM,"Michiel ""Mike"" Montiel",12251
+Gila,State Senate,7,DEM,"Michiel ""Mike"" Montiel",6120
+Navajo,State Senate,7,DEM,"Michiel ""Mike"" Montiel",5711
+Pinal,State Senate,7,DEM,"Michiel ""Mike"" Montiel",15334
+Maricopa,State Senate,8,REP,Bill Loughrige,19652
+Maricopa,State Senate,8,DEM,Lauren Kuby,46138
+Maricopa,State Senate,9,REP,Bridget Fitzgibbons,24047
+Maricopa,State Senate,9,DEM,Kiana Maria Sears,37000
+Maricopa,State Senate,10,REP,David Christian Farnsworth,44748
+Pinal,State Senate,10,REP,David Christian Farnsworth,1987
+Maricopa,State Senate,10,DEM,Blair Moses,36724
+Pinal,State Senate,10,DEM,Blair Moses,1410
+Maricopa,State Senate,10,IND,Nick Fierro,3203
+Pinal,State Senate,10,IND,Nick Fierro,151
+Maricopa,State Senate,11,REP,Joshua Ayala,10794
+Maricopa,State Senate,11,DEM,Catherine Miranda,45902
+Maricopa,State Senate,12,DEM,"Patricia ""Patty"" Contreras",61554
+Maricopa,State Senate,12,NOL,Anthony Jason Ramirez,25413
+Maricopa,State Senate,12,REP,Gary Hatch,251
+Maricopa,State Senate,13,REP,Julie Willoughby,41421
+Maricopa,State Senate,13,DEM,Kristie O'Brien,50676
+Maricopa,State Senate,14,REP,Mylie Biggs,46305
+Maricopa,State Senate,14,DEM,Stephanie Walsh,48319
+Maricopa,State Senate,15,REP,Jake Hoffman,35904
+Pinal,State Senate,15,REP,Jake Hoffman,23764
+Maricopa,State Senate,15,DEM,Jayme Accalia,26348
+Pinal,State Senate,15,DEM,Jayme Accalia,17236
+Maricopa,State Senate,16,REP,"Thomas ""T.J."" Shope",51
+Pima,State Senate,16,REP,"Thomas ""T.J."" Shope",6856
+Pinal,State Senate,16,REP,"Thomas ""T.J."" Shope",32447
+Maricopa,State Senate,16,DEM,Elaine Aldrete,365
+Pima,State Senate,16,DEM,Elaine Aldrete,9329
+Pinal,State Senate,16,DEM,Elaine Aldrete,31840
+Pima,State Senate,17,REP,Christopher King,54125
+Pinal,State Senate,17,REP,Christopher King,5649
+Pima,State Senate,17,DEM,Edgar Soto,65194
+Pinal,State Senate,17,DEM,Edgar Soto,5105
+Pima,State Senate,18,REP,Douglas Everett,35774
+Pima,State Senate,18,DEM,Priya Sundareshan,70184
+Cochise,State Senate,19,REP,Gail Griffin,25079
+Graham,State Senate,19,REP,Gail Griffin,7245
+Greenlee,State Senate,19,REP,Gail Griffin,1238
+Pima,State Senate,19,REP,Gail Griffin,18798
+Santa Cruz,State Senate,19,REP,Gail Griffin,870
+Cochise,State Senate,19,DEM,Bob Karp,16554
+Graham,State Senate,19,DEM,Bob Karp,2376
+Greenlee,State Senate,19,DEM,Bob Karp,802
+Pima,State Senate,19,DEM,Bob Karp,18424
+Santa Cruz,State Senate,19,DEM,Bob Karp,838
+Pima,State Senate,20,DEM,Alma Hernandez,48371
+Cochise,State Senate,21,REP,Esteban Flores,1557
+Pima,State Senate,21,REP,Esteban Flores,15968
+Santa Cruz,State Senate,21,REP,Esteban Flores,3174
+Cochise,State Senate,21,DEM,Rosanna Gabaldon,2667
+Pima,State Senate,21,DEM,Rosanna Gabaldon,34387
+Santa Cruz,State Senate,21,DEM,Rosanna Gabaldon,9133
+Maricopa,State Senate,22,DEM,Eva Diaz,41864
+Maricopa,State Senate,23,REP,Michelle Altherr,11569
+Pima,State Senate,23,REP,Michelle Altherr,3368
+Pinal,State Senate,23,REP,Michelle Altherr,4
+Yuma,State Senate,23,REP,Michelle Altherr,6621
+Maricopa,State Senate,23,DEM,Brian Fernandez,14858
+Pima,State Senate,23,DEM,Brian Fernandez,8520
+Pinal,State Senate,23,DEM,Brian Fernandez,82
+Yuma,State Senate,23,DEM,Brian Fernandez,14708
+Maricopa,State Senate,24,REP,Frank Steele,9802
+Maricopa,State Senate,24,DEM,Analise Ortiz,29547
+Maricopa,State Senate,25,REP,"Timothy ""Tim"" Dunn",33876
+Yuma,State Senate,25,REP,"Timothy ""Tim"" Dunn",16803
+Maricopa,State Senate,25,DEM,Laura Huber,30088
+Yuma,State Senate,25,DEM,Laura Huber,9677
+Maricopa,State Senate,26,REP,Jim Bishop,8046
+Maricopa,State Senate,26,DEM,Flavio Bravo,28241
+Maricopa,State Senate,27,REP,Kevin Payne,35373
+Maricopa,State Senate,27,DEM,Kyle Clayton,39981
+Maricopa,State Senate,28,REP,Frank Carroll,65621
+Maricopa,State Senate,28,DEM,Michael Braun,47482
+Maricopa,State Senate,29,REP,Janae Shamp,46975
+Maricopa,State Senate,29,DEM,Eric Stafford,44680
+La Paz,State Senate,30,REP,Leo Biasiucci,3933
+Maricopa,State Senate,30,REP,Leo Biasiucci,2741
+Mohave,State Senate,30,REP,Leo Biasiucci,62123
+Yavapai,State Senate,30,REP,Leo Biasiucci,1185
+Coconino,State Representative,1,REP,Selina Bliss,556
+Yavapai,State Representative,1,REP,Selina Bliss,68888
+Coconino,State Representative,1,REP,Quang Huu Nguyen,457
+Yavapai,State Representative,1,REP,Quang Huu Nguyen,65677
+Coconino,State Representative,1,DEM,Sandy Zalecki,813
+Yavapai,State Representative,1,DEM,Sandy Zalecki,41982
+Coconino,State Representative,1,LIB,"Charles ""Charlie"" Eakins",0
+Yavapai,State Representative,1,LIB,"Charles ""Charlie"" Eakins",126
+Maricopa,State Representative,2,REP,Paul Carver,29930
+Maricopa,State Representative,2,REP,Justin Wilmeth,32442
+Maricopa,State Representative,2,DEM,Stephanie Simacek,44418
+Maricopa,State Representative,3,REP,George Khalaf,70918
+Maricopa,State Representative,3,REP,Cody Reim,72895
+Maricopa,State Representative,3,DEM,Julie Gable,51744
+Maricopa,State Representative,3,DEM,"Richard ""Rick"" Robert Spargo",46788
+Maricopa,State Representative,3,NOL,John Skirbst,1729
+Maricopa,State Representative,4,REP,Pamela Carter,50631
+Maricopa,State Representative,4,REP,Matt Gress,54995
+Maricopa,State Representative,4,DEM,Tammy Caputi,58505
+Maricopa,State Representative,4,DEM,Karen Gresham,58246
+Maricopa,State Representative,5,DEM,Sarah Liguori,54479
+Maricopa,State Representative,5,DEM,Aaron Marquez,51702
+Apache,State Representative,6,DEM,Mae Peshlakai,13958
+Coconino,State Representative,6,DEM,Mae Peshlakai,21379
+Gila,State Representative,6,DEM,Mae Peshlakai,923
+Graham,State Representative,6,DEM,Mae Peshlakai,542
+Mohave,State Representative,6,DEM,Mae Peshlakai,154
+Navajo,State Representative,6,DEM,Mae Peshlakai,11333
+Pinal,State Representative,6,DEM,Mae Peshlakai,0
+Apache,State Representative,6,DEM,lan Teller,14394
+Coconino,State Representative,6,DEM,lan Teller,19235
+Gila,State Representative,6,DEM,lan Teller,706
+Graham,State Representative,6,DEM,lan Teller,438
+Mohave,State Representative,6,DEM,lan Teller,124
+Navajo,State Representative,6,DEM,lan Teller,9776
+Pinal,State Representative,6,DEM,lan Teller,0
+Apache,State Representative,6,GRN,Brendan Trachsel,3412
+Coconino,State Representative,6,GRN,Brendan Trachsel,5114
+Gila,State Representative,6,GRN,Brendan Trachsel,80
+Graham,State Representative,6,GRN,Brendan Trachsel,38
+Mohave,State Representative,6,GRN,Brendan Trachsel,34
+Navajo,State Representative,6,GRN,Brendan Trachsel,1483
+Pinal,State Representative,6,GRN,Brendan Trachsel,0
+Apache,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",217
+Coconino,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",328
+Gila,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",9
+Graham,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",0
+Mohave,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",2
+Navajo,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",158
+Pinal,State Representative,6,REP,"Royce ""Rj"" Mark Jenkins",0
+Coconino,State Representative,7,REP,"Walter ""Walt"" Blackman",7182
+Gila,State Representative,7,REP,"Walter ""Walt"" Blackman",12876
+Navajo,State Representative,7,REP,"Walter ""Walt"" Blackman",16442
+Pinal,State Representative,7,REP,"Walter ""Walt"" Blackman",20166
+Coconino,State Representative,7,REP,David Cook Sr.,6540
+Gila,State Representative,7,REP,David Cook Sr.,12014
+Navajo,State Representative,7,REP,David Cook Sr.,15667
+Pinal,State Representative,7,REP,David Cook Sr.,19992
+Coconino,State Representative,7,DEM,"Samuel ""Sam"" Martin",11928
+Gila,State Representative,7,DEM,"Samuel ""Sam"" Martin",5787
+Navajo,State Representative,7,DEM,"Samuel ""Sam"" Martin",5255
+Pinal,State Representative,7,DEM,"Samuel ""Sam"" Martin",15025
+Coconino,State Representative,7,GRN,Richard Grayson,3832
+Gila,State Representative,7,GRN,Richard Grayson,2268
+Navajo,State Representative,7,GRN,Richard Grayson,2212
+Pinal,State Representative,7,GRN,Richard Grayson,5135
+Maricopa,State Representative,8,REP,Donald Hawker,19605
+Maricopa,State Representative,8,DEM,Janeen Connolly,41836
+Maricopa,State Representative,8,DEM,Brian Garcia,41418
+Maricopa,State Representative,9,REP,Bradley D. Bettencourt,24006
+Maricopa,State Representative,9,DEM,Lorena Austin,34330
+Maricopa,State Representative,9,DEM,Jacob D. Martinez,34244
+Maricopa,State Representative,10,REP,Justin Olson,43203
+Pinal,State Representative,10,REP,Justin Olson,1806
+Maricopa,State Representative,10,REP,James Rogers,42146
+Pinal,State Representative,10,REP,James Rogers,1842
+Maricopa,State Representative,10,DEM,Brian Calaway,34145
+Pinal,State Representative,10,DEM,Brian Calaway,1257
+Maricopa,State Representative,10,DEM,Helen Hunter,35996
+Pinal,State Representative,10,DEM,Helen Hunter,1394
+Maricopa,State Representative,10,NOL,David Scott,2861
+Pinal,State Representative,10,NOL,David Scott,115
+Maricopa,State Representative,11,REP,Cesar Aleman,9640
+Maricopa,State Representative,11,REP,Joseph Charles Dailey,9790
+Maricopa,State Representative,11,DEM,Junelle Cavero,40735
+Maricopa,State Representative,11,DEM,Oscar De Los Santos,42293
+Maricopa,State Representative,12,REP,David Richardson,34596
+Maricopa,State Representative,12,DEM,Armando Montero,55727
+Maricopa,State Representative,12,DEM,Stacey Travers,56756
+Maricopa,State Representative,13,REP,Kevin Hartke,40950
+Maricopa,State Representative,13,REP,Janet Weninger,37905
+Maricopa,State Representative,13,DEM,"Racquel ""Rockee"" Armstrong",47265
+Maricopa,State Representative,13,DEM,Jacob Weinberg,46700
+Maricopa,State Representative,14,REP,Tyler Andrew Farnsworth,45436
+Maricopa,State Representative,14,REP,Laurin Hendrix,43822
+Maricopa,State Representative,14,DEM,Mary Rose,46659
+Maricopa,State Representative,15,REP,Neal Carter,34054
+Pinal,State Representative,15,REP,Neal Carter,24532
+Maricopa,State Representative,15,REP,Michael Way,35432
+Pinal,State Representative,15,REP,Michael Way,20162
+Maricopa,State Representative,16,REP,Chris Lopez,52
+Pima,State Representative,16,REP,Chris Lopez,6303
+Pinal,State Representative,16,REP,Chris Lopez,28921
+Maricopa,State Representative,16,REP,Teresa Martinez,73
+Pima,State Representative,16,REP,Teresa Martinez,6190
+Pinal,State Representative,16,REP,Teresa Martinez,30996
+Maricopa,State Representative,16,DEM,Julia Romero Gusse,363
+Pima,State Representative,16,DEM,Julia Romero Gusse,9453
+Pinal,State Representative,16,DEM,Julia Romero Gusse,33112
+Pima,State Representative,17,REP,"Rachel ""Jones"" Keshel",49666
+Pinal,State Representative,17,REP,"Rachel ""Jones"" Keshel",5185
+Pima,State Representative,17,REP,John Winchester,51935
+Pinal,State Representative,17,REP,John Winchester,5385
+Pima,State Representative,17,DEM,"Hollace ""Holly"" Lyon",60196
+Pinal,State Representative,17,DEM,"Hollace ""Holly"" Lyon",5023
+Pima,State Representative,17,DEM,Kevin Volk,60786
+Pinal,State Representative,17,DEM,Kevin Volk,4747
+Pima,State Representative,18,REP,Bob Dohse,35485
+Pima,State Representative,18,DEM,Nancy Gutierrez,66530
+Pima,State Representative,18,DEM,Chris Mathis,62073
+Cochise,State Representative,19,REP,Lupe Diaz,21335
+Graham,State Representative,19,REP,Lupe Diaz,6256
+Greenlee,State Representative,19,REP,Lupe Diaz,1053
+Pima,State Representative,19,REP,Lupe Diaz,16230
+Santa Cruz,State Representative,19,REP,Lupe Diaz,741
+Cochise,State Representative,19,REP,David Gowan,23217
+Graham,State Representative,19,REP,David Gowan,6663
+Greenlee,State Representative,19,REP,David Gowan,1125
+Pima,State Representative,19,REP,David Gowan,17673
+Santa Cruz,State Representative,19,REP,David Gowan,824
+Cochise,State Representative,19,DEM,Jackie O'Donnell Anderson,15038
+Graham,State Representative,19,DEM,Jackie O'Donnell Anderson,2308
+Greenlee,State Representative,19,DEM,Jackie O'Donnell Anderson,777
+Pima,State Representative,19,DEM,Jackie O'Donnell Anderson,17479
+Santa Cruz,State Representative,19,DEM,Jackie O'Donnell Anderson,773
+Cochise,State Representative,19,DEM,Aiden Nicholette Swallow,14250
+Graham,State Representative,19,DEM,Aiden Nicholette Swallow,2056
+Greenlee,State Representative,19,DEM,Aiden Nicholette Swallow,697
+Pima,State Representative,19,DEM,Aiden Nicholette Swallow,16696
+Santa Cruz,State Representative,19,DEM,Aiden Nicholette Swallow,769
+Pima,State Representative,20,DEM,Sally Ann Gonzales,43170
+Pima,State Representative,20,DEM,Betty Villegas,42510
+Cochise,State Representative,21,REP,Christopher Kibbey,1563
+Pima,State Representative,21,REP,Christopher Kibbey,16169
+Santa Cruz,State Representative,21,REP,Christopher Kibbey,3131
+Cochise,State Representative,21,DEM,Consuelo Hernandez,2290
+Pima,State Representative,21,DEM,Consuelo Hernandez,28865
+Santa Cruz,State Representative,21,DEM,Consuelo Hernandez,7553
+Cochise,State Representative,21,DEM,Miranda Lopez,2364
+Pima,State Representative,21,DEM,Miranda Lopez,30499
+Santa Cruz,State Representative,21,DEM,Miranda Lopez,7528
+Maricopa,State Representative,22,DEM,Elda Luna-Najera,33683
+Maricopa,State Representative,22,DEM,Betsy Munoz,34432
+Maricopa,State Representative,23,REP,Gary Garcia Snyder,9606
+Pima,State Representative,23,REP,Gary Garcia Snyder,2929
+Pinal,State Representative,23,REP,Gary Garcia Snyder,5
+Yuma,State Representative,23,REP,Gary Garcia Snyder,5625
+Maricopa,State Representative,23,REP,Michele Peña,10831
+Pima,State Representative,23,REP,Michele Peña,3045
+Pinal,State Representative,23,REP,Michele Peña,5
+Yuma,State Representative,23,REP,Michele Peña,6131
+Maricopa,State Representative,23,DEM,Emilia Cortez,13631
+Pima,State Representative,23,DEM,Emilia Cortez,7577
+Pinal,State Representative,23,DEM,Emilia Cortez,68
+Yuma,State Representative,23,DEM,Emilia Cortez,12910
+Maricopa,State Representative,23,DEM,Mariana Sandoval,13797
+Pima,State Representative,23,DEM,Mariana Sandoval,7635
+Pinal,State Representative,23,DEM,Mariana Sandoval,67
+Yuma,State Representative,23,DEM,Mariana Sandoval,12673
+Maricopa,State Representative,24,REP,Delores McLaughlin,10050
+Maricopa,State Representative,24,DEM,Lisbeth Arescurenaga,25413
+Maricopa,State Representative,24,DEM,Alberto Flores,26343
+Maricopa,State Representative,25,REP,Michael Carbone,31242
+Yuma,State Representative,25,REP,Michael Carbone,14306
+Maricopa,State Representative,25,REP,"Nickolas ""Nick"" Kupper",28965
+Yuma,State Representative,25,REP,"Nickolas ""Nick"" Kupper",13862
+Maricopa,State Representative,25,DEM,Tiffany Byrne,30254
+Yuma,State Representative,25,DEM,Tiffany Byrne,10027
+Maricopa,State Representative,26,REP,Jonathan McKenna,7012
+Maricopa,State Representative,26,REP,Frank Roberts,7417
+Maricopa,State Representative,26,DEM,Cesar Aguilar,26608
+Maricopa,State Representative,26,DEM,Quanta Crews,24324
+Maricopa,State Representative,26,GRN,Hector Gomez,1299
+Maricopa,State Representative,27,REP,Lisa Fink,33731
+Maricopa,State Representative,27,REP,Tony Rivero,33418
+Maricopa,State Representative,27,DEM,Deborah Howard,40167
+Maricopa,State Representative,28,REP,David Livingston,61802
+Maricopa,State Representative,28,REP,Beverly Pingerelli,61340
+Maricopa,State Representative,28,DEM,Barbara Fike,45659
+Maricopa,State Representative,28,DEM,Marc Graham,44015
+Maricopa,State Representative,29,REP,Steve Montenegro,43532
+Maricopa,State Representative,29,REP,James Taylor,42126
+Maricopa,State Representative,29,DEM,Christine Marie Scianna,44612
+La Paz,State Representative,30,REP,Mike Gannuscio,2900
+Maricopa,State Representative,30,REP,Mike Gannuscio,2334
+Mohave,State Representative,30,REP,Mike Gannuscio,49485
+Yavapai,State Representative,30,REP,Mike Gannuscio,1044
+La Paz,State Representative,30,REP,David Rose,3114
+Maricopa,State Representative,30,REP,David Rose,2105
+Mohave,State Representative,30,REP,David Rose,47190
+Yavapai,State Representative,30,REP,David Rose,946
+La Paz,State Representative,30,DEM,Brian McMahan,1658
+Maricopa,State Representative,30,DEM,Brian McMahan,934
+Mohave,State Representative,30,DEM,Brian McMahan,20328
+Yavapai,State Representative,30,DEM,Brian McMahan,372
+Apache,Judicial Retention,Supreme Court - John Lopez IV,,Yes,14860
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,Yes,29205
+Coconino,Judicial Retention,Supreme Court - John Lopez IV,,Yes,26028
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,Yes,13335
+Graham,Judicial Retention,Supreme Court - John Lopez IV,,Yes,7103
+Greenlee,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1302
+La Paz,Judicial Retention,Supreme Court - John Lopez IV,,Yes,3059
+Maricopa,Judicial Retention,Supreme Court - John Lopez IV,,Yes,621676
+Mohave,Judicial Retention,Supreme Court - John Lopez IV,,Yes,48930
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,Yes,23507
+Pima,Judicial Retention,Supreme Court - John Lopez IV,,Yes,189480
+Pinal,Judicial Retention,Supreme Court - John Lopez IV,,Yes,91600
+Santa Cruz,Judicial Retention,Supreme Court - John Lopez IV,,Yes,8372
+Yavapai,Judicial Retention,Supreme Court - John Lopez IV,,Yes,72783
+Yuma,Judicial Retention,Supreme Court - John Lopez IV,,Yes,29558
+Apache,Judicial Retention,Supreme Court - John Lopez IV,,No,8238
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,No,9826
+Coconino,Judicial Retention,Supreme Court - John Lopez IV,,No,18676
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,No,3819
+Graham,Judicial Retention,Supreme Court - John Lopez IV,,No,1873
+Greenlee,Judicial Retention,Supreme Court - John Lopez IV,,No,468
+La Paz,Judicial Retention,Supreme Court - John Lopez IV,,No,1054
+Maricopa,Judicial Retention,Supreme Court - John Lopez IV,,No,523922
+Mohave,Judicial Retention,Supreme Court - John Lopez IV,,No,12164
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,No,9677
+Pima,Judicial Retention,Supreme Court - John Lopez IV,,No,144639
+Pinal,Judicial Retention,Supreme Court - John Lopez IV,,No,43420
+Santa Cruz,Judicial Retention,Supreme Court - John Lopez IV,,No,4011
+Yavapai,Judicial Retention,Supreme Court - John Lopez IV,,No,19144
+Yuma,Judicial Retention,Supreme Court - John Lopez IV,,No,10898
+Maricopa,Judicial Retention,Michael Catlett,,Yes,631796
+Maricopa,Judicial Retention,Michael Catlett,,No,391387
+Maricopa,Judicial Retention,Anni Hill Foster,,Yes,524544
+Maricopa,Judicial Retention,Anni Hill Foster,,No,529790
+Maricopa,Judicial Retention,Randall Howe,,Yes,691104
+Maricopa,Judicial Retention,Randall Howe,,No,304028
+Maricopa,Judicial Retention,Andrew Jacobs,,Yes,646221
+Maricopa,Judicial Retention,Andrew Jacobs,,No,382332
+Maricopa,Judicial Retention,Daniel Kiley,,Yes,629342
+Maricopa,Judicial Retention,Daniel Kiley,,No,366387
+Maricopa,Judicial Retention,James Morse Jr.,,Yes,603271
+Maricopa,Judicial Retention,James Morse Jr.,,No,412396
+Maricopa,Judicial Retention,Jennifer Perkins,,Yes,576502
+Maricopa,Judicial Retention,Jennifer Perkins,,No,478179
+Maricopa,Judicial Retention,David Weinzweig,,Yes,552314
+Maricopa,Judicial Retention,David Weinzweig,,No,495934
+Pima,Judicial Retention,Sean Brearcliffe,,Yes,181175
+Pima,Judicial Retention,Sean Brearcliffe,,No,149368
+Cochise,Judicial Retention,Karl Eppich,,Yes,29525
+Gila,Judicial Retention,Karl Eppich,,Yes,13262
+Graham,Judicial Retention,Karl Eppich,,Yes,6950
+Greenlee,Judicial Retention,Karl Eppich,,Yes,1298
+Pinal,Judicial Retention,Karl Eppich,,Yes,94069
+Santa Cruz,Judicial Retention,Karl Eppich,,Yes,8191
+Cochise,Judicial Retention,Karl Eppich,,No,8833
+Gila,Judicial Retention,Karl Eppich,,No,3571
+Graham,Judicial Retention,Karl Eppich,,No,1887
+Greenlee,Judicial Retention,Karl Eppich,,No,448
+Pinal,Judicial Retention,Karl Eppich,,No,38025
+Santa Cruz,Judicial Retention,Karl Eppich,,No,3992
+Cochise,Judicial Retention,Lacey Stover Gard,,Yes,29297
+Gila,Judicial Retention,Lacey Stover Gard,,Yes,13338
+Graham,Judicial Retention,Lacey Stover Gard,,Yes,6977
+Greenlee,Judicial Retention,Lacey Stover Gard,,Yes,1301
+Pinal,Judicial Retention,Lacey Stover Gard,,Yes,94451
+Santa Cruz,Judicial Retention,Lacey Stover Gard,,Yes,8321
+Cochise,Judicial Retention,Lacey Stover Gard,,No,8384
+Gila,Judicial Retention,Lacey Stover Gard,,No,3497
+Graham,Judicial Retention,Lacey Stover Gard,,No,1858
+Greenlee,Judicial Retention,Lacey Stover Gard,,No,444
+Pinal,Judicial Retention,Lacey Stover Gard,,No,37661
+Santa Cruz,Judicial Retention,Lacey Stover Gard,,No,3705
+Pima,Judicial Retention,Michael Kelly,,Yes,208405
+Pima,Judicial Retention,Michael Kelly,,No,113073
+Cochise,Judicial Retention,Christopher O'Neil,,Yes,29310
+Gila,Judicial Retention,Christopher O'Neil,,Yes,13342
+Graham,Judicial Retention,Christopher O'Neil,,Yes,6982
+Greenlee,Judicial Retention,Christopher O'Neil,,Yes,1314
+Pinal,Judicial Retention,Christopher O'Neil,,Yes,97364
+Santa Cruz,Judicial Retention,Christopher O'Neil,,Yes,8412
+Cochise,Judicial Retention,Christopher O'Neil,,No,8052
+Gila,Judicial Retention,Christopher O'Neil,,No,3350
+Graham,Judicial Retention,Christopher O'Neil,,No,1711
+Greenlee,Judicial Retention,Christopher O'Neil,,No,421
+Pinal,Judicial Retention,Christopher O'Neil,,No,34906
+Santa Cruz,Judicial Retention,Christopher O'Neil,,No,3631
+Pima,Judicial Retention,Jeffrey Sklar,,Yes,207523
+Pima,Judicial Retention,Jeffrey Sklar,,No,114371
+Apache,Proposition 141,,,Yes,10905
+Cochise,Proposition 141,,,Yes,26923
+Coconino,Proposition 141,,,Yes,22608
+Gila,Proposition 141,,,Yes,12555
+Graham,Proposition 141,,,Yes,5942
+Greenlee,Proposition 141,,,Yes,1083
+La Paz,Proposition 141,,,Yes,3072
+Maricopa,Proposition 141,,,Yes,719903
+Mohave,Proposition 141,,,Yes,48249
+Navajo,Proposition 141,,,Yes,20392
+Pima,Proposition 141,,,Yes,183720
+Pinal,Proposition 141,,,Yes,87771
+Santa Cruz,Proposition 141,,,Yes,6559
+Yavapai,Proposition 141,,,Yes,70977
+Yuma,Proposition 141,,,Yes,24891
+Apache,Proposition 141,,,No,14462
+Cochise,Proposition 141,,,No,17911
+Coconino,Proposition 141,,,No,31182
+Gila,Proposition 141,,,No,7490
+Graham,Proposition 141,,,No,4084
+Greenlee,Proposition 141,,,No,912
+La Paz,Proposition 141,,,No,1909
+Maricopa,Proposition 141,,,No,727165
+Mohave,Proposition 141,,,No,27319
+Navajo,Proposition 141,,,No,18484
+Pima,Proposition 141,,,No,207482
+Pinal,Proposition 141,,,No,65414
+Santa Cruz,Proposition 141,,,No,6850
+Yavapai,Proposition 141,,,No,45261
+Yuma,Proposition 141,,,No,21134
+Apache,Proposition 142,,,Yes,10339
+Cochise,Proposition 142,,,Yes,20822
+Coconino,Proposition 142,,,Yes,17185
+Gila,Proposition 142,,,Yes,10567
+Graham,Proposition 142,,,Yes,5078
+Greenlee,Proposition 142,,,Yes,876
+La Paz,Proposition 142,,,Yes,2402
+Maricopa,Proposition 142,,,Yes,575103
+Mohave,Proposition 142,,,Yes,39768
+Navajo,Proposition 142,,,Yes,17813
+Pima,Proposition 142,,,Yes,134388
+Pinal,Proposition 142,,,Yes,69072
+Santa Cruz,Proposition 142,,,Yes,4612
+Yavapai,Proposition 142,,,Yes,56171
+Yuma,Proposition 142,,,Yes,19020
+Apache,Proposition 142,,,No,15085
+Cochise,Proposition 142,,,No,24011
+Coconino,Proposition 142,,,No,36789
+Gila,Proposition 142,,,No,9608
+Graham,Proposition 142,,,No,4936
+Greenlee,Proposition 142,,,No,1133
+La Paz,Proposition 142,,,No,2528
+Maricopa,Proposition 142,,,No,879633
+Mohave,Proposition 142,,,No,36173
+Navajo,Proposition 142,,,No,20889
+Pima,Proposition 142,,,No,260194
+Pinal,Proposition 142,,,No,84412
+Santa Cruz,Proposition 142,,,No,8815
+Yavapai,Proposition 142,,,No,59646
+Yuma,Proposition 142,,,No,26903
+Apache,Proposition 144,,,Yes,12845
+Cochise,Proposition 144,,,Yes,25525
+Coconino,Proposition 144,,,Yes,20075
+Gila,Proposition 144,,,Yes,13137
+Graham,Proposition 144,,,Yes,6700
+Greenlee,Proposition 144,,,Yes,1135
+La Paz,Proposition 144,,,Yes,3459
+Maricopa,Proposition 144,,,Yes,664157
+Mohave,Proposition 144,,,Yes,54297
+Navajo,Proposition 144,,,Yes,22510
+Pima,Proposition 144,,,Yes,154211
+Pinal,Proposition 144,,,Yes,85171
+Santa Cruz,Proposition 144,,,Yes,5334
+Yavapai,Proposition 144,,,Yes,69916
+Yuma,Proposition 144,,,Yes,23825
+Apache,Proposition 144,,,No,13363
+Cochise,Proposition 144,,,No,19630
+Coconino,Proposition 144,,,No,34288
+Gila,Proposition 144,,,No,7318
+Graham,Proposition 144,,,No,3406
+Greenlee,Proposition 144,,,No,902
+La Paz,Proposition 144,,,No,1663
+Maricopa,Proposition 144,,,No,815672
+Mohave,Proposition 144,,,No,22271
+Navajo,Proposition 144,,,No,16763
+Pima,Proposition 144,,,No,243504
+Pinal,Proposition 144,,,No,71015
+Santa Cruz,Proposition 144,,,No,8159
+Yavapai,Proposition 144,,,No,46750
+Yuma,Proposition 144,,,No,22314
+Apache,Proposition 316,,,Yes,12744
+Cochise,Proposition 316,,,Yes,31092
+Coconino,Proposition 316,,,Yes,27989
+Gila,Proposition 316,,,Yes,15064
+Graham,Proposition 316,,,Yes,7109
+Greenlee,Proposition 316,,,Yes,1337
+La Paz,Proposition 316,,,Yes,3664
+Maricopa,Proposition 316,,,Yes,900015
+Mohave,Proposition 316,,,Yes,56792
+Navajo,Proposition 316,,,Yes,23947
+Pima,Proposition 316,,,Yes,225341
+Pinal,Proposition 316,,,Yes,108314
+Santa Cruz,Proposition 316,,,Yes,8169
+Yavapai,Proposition 316,,,Yes,81811
+Yuma,Proposition 316,,,Yes,30029
+Apache,Proposition 316,,,No,13337
+Cochise,Proposition 316,,,No,13739
+Coconino,Proposition 316,,,No,25650
+Gila,Proposition 316,,,No,5305
+Graham,Proposition 316,,,No,3077
+Greenlee,Proposition 316,,,No,670
+La Paz,Proposition 316,,,No,1386
+Maricopa,Proposition 316,,,No,569504
+Mohave,Proposition 316,,,No,19515
+Navajo,Proposition 316,,,No,15293
+Pima,Proposition 316,,,No,168055
+Pinal,Proposition 316,,,No,46249
+Santa Cruz,Proposition 316,,,No,5401
+Yavapai,Proposition 316,,,No,34116
+Yuma,Proposition 316,,,No,15285
+Apache,Proposition 317,,,Yes,15205
+Cochise,Proposition 317,,,Yes,30225
+Coconino,Proposition 317,,,Yes,24312
+Gila,Proposition 317,,,Yes,15156
+Graham,Proposition 317,,,Yes,7663
+Greenlee,Proposition 317,,,Yes,1385
+La Paz,Proposition 317,,,Yes,3948
+Maricopa,Proposition 317,,,Yes,807211
+Mohave,Proposition 317,,,Yes,60747
+Navajo,Proposition 317,,,Yes,26239
+Pima,Proposition 317,,,Yes,191637
+Pinal,Proposition 317,,,Yes,102504
+Santa Cruz,Proposition 317,,,Yes,7283
+Yavapai,Proposition 317,,,Yes,81002
+Yuma,Proposition 317,,,Yes,29657
+Apache,Proposition 317,,,No,10869
+Cochise,Proposition 317,,,No,14643
+Coconino,Proposition 317,,,No,29774
+Gila,Proposition 317,,,No,5205
+Graham,Proposition 317,,,No,2457
+Greenlee,Proposition 317,,,No,645
+La Paz,Proposition 317,,,No,1163
+Maricopa,Proposition 317,,,No,669331
+Mohave,Proposition 317,,,No,16037
+Navajo,Proposition 317,,,No,13061
+Pima,Proposition 317,,,No,200287
+Pinal,Proposition 317,,,No,52685
+Santa Cruz,Proposition 317,,,No,6331
+Yavapai,Proposition 317,,,No,35028
+Yuma,Proposition 317,,,No,16448
+Apache,Proposition 318,,,Yes,14706
+Cochise,Proposition 318,,,Yes,31199
+Coconino,Proposition 318,,,Yes,24968
+Gila,Proposition 318,,,Yes,15430
+Graham,Proposition 318,,,Yes,7885
+Greenlee,Proposition 318,,,Yes,1435
+La Paz,Proposition 318,,,Yes,4004
+Maricopa,Proposition 318,,,Yes,843041
+Mohave,Proposition 318,,,Yes,61580
+Navajo,Proposition 318,,,Yes,26446
+Pima,Proposition 318,,,Yes,200916
+Pinal,Proposition 318,,,Yes,105343
+Santa Cruz,Proposition 318,,,Yes,7776
+Yavapai,Proposition 318,,,Yes,84169
+Yuma,Proposition 318,,,Yes,31046
+Apache,Proposition 318,,,No,11282
+Cochise,Proposition 318,,,No,13539
+Coconino,Proposition 318,,,No,29166
+Gila,Proposition 318,,,No,4973
+Graham,Proposition 318,,,No,2325
+Greenlee,Proposition 318,,,No,600
+La Paz,Proposition 318,,,No,1100
+Maricopa,Proposition 318,,,No,638236
+Mohave,Proposition 318,,,No,15314
+Navajo,Proposition 318,,,No,12872
+Pima,Proposition 318,,,No,193465
+Pinal,Proposition 318,,,No,49608
+Santa Cruz,Proposition 318,,,No,5828
+Yavapai,Proposition 318,,,No,32296
+Yuma,Proposition 318,,,No,15232
+Apache,Proposition 319,,,Yes,13556
+Cochise,Proposition 319,,,Yes,28921
+Coconino,Proposition 319,,,Yes,28416
+Gila,Proposition 319,,,Yes,13498
+Graham,Proposition 319,,,Yes,6470
+Greenlee,Proposition 319,,,Yes,1266
+La Paz,Proposition 319,,,Yes,3329
+Maricopa,Proposition 319,,,Yes,938166
+Mohave,Proposition 319,,,Yes,50729
+Navajo,Proposition 319,,,Yes,23156
+Pima,Proposition 319,,,Yes,225820
+Pinal,Proposition 319,,,Yes,101062
+Santa Cruz,Proposition 319,,,Yes,7520
+Yavapai,Proposition 319,,,Yes,74123
+Yuma,Proposition 319,,,Yes,27565
+Apache,Proposition 319,,,No,12476
+Cochise,Proposition 319,,,No,15441
+Coconino,Proposition 319,,,No,25372
+Gila,Proposition 319,,,No,6809
+Graham,Proposition 319,,,No,3652
+Greenlee,Proposition 319,,,No,762
+La Paz,Proposition 319,,,No,1737
+Maricopa,Proposition 319,,,No,534675
+Mohave,Proposition 319,,,No,25603
+Navajo,Proposition 319,,,No,16011
+Pima,Proposition 319,,,No,166346
+Pinal,Proposition 319,,,No,53547
+Santa Cruz,Proposition 319,,,No,5849
+Yavapai,Proposition 319,,,No,41545
+Yuma,Proposition 319,,,No,18546
+Apache,Proposition 320,,,Yes,12169
+Cochise,Proposition 320,,,Yes,24610
+Coconino,Proposition 320,,,Yes,20309
+Gila,Proposition 320,,,Yes,12260
+Graham,Proposition 320,,,Yes,5437
+Greenlee,Proposition 320,,,Yes,979
+La Paz,Proposition 320,,,Yes,3150
+Maricopa,Proposition 320,,,Yes,683417
+Mohave,Proposition 320,,,Yes,49007
+Navajo,Proposition 320,,,Yes,19978
+Pima,Proposition 320,,,Yes,160086
+Pinal,Proposition 320,,,Yes,83433
+Santa Cruz,Proposition 320,,,Yes,6099
+Yavapai,Proposition 320,,,Yes,65533
+Yuma,Proposition 320,,,Yes,23341
+Apache,Proposition 320,,,No,13616
+Cochise,Proposition 320,,,No,19357
+Coconino,Proposition 320,,,No,32901
+Gila,Proposition 320,,,No,7632
+Graham,Proposition 320,,,No,4618
+Greenlee,Proposition 320,,,No,1023
+La Paz,Proposition 320,,,No,1766
+Maricopa,Proposition 320,,,No,763618
+Mohave,Proposition 320,,,No,25782
+Navajo,Proposition 320,,,No,17944
+Pima,Proposition 320,,,No,226550
+Pinal,Proposition 320,,,No,69512
+Santa Cruz,Proposition 320,,,No,7153
+Yavapai,Proposition 320,,,No,48535
+Yuma,Proposition 320,,,No,22082
