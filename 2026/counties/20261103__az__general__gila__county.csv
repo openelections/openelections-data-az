@@ -1,0 +1,176 @@
+county,office,district,party,candidate,votes,election_day,early_voting,provisional
+Gila,Registered Voters,,,,34245,,,
+Gila,Ballots Cast,,,,21130,3901,17143,86
+Gila,Ballots Cast - Blank,,,,8,,,
+Gila,U.S. House,2,REP,Eli Crane,13225,2383,10801,41
+Gila,U.S. House,2,DEM,Jonathan Nez,7185,1364,5781,40
+Gila,U.S. House,2,LBT,Curtis Goodwin,419,94,323,2
+Gila,U.S. House,2,,Write-in,12,3,9,0
+Gila,U.S. House,2,,Over Votes,18,2,16,0
+Gila,U.S. House,2,,Under Votes,271,55,213,3
+Gila,Governor,,REP,Andy Biggs,12786,2332,10416,38
+Gila,Governor,,DEM,Katie Hobbs,7620,1408,6169,43
+Gila,Governor,,GRN,Risa Lombardo,197,52,143,2
+Gila,Governor,,NOL,Teri Ann Hourihan,274,42,230,2
+Gila,Governor,,,Write-in,7,2,5,0
+Gila,Governor,,,Over Votes,38,8,30,0
+Gila,Governor,,,Under Votes,208,57,150,1
+Gila,State Senate,6,REP,Lloyd Johnson,149,95,52,2
+Gila,State Senate,6,DEM,Jamescita Peshlakai,1059,780,264,15
+Gila,State Senate,6,,Write-in,2,1,1,0
+Gila,State Senate,6,,Over Votes,1,0,1,0
+Gila,State Senate,6,,Under Votes,39,32,6,1
+Gila,State Senate,7,REP,Wendy Rogers,13378,2338,11000,40
+Gila,State Senate,7,DEM,"Michiel ""Mike"" Montiel",6120,603,5491,26
+Gila,State Senate,7,,Write-in,21,4,17,0
+Gila,State Senate,7,,Over Votes,1,0,1,0
+Gila,State Senate,7,,Under Votes,360,48,310,2
+Gila,State Representative,6,DEM,Mae Peshlakai,923,674,238,11
+Gila,State Representative,6,DEM,Ian Teller,706,497,198,11
+Gila,State Representative,6,GRN,Brendan Trachsel,80,49,31,0
+Gila,State Representative,6,,Write-in,14,3,10,1
+Gila,State Representative,6,,Over Votes,0,0,0,0
+Gila,State Representative,6,,Under Votes,777,593,171,13
+Gila,State Representative,7,REP,"Walter ""Walt"" Blackman",12876,2165,10675,36
+Gila,State Representative,7,REP,David Cook Sr.,12014,1941,10043,30
+Gila,State Representative,7,DEM,"Samuel ""Sam"" Martin",5787,552,5208,27
+Gila,State Representative,7,GRN,Richard Grayson,2268,211,2050,7
+Gila,State Representative,7,,Write-in,30,8,22,0
+Gila,State Representative,7,,Over Votes,6,2,4,0
+Gila,State Representative,7,,Under Votes,6779,1107,5636,36
+Gila,Secretary of State,,REP,Alexander Kolodin,13047,2379,10629,39
+Gila,Secretary of State,,DEM,Adrian Fontes,7334,1352,5938,44
+Gila,Secretary of State,,GRN,Duwayne Collier,349,80,267,2
+Gila,Secretary of State,,,Write-in,5,2,3,0
+Gila,Secretary of State,,,Over Votes,8,1,7,0
+Gila,Secretary of State,,,Under Votes,387,87,299,1
+Gila,Attorney General,,REP,Warren Petersen,13188,2421,10722,45
+Gila,Attorney General,,DEM,Kris Mayes,7470,1393,6038,39
+Gila,Attorney General,,,Write-in,14,3,11,0
+Gila,Attorney General,,,Over Votes,1,0,1,0
+Gila,Attorney General,,,Under Votes,457,84,371,2
+Gila,State Treasurer,,REP,Elijah Norton,13532,2474,11018,40
+Gila,State Treasurer,,DEM,Nick Mansour,7003,1319,5641,43
+Gila,State Treasurer,,,Write-in,25,8,17,0
+Gila,State Treasurer,,,Over Votes,1,1,0,0
+Gila,State Treasurer,,,Under Votes,569,99,467,3
+Gila,Superintendent of Public Instruction,,REP,Kimberly Yee,13640,2455,11144,41
+Gila,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,6992,1339,5611,42
+Gila,Superintendent of Public Instruction,,,Write-in,25,7,17,1
+Gila,Superintendent of Public Instruction,,,Over Votes,3,0,3,0
+Gila,Superintendent of Public Instruction,,,Under Votes,470,100,368,2
+Gila,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",13438,2400,10995,43
+Gila,State Mine Inspector,,DEM,Brian Matlock,7004,1376,5588,40
+Gila,State Mine Inspector,,,Write-in,28,6,22,0
+Gila,State Mine Inspector,,,Over Votes,2,0,2,0
+Gila,State Mine Inspector,,,Under Votes,658,119,536,3
+Gila,Corporation Commissioner,,REP,Ralph Heap,11999,2033,9938,28
+Gila,Corporation Commissioner,,REP,Kevin Thompson,12730,2221,10471,38
+Gila,Corporation Commissioner,,DEM,Jonathon Hill,6340,1094,5207,39
+Gila,Corporation Commissioner,,DEM,Clara Pratte,6497,1101,5362,34
+Gila,Corporation Commissioner,,GRN,Mike Cease,585,113,470,2
+Gila,Corporation Commissioner,,,Write-in,16,5,11,0
+Gila,Corporation Commissioner,,,Over Votes,30,2,28,0
+Gila,Corporation Commissioner,,,Under Votes,4063,1233,2799,31
+Gila,County Recorder,,REP,Wendy Mannigel-Smith,16075,3006,13010,59
+Gila,County Recorder,,,Write-in,208,68,138,2
+Gila,County Recorder,,,Over Votes,3,1,2,0
+Gila,County Recorder,,,Under Votes,4844,826,3993,25
+Gila,Clerk of the Superior Court,,DEM,"Anita ""Annie"" Escobedo",8520,1643,6830,47
+Gila,Clerk of the Superior Court,,IND,Yvette Hoffman,8835,1548,7267,20
+Gila,Clerk of the Superior Court,,,Write-in,153,37,114,2
+Gila,Clerk of the Superior Court,,,Over Votes,4,2,2,0
+Gila,Clerk of the Superior Court,,,Under Votes,3618,671,2930,17
+Gila,Justice of the Peace,Globe Regional,DEM,Jordan Reardon,4685,1425,3226,34
+Gila,Justice of the Peace,Globe Regional,,Write-in,188,64,124,0
+Gila,Justice of the Peace,Globe Regional,,Over Votes,2,1,1,0
+Gila,Justice of the Peace,Globe Regional,,Under Votes,1578,377,1192,9
+Gila,Justice of the Peace,Payson Regional,REP,(Donny) Donald Garvin,11809,1781,9990,38
+Gila,Justice of the Peace,Payson Regional,,Write-in,127,24,103,0
+Gila,Justice of the Peace,Payson Regional,,Over Votes,4,2,2,0
+Gila,Justice of the Peace,Payson Regional,,Under Votes,2737,227,2505,5
+Gila,Constable,Globe Regional,DEM,Ruben Mancha,4721,1440,3245,36
+Gila,Constable,Globe Regional,,Write-in,182,61,121,0
+Gila,Constable,Globe Regional,,Over Votes,1,0,1,0
+Gila,Constable,Globe Regional,,Under Votes,1549,366,1176,7
+Gila,Constable,Payson Regional,REP,Tony McDaniel,11977,1810,10128,39
+Gila,Constable,Payson Regional,,Write-in,111,19,92,0
+Gila,Constable,Payson Regional,,Over Votes,0,0,0,0
+Gila,Constable,Payson Regional,,Under Votes,2589,205,2380,4
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,Yes,13335,2394,10895,46
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,No,3819,842,2956,21
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,4,0,4,0
+Gila,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,3972,665,3288,19
+Gila,Judicial Retention,Karl Eppich,,Yes,13262,2335,10881,46
+Gila,Judicial Retention,Karl Eppich,,No,3571,847,2704,20
+Gila,Judicial Retention,Karl Eppich,,Over Votes,2,0,2,0
+Gila,Judicial Retention,Karl Eppich,,Under Votes,4295,719,3556,20
+Gila,Judicial Retention,Lacey Stover Gard,,Yes,13338,2336,10953,49
+Gila,Judicial Retention,Lacey Stover Gard,,No,3497,842,2638,17
+Gila,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0
+Gila,Judicial Retention,Lacey Stover Gard,,Under Votes,4295,723,3552,20
+Gila,Judicial Retention,Christopher O'Neil,,Yes,13342,2337,10956,49
+Gila,Judicial Retention,Christopher O'Neil,,No,3350,808,2525,17
+Gila,Judicial Retention,Christopher O'Neil,,Over Votes,4,1,3,0
+Gila,Judicial Retention,Christopher O'Neil,,Under Votes,4434,755,3659,20
+Gila,Judge of the Superior Court,2,,Timothy Wright,15212,2797,12360,55
+Gila,Judge of the Superior Court,2,,Write-in,333,79,250,4
+Gila,Judge of the Superior Court,2,,Over Votes,4,1,3,0
+Gila,Judge of the Superior Court,2,,Under Votes,5581,1024,4530,27
+Gila,Board Member,Payson Unified School District #10,,Michell Marinelli,3769,439,3324,6
+Gila,Board Member,Payson Unified School District #10,,Alison Nordquist,4681,547,4129,5
+Gila,Board Member,Payson Unified School District #10,,Katy Taylor,5305,623,4669,13
+Gila,Board Member,Payson Unified School District #10,,Write-in,115,24,90,1
+Gila,Board Member,Payson Unified School District #10,,Over Votes,10,2,8,0
+Gila,Board Member,Payson Unified School District #10,,Under Votes,8830,1139,7660,31
+Gila,Councilmember,Town of Miami,,Dan Moat,277,60,214,3
+Gila,Councilmember,Town of Miami,,Over Votes,0,0,0,0
+Gila,Councilmember,Town of Miami,,Under Votes,108,18,88,2
+Gila,Proposition 141,,,Yes,12555,2275,10236,44
+Gila,Proposition 141,,,No,7490,1431,6024,35
+Gila,Proposition 141,,,Over Votes,7,0,7,0
+Gila,Proposition 141,,,Under Votes,1078,195,876,7
+Gila,Proposition 142,,,Yes,10567,1944,8587,36
+Gila,Proposition 142,,,No,9608,1740,7825,43
+Gila,Proposition 142,,,Over Votes,3,0,3,0
+Gila,Proposition 142,,,Under Votes,952,217,728,7
+Gila,Proposition 144,,,Yes,13137,2642,10441,54
+Gila,Proposition 144,,,No,7318,1099,6190,29
+Gila,Proposition 144,,,Over Votes,4,1,3,0
+Gila,Proposition 144,,,Under Votes,671,159,509,3
+Gila,Proposition 316,,,Yes,15064,2651,12361,52
+Gila,Proposition 316,,,No,5305,1049,4226,30
+Gila,Proposition 316,,,Over Votes,5,0,5,0
+Gila,Proposition 316,,,Under Votes,756,201,551,4
+Gila,Proposition 317,,,Yes,15156,2791,12309,56
+Gila,Proposition 317,,,No,5205,914,4265,26
+Gila,Proposition 317,,,Over Votes,1,0,1,0
+Gila,Proposition 317,,,Under Votes,768,196,568,4
+Gila,Proposition 318,,,Yes,15430,2856,12518,56
+Gila,Proposition 318,,,No,4973,877,4071,25
+Gila,Proposition 318,,,Over Votes,1,0,1,0
+Gila,Proposition 318,,,Under Votes,726,168,553,5
+Gila,Proposition 319,,,Yes,13498,2576,10864,58
+Gila,Proposition 319,,,No,6809,1129,5659,21
+Gila,Proposition 319,,,Over Votes,3,0,3,0
+Gila,Proposition 319,,,Under Votes,820,196,617,7
+Gila,Proposition 320,,,Yes,12260,2283,9936,41
+Gila,Proposition 320,,,No,7632,1340,6256,36
+Gila,Proposition 320,,,Over Votes,4,0,4,0
+Gila,Proposition 320,,,Under Votes,1234,278,947,9
+Gila,Proposition 422,Town of Miami,,Yes,221,44,176,1
+Gila,Proposition 422,Town of Miami,,No,136,29,103,4
+Gila,Proposition 422,Town of Miami,,Over Votes,0,0,0,0
+Gila,Proposition 422,Town of Miami,,Under Votes,28,5,23,0
+Gila,Proposition 423,Town of Miami,,Yes,223,41,181,1
+Gila,Proposition 423,Town of Miami,,No,131,30,97,4
+Gila,Proposition 423,Town of Miami,,Over Votes,0,0,0,0
+Gila,Proposition 423,Town of Miami,,Under Votes,31,7,24,0
+Gila,Proposition 425,,,Yes,13340,2365,10927,48
+Gila,Proposition 425,,,No,6215,1198,4988,29
+Gila,Proposition 425,,,Over Votes,2,1,1,0
+Gila,Proposition 425,,,Under Votes,1573,337,1227,9
+Gila,Proposition 426,Payson Unified School District #10,,Yes,4285,540,3730,15
+Gila,Proposition 426,Payson Unified School District #10,,No,6405,749,5646,10
+Gila,Proposition 426,Payson Unified School District #10,,Over Votes,3,0,3,0
+Gila,Proposition 426,Payson Unified School District #10,,Under Votes,662,98,561,3

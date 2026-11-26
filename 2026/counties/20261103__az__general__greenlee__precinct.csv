@@ -1,0 +1,807 @@
+county,precinct,office,district,party,candidate,votes,election_day,early_voting,provisional,late_early_voting
+Greenlee,001 Eagle,Registered Voters,,,,21,,,,
+Greenlee,001 Eagle,Ballots Cast,,,,20,4,5,0,11
+Greenlee,001 Eagle,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,001 Eagle,U.S. House,6,REP,Juan Ciscomani,17,3,3,0,11
+Greenlee,001 Eagle,U.S. House,6,DEM,Joanna Mendoza,3,1,2,0,0
+Greenlee,001 Eagle,U.S. House,6,LBT,Jereme Lance Peters,0,0,0,0,0
+Greenlee,001 Eagle,U.S. House,6,GRN,Gary Swing,0,0,0,0,0
+Greenlee,001 Eagle,U.S. House,6,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,U.S. House,6,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,U.S. House,6,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Governor,,REP,Andy Biggs,17,3,3,0,11
+Greenlee,001 Eagle,Governor,,DEM,Katie Hobbs,3,1,2,0,0
+Greenlee,001 Eagle,Governor,,GRN,Risa Lombardo,0,0,0,0,0
+Greenlee,001 Eagle,Governor,,NOL,Teri Ann Hourihan,0,0,0,0,0
+Greenlee,001 Eagle,Governor,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Governor,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Governor,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Senate,19,REP,Gail Griffin,18,4,3,0,11
+Greenlee,001 Eagle,State Senate,19,DEM,Bob Karp,2,0,2,0,0
+Greenlee,001 Eagle,State Senate,19,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Senate,19,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Representative,19,REP,Lupe Diaz,18,4,3,0,11
+Greenlee,001 Eagle,State Representative,19,REP,David Gowan,15,3,3,0,9
+Greenlee,001 Eagle,State Representative,19,DEM,Jackie Anderson,2,0,2,0,0
+Greenlee,001 Eagle,State Representative,19,DEM,Aiden Swallow,2,0,2,0,0
+Greenlee,001 Eagle,State Representative,19,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Representative,19,,Under Votes,3,1,0,0,2
+Greenlee,001 Eagle,Secretary of State,,REP,Alexander Kolodin,18,4,3,0,11
+Greenlee,001 Eagle,Secretary of State,,DEM,Adrian Fontes,2,0,2,0,0
+Greenlee,001 Eagle,Secretary of State,,GRN,Duwayne Collier,0,0,0,0,0
+Greenlee,001 Eagle,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Secretary of State,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Secretary of State,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Attorney General,,REP,Warren Petersen,18,4,3,0,11
+Greenlee,001 Eagle,Attorney General,,DEM,Kris Mayes,2,0,2,0,0
+Greenlee,001 Eagle,Attorney General,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Attorney General,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Treasurer,,REP,Elijah Norton,17,3,3,0,11
+Greenlee,001 Eagle,State Treasurer,,DEM,Nick Mansour,3,1,2,0,0
+Greenlee,001 Eagle,State Treasurer,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,State Treasurer,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Treasurer,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Superintendent of Public Instruction,,REP,Kimberly Yee,18,4,3,0,11
+Greenlee,001 Eagle,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,2,0,2,0,0
+Greenlee,001 Eagle,Superintendent of Public Instruction,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Superintendent of Public Instruction,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",18,4,3,0,11
+Greenlee,001 Eagle,State Mine Inspector,,DEM,Brian Matlock,2,0,2,0,0
+Greenlee,001 Eagle,State Mine Inspector,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,State Mine Inspector,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,REP,Ralph Heap,17,3,3,0,11
+Greenlee,001 Eagle,Corporation Commissioner,,REP,Kevin Thompson,16,2,3,0,11
+Greenlee,001 Eagle,Corporation Commissioner,,DEM,Jonathon Hill,1,0,1,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,DEM,Clara Pratte,2,0,2,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,GRN,Mike Cease,0,0,0,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,,Over Votes,2,2,0,0,0
+Greenlee,001 Eagle,Corporation Commissioner,,,Under Votes,2,1,1,0,0
+Greenlee,001 Eagle,Clerk of the Superior Court,,DEM,Madeline Montoya,9,2,3,0,4
+Greenlee,001 Eagle,Clerk of the Superior Court,,,Write-in,1,0,0,0,1
+Greenlee,001 Eagle,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Clerk of the Superior Court,,,Under Votes,10,2,2,0,6
+Greenlee,001 Eagle,Justice of the Peace,Precinct 1,IND,Ricardo Guerena,4,1,2,0,1
+Greenlee,001 Eagle,Justice of the Peace,Precinct 1,IND,Grace Nabor,14,3,2,0,9
+Greenlee,001 Eagle,Justice of the Peace,Precinct 1,,Write-in,0,0,0,0,0
+Greenlee,001 Eagle,Justice of the Peace,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Justice of the Peace,Precinct 1,,Under Votes,2,0,1,0,1
+Greenlee,001 Eagle,Constable,Precinct 1,IND,Manuel Nabor,12,2,3,0,7
+Greenlee,001 Eagle,Constable,Precinct 1,,Write-in,1,0,0,0,1
+Greenlee,001 Eagle,Constable,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Constable,Precinct 1,,Under Votes,7,2,2,0,3
+Greenlee,001 Eagle,Judicial Retention,Supreme Court - John Lopez IV,,Yes,11,3,2,0,6
+Greenlee,001 Eagle,Judicial Retention,Supreme Court - John Lopez IV,,No,4,1,1,0,2
+Greenlee,001 Eagle,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,5,0,2,0,3
+Greenlee,001 Eagle,Judicial Retention,Karl Eppich,,Yes,12,3,2,0,7
+Greenlee,001 Eagle,Judicial Retention,Karl Eppich,,No,2,1,0,0,1
+Greenlee,001 Eagle,Judicial Retention,Karl Eppich,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Judicial Retention,Karl Eppich,,Under Votes,6,0,3,0,3
+Greenlee,001 Eagle,Judicial Retention,Lacey Stover Gard,,Yes,12,3,2,0,7
+Greenlee,001 Eagle,Judicial Retention,Lacey Stover Gard,,No,3,1,1,0,1
+Greenlee,001 Eagle,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Judicial Retention,Lacey Stover Gard,,Under Votes,5,0,2,0,3
+Greenlee,001 Eagle,Judicial Retention,Christopher O'Neil,,Yes,13,4,2,0,7
+Greenlee,001 Eagle,Judicial Retention,Christopher O'Neil,,No,2,0,1,0,1
+Greenlee,001 Eagle,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Judicial Retention,Christopher O'Neil,,Under Votes,5,0,2,0,3
+Greenlee,001 Eagle,Judge of the Superior Court,,IND,Jeremy Ford,8,1,2,0,5
+Greenlee,001 Eagle,Judge of the Superior Court,,,Write-in,2,1,0,0,1
+Greenlee,001 Eagle,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Judge of the Superior Court,,,Under Votes,10,2,3,0,5
+Greenlee,001 Eagle,Proposition 141,,,Yes,15,3,2,0,10
+Greenlee,001 Eagle,Proposition 141,,,No,3,1,1,0,1
+Greenlee,001 Eagle,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 141,,,Under Votes,2,0,2,0,0
+Greenlee,001 Eagle,Proposition 142,,,Yes,13,2,4,0,7
+Greenlee,001 Eagle,Proposition 142,,,No,6,2,1,0,3
+Greenlee,001 Eagle,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 142,,,Under Votes,1,0,0,0,1
+Greenlee,001 Eagle,Proposition 144,,,Yes,17,3,3,0,11
+Greenlee,001 Eagle,Proposition 144,,,No,3,1,2,0,0
+Greenlee,001 Eagle,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 144,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 316,,,Yes,18,3,5,0,10
+Greenlee,001 Eagle,Proposition 316,,,No,2,1,0,0,1
+Greenlee,001 Eagle,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 316,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 317,,,Yes,18,3,4,0,11
+Greenlee,001 Eagle,Proposition 317,,,No,2,1,1,0,0
+Greenlee,001 Eagle,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 317,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 318,,,Yes,18,4,3,0,11
+Greenlee,001 Eagle,Proposition 318,,,No,1,0,1,0,0
+Greenlee,001 Eagle,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 318,,,Under Votes,1,0,1,0,0
+Greenlee,001 Eagle,Proposition 319,,,Yes,13,2,3,0,8
+Greenlee,001 Eagle,Proposition 319,,,No,7,2,2,0,3
+Greenlee,001 Eagle,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 319,,,Under Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 320,,,Yes,14,3,4,0,7
+Greenlee,001 Eagle,Proposition 320,,,No,5,1,1,0,3
+Greenlee,001 Eagle,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,001 Eagle,Proposition 320,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Registered Voters,,,,37,,,,
+Greenlee,002 Blue,Ballots Cast,,,,25,2,8,2,13
+Greenlee,002 Blue,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,002 Blue,U.S. House,6,REP,Juan Ciscomani,20,1,6,2,11
+Greenlee,002 Blue,U.S. House,6,DEM,Joanna Mendoza,4,1,2,0,1
+Greenlee,002 Blue,U.S. House,6,LBT,Jereme Lance Peters,0,0,0,0,0
+Greenlee,002 Blue,U.S. House,6,GRN,Gary Swing,0,0,0,0,0
+Greenlee,002 Blue,U.S. House,6,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,U.S. House,6,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,U.S. House,6,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Governor,,REP,Andy Biggs,20,1,6,2,11
+Greenlee,002 Blue,Governor,,DEM,Katie Hobbs,4,1,2,0,1
+Greenlee,002 Blue,Governor,,GRN,Risa Lombardo,0,0,0,0,0
+Greenlee,002 Blue,Governor,,NOL,Teri Ann Hourihan,0,0,0,0,0
+Greenlee,002 Blue,Governor,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Governor,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Governor,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,State Senate,19,REP,Gail Griffin,20,1,6,2,11
+Greenlee,002 Blue,State Senate,19,DEM,Bob Karp,4,1,2,0,1
+Greenlee,002 Blue,State Senate,19,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,State Senate,19,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,State Representative,19,REP,Lupe Diaz,19,1,6,1,11
+Greenlee,002 Blue,State Representative,19,REP,David Gowan,19,1,6,1,11
+Greenlee,002 Blue,State Representative,19,DEM,Jackie Anderson,3,1,2,0,0
+Greenlee,002 Blue,State Representative,19,DEM,Aiden Swallow,4,1,2,0,1
+Greenlee,002 Blue,State Representative,19,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,State Representative,19,,Under Votes,5,0,0,2,3
+Greenlee,002 Blue,Secretary of State,,REP,Alexander Kolodin,20,1,6,2,11
+Greenlee,002 Blue,Secretary of State,,DEM,Adrian Fontes,4,1,2,0,1
+Greenlee,002 Blue,Secretary of State,,GRN,Duwayne Collier,0,0,0,0,0
+Greenlee,002 Blue,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Secretary of State,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Secretary of State,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Attorney General,,REP,Warren Petersen,20,1,6,2,11
+Greenlee,002 Blue,Attorney General,,DEM,Kris Mayes,4,1,2,0,1
+Greenlee,002 Blue,Attorney General,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Attorney General,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,State Treasurer,,REP,Elijah Norton,20,1,6,2,11
+Greenlee,002 Blue,State Treasurer,,DEM,Nick Mansour,4,1,2,0,1
+Greenlee,002 Blue,State Treasurer,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,State Treasurer,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,State Treasurer,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Superintendent of Public Instruction,,REP,Kimberly Yee,20,1,6,2,11
+Greenlee,002 Blue,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,4,1,2,0,1
+Greenlee,002 Blue,Superintendent of Public Instruction,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Superintendent of Public Instruction,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",22,2,6,2,12
+Greenlee,002 Blue,State Mine Inspector,,DEM,Brian Matlock,2,0,2,0,0
+Greenlee,002 Blue,State Mine Inspector,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,State Mine Inspector,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Corporation Commissioner,,REP,Ralph Heap,19,1,6,2,10
+Greenlee,002 Blue,Corporation Commissioner,,REP,Kevin Thompson,20,2,6,0,12
+Greenlee,002 Blue,Corporation Commissioner,,DEM,Jonathon Hill,3,0,2,0,1
+Greenlee,002 Blue,Corporation Commissioner,,DEM,Clara Pratte,3,1,2,0,0
+Greenlee,002 Blue,Corporation Commissioner,,GRN,Mike Cease,0,0,0,0,0
+Greenlee,002 Blue,Corporation Commissioner,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Corporation Commissioner,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Corporation Commissioner,,,Under Votes,5,0,0,2,3
+Greenlee,002 Blue,Clerk of the Superior Court,,DEM,Madeline Montoya,14,2,6,1,5
+Greenlee,002 Blue,Clerk of the Superior Court,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Clerk of the Superior Court,,,Under Votes,11,0,2,1,8
+Greenlee,002 Blue,Justice of the Peace,Precinct 1,IND,Ricardo Guerena,3,0,1,0,2
+Greenlee,002 Blue,Justice of the Peace,Precinct 1,IND,Grace Nabor,15,2,3,1,9
+Greenlee,002 Blue,Justice of the Peace,Precinct 1,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Justice of the Peace,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Justice of the Peace,Precinct 1,,Under Votes,7,0,4,1,2
+Greenlee,002 Blue,Constable,Precinct 1,IND,Manuel Nabor,18,2,4,1,11
+Greenlee,002 Blue,Constable,Precinct 1,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Constable,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Constable,Precinct 1,,Under Votes,7,0,4,1,2
+Greenlee,002 Blue,Judicial Retention,Supreme Court - John Lopez IV,,Yes,15,1,4,1,9
+Greenlee,002 Blue,Judicial Retention,Supreme Court - John Lopez IV,,No,4,0,4,0,0
+Greenlee,002 Blue,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,6,1,0,1,4
+Greenlee,002 Blue,Judicial Retention,Karl Eppich,,Yes,17,1,4,1,11
+Greenlee,002 Blue,Judicial Retention,Karl Eppich,,No,4,0,4,0,0
+Greenlee,002 Blue,Judicial Retention,Karl Eppich,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Judicial Retention,Karl Eppich,,Under Votes,4,1,0,1,2
+Greenlee,002 Blue,Judicial Retention,Lacey Stover Gard,,Yes,18,1,5,1,11
+Greenlee,002 Blue,Judicial Retention,Lacey Stover Gard,,No,3,0,3,0,0
+Greenlee,002 Blue,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Judicial Retention,Lacey Stover Gard,,Under Votes,4,1,0,1,2
+Greenlee,002 Blue,Judicial Retention,Christopher O'Neil,,Yes,20,1,7,1,11
+Greenlee,002 Blue,Judicial Retention,Christopher O'Neil,,No,1,0,1,0,0
+Greenlee,002 Blue,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Judicial Retention,Christopher O'Neil,,Under Votes,4,1,0,1,2
+Greenlee,002 Blue,Judge of the Superior Court,,IND,Jeremy Ford,15,1,3,1,10
+Greenlee,002 Blue,Judge of the Superior Court,,,Write-in,0,0,0,0,0
+Greenlee,002 Blue,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Judge of the Superior Court,,,Under Votes,10,1,5,1,3
+Greenlee,002 Blue,Proposition 141,,,Yes,12,0,4,0,8
+Greenlee,002 Blue,Proposition 141,,,No,9,1,4,1,3
+Greenlee,002 Blue,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 141,,,Under Votes,4,1,0,1,2
+Greenlee,002 Blue,Proposition 142,,,Yes,13,0,4,1,8
+Greenlee,002 Blue,Proposition 142,,,No,7,2,4,0,1
+Greenlee,002 Blue,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 142,,,Under Votes,5,0,0,1,4
+Greenlee,002 Blue,Proposition 144,,,Yes,18,1,4,2,11
+Greenlee,002 Blue,Proposition 144,,,No,6,1,4,0,1
+Greenlee,002 Blue,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 144,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Proposition 316,,,Yes,20,2,4,2,12
+Greenlee,002 Blue,Proposition 316,,,No,4,0,4,0,0
+Greenlee,002 Blue,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 316,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Proposition 317,,,Yes,18,1,4,2,11
+Greenlee,002 Blue,Proposition 317,,,No,6,1,4,0,1
+Greenlee,002 Blue,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 317,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Proposition 318,,,Yes,18,1,4,2,11
+Greenlee,002 Blue,Proposition 318,,,No,6,1,4,0,1
+Greenlee,002 Blue,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 318,,,Under Votes,1,0,0,0,1
+Greenlee,002 Blue,Proposition 319,,,Yes,17,2,4,2,9
+Greenlee,002 Blue,Proposition 319,,,No,6,0,4,0,2
+Greenlee,002 Blue,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 319,,,Under Votes,2,0,0,0,2
+Greenlee,002 Blue,Proposition 320,,,Yes,16,1,4,0,11
+Greenlee,002 Blue,Proposition 320,,,No,7,1,4,1,1
+Greenlee,002 Blue,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,002 Blue,Proposition 320,,,Under Votes,2,0,0,1,1
+Greenlee,003 Clifton,Registered Voters,,,,1703,,,,
+Greenlee,003 Clifton,Ballots Cast,,,,744,208,484,3,49
+Greenlee,003 Clifton,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,003 Clifton,U.S. House,6,REP,Juan Ciscomani,326,136,164,1,25
+Greenlee,003 Clifton,U.S. House,6,DEM,Joanna Mendoza,390,65,299,2,24
+Greenlee,003 Clifton,U.S. House,6,LBT,Jereme Lance Peters,10,4,6,0,0
+Greenlee,003 Clifton,U.S. House,6,GRN,Gary Swing,10,2,8,0,0
+Greenlee,003 Clifton,U.S. House,6,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,U.S. House,6,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,U.S. House,6,,Under Votes,8,1,7,0,0
+Greenlee,003 Clifton,Governor,,REP,Andy Biggs,306,129,154,1,22
+Greenlee,003 Clifton,Governor,,DEM,Katie Hobbs,405,70,308,1,26
+Greenlee,003 Clifton,Governor,,GRN,Risa Lombardo,18,6,11,0,1
+Greenlee,003 Clifton,Governor,,NOL,Teri Ann Hourihan,6,2,4,0,0
+Greenlee,003 Clifton,Governor,,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,Governor,,,Over Votes,1,0,1,0,0
+Greenlee,003 Clifton,Governor,,,Under Votes,7,1,6,0,0
+Greenlee,003 Clifton,State Senate,19,REP,Gail Griffin,343,136,182,1,24
+Greenlee,003 Clifton,State Senate,19,DEM,Bob Karp,380,65,290,1,24
+Greenlee,003 Clifton,State Senate,19,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,State Senate,19,,Under Votes,20,7,12,0,1
+Greenlee,003 Clifton,State Representative,19,REP,Lupe Diaz,299,126,152,1,20
+Greenlee,003 Clifton,State Representative,19,REP,David Gowan,296,123,150,1,22
+Greenlee,003 Clifton,State Representative,19,DEM,Jackie Anderson,378,65,286,1,26
+Greenlee,003 Clifton,State Representative,19,DEM,Aiden Swallow,325,48,254,1,22
+Greenlee,003 Clifton,State Representative,19,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,State Representative,19,,Under Votes,188,54,126,0,8
+Greenlee,003 Clifton,Secretary of State,,REP,Alexander Kolodin,312,136,152,1,23
+Greenlee,003 Clifton,Secretary of State,,DEM,Adrian Fontes,397,66,305,1,25
+Greenlee,003 Clifton,Secretary of State,,GRN,Duwayne Collier,20,5,15,0,0
+Greenlee,003 Clifton,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,Secretary of State,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Secretary of State,,,Under Votes,14,1,12,0,1
+Greenlee,003 Clifton,Attorney General,,REP,Warren Petersen,322,138,161,1,22
+Greenlee,003 Clifton,Attorney General,,DEM,Kris Mayes,407,69,311,1,26
+Greenlee,003 Clifton,Attorney General,,,Write-in,1,0,1,0,0
+Greenlee,003 Clifton,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Attorney General,,,Under Votes,13,1,11,0,1
+Greenlee,003 Clifton,State Treasurer,,REP,Elijah Norton,334,140,172,1,21
+Greenlee,003 Clifton,State Treasurer,,DEM,Nick Mansour,390,66,298,1,25
+Greenlee,003 Clifton,State Treasurer,,,Write-in,1,0,1,0,0
+Greenlee,003 Clifton,State Treasurer,,,Over Votes,1,0,0,0,1
+Greenlee,003 Clifton,State Treasurer,,,Under Votes,17,2,13,0,2
+Greenlee,003 Clifton,Superintendent of Public Instruction,,REP,Kimberly Yee,315,133,155,1,26
+Greenlee,003 Clifton,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,418,73,322,1,22
+Greenlee,003 Clifton,Superintendent of Public Instruction,,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Superintendent of Public Instruction,,,Under Votes,10,2,7,0,1
+Greenlee,003 Clifton,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",337,139,173,1,24
+Greenlee,003 Clifton,State Mine Inspector,,DEM,Brian Matlock,394,66,304,1,23
+Greenlee,003 Clifton,State Mine Inspector,,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,State Mine Inspector,,,Under Votes,12,3,7,0,2
+Greenlee,003 Clifton,Corporation Commissioner,,REP,Ralph Heap,283,114,146,1,22
+Greenlee,003 Clifton,Corporation Commissioner,,REP,Kevin Thompson,297,130,144,1,22
+Greenlee,003 Clifton,Corporation Commissioner,,DEM,Jonathon Hill,352,63,265,1,23
+Greenlee,003 Clifton,Corporation Commissioner,,DEM,Clara Pratte,375,65,286,1,23
+Greenlee,003 Clifton,Corporation Commissioner,,GRN,Mike Cease,27,6,21,0,0
+Greenlee,003 Clifton,Corporation Commissioner,,,Write-in,0,0,0,0,0
+Greenlee,003 Clifton,Corporation Commissioner,,,Over Votes,2,0,2,0,0
+Greenlee,003 Clifton,Corporation Commissioner,,,Under Votes,150,38,104,0,8
+Greenlee,003 Clifton,Clerk of the Superior Court,,DEM,Madeline Montoya,598,152,409,1,36
+Greenlee,003 Clifton,Clerk of the Superior Court,,,Write-in,22,14,7,1,0
+Greenlee,003 Clifton,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Clerk of the Superior Court,,,Under Votes,123,42,68,0,13
+Greenlee,003 Clifton,Justice of the Peace,Precinct 1,IND,Ricardo Guerena,322,96,207,1,18
+Greenlee,003 Clifton,Justice of the Peace,Precinct 1,IND,Grace Nabor,391,103,258,1,29
+Greenlee,003 Clifton,Justice of the Peace,Precinct 1,,Write-in,2,2,0,0,0
+Greenlee,003 Clifton,Justice of the Peace,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Justice of the Peace,Precinct 1,,Under Votes,28,7,19,0,2
+Greenlee,003 Clifton,Constable,Precinct 1,IND,Manuel Nabor,594,174,379,2,39
+Greenlee,003 Clifton,Constable,Precinct 1,,Write-in,10,4,6,0,0
+Greenlee,003 Clifton,Constable,Precinct 1,,Over Votes,1,0,1,0,0
+Greenlee,003 Clifton,Constable,Precinct 1,,Under Votes,138,30,98,0,10
+Greenlee,003 Clifton,Judicial Retention,Supreme Court - John Lopez IV,,Yes,496,146,322,1,27
+Greenlee,003 Clifton,Judicial Retention,Supreme Court - John Lopez IV,,No,146,42,91,1,12
+Greenlee,003 Clifton,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,101,20,71,0,10
+Greenlee,003 Clifton,Judicial Retention,Karl Eppich,,Yes,478,140,309,1,28
+Greenlee,003 Clifton,Judicial Retention,Karl Eppich,,No,161,47,103,1,10
+Greenlee,003 Clifton,Judicial Retention,Karl Eppich,,Over Votes,1,0,1,0,0
+Greenlee,003 Clifton,Judicial Retention,Karl Eppich,,Under Votes,103,21,71,0,11
+Greenlee,003 Clifton,Judicial Retention,Lacey Stover Gard,,Yes,485,141,313,1,30
+Greenlee,003 Clifton,Judicial Retention,Lacey Stover Gard,,No,154,46,99,1,8
+Greenlee,003 Clifton,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Judicial Retention,Lacey Stover Gard,,Under Votes,104,21,72,0,11
+Greenlee,003 Clifton,Judicial Retention,Christopher O'Neil,,Yes,485,140,313,1,31
+Greenlee,003 Clifton,Judicial Retention,Christopher O'Neil,,No,151,48,95,1,7
+Greenlee,003 Clifton,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Judicial Retention,Christopher O'Neil,,Under Votes,107,20,76,0,11
+Greenlee,003 Clifton,Judge of the Superior Court,,IND,Jeremy Ford,587,175,372,2,38
+Greenlee,003 Clifton,Judge of the Superior Court,,,Write-in,11,3,8,0,0
+Greenlee,003 Clifton,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Judge of the Superior Court,,,Under Votes,145,30,104,0,11
+Greenlee,003 Clifton,Board Member,GIFT-Morenci,,James Bryce,178,75,92,1,10
+Greenlee,003 Clifton,Board Member,GIFT-Morenci,,Sherry Carbajal,486,113,337,1,35
+Greenlee,003 Clifton,Board Member,GIFT-Morenci,,Write-in,1,0,1,0,0
+Greenlee,003 Clifton,Board Member,GIFT-Morenci,,Over Votes,3,0,3,0,0
+Greenlee,003 Clifton,Board Member,GIFT-Morenci,,Under Votes,75,20,51,0,4
+Greenlee,003 Clifton,Proposition 141,,,Yes,337,106,208,2,21
+Greenlee,003 Clifton,Proposition 141,,,No,375,96,252,0,27
+Greenlee,003 Clifton,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 141,,,Under Votes,31,6,24,0,1
+Greenlee,003 Clifton,Proposition 142,,,Yes,252,101,127,2,22
+Greenlee,003 Clifton,Proposition 142,,,No,465,100,339,0,26
+Greenlee,003 Clifton,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 142,,,Under Votes,26,7,18,0,1
+Greenlee,003 Clifton,Proposition 144,,,Yes,329,138,165,1,25
+Greenlee,003 Clifton,Proposition 144,,,No,395,65,306,1,23
+Greenlee,003 Clifton,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 144,,,Under Votes,19,5,13,0,1
+Greenlee,003 Clifton,Proposition 316,,,Yes,448,149,267,2,30
+Greenlee,003 Clifton,Proposition 316,,,No,261,53,190,0,18
+Greenlee,003 Clifton,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 316,,,Under Votes,34,6,27,0,1
+Greenlee,003 Clifton,Proposition 317,,,Yes,425,152,244,2,27
+Greenlee,003 Clifton,Proposition 317,,,No,292,53,218,0,21
+Greenlee,003 Clifton,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 317,,,Under Votes,26,3,22,0,1
+Greenlee,003 Clifton,Proposition 318,,,Yes,452,156,264,2,30
+Greenlee,003 Clifton,Proposition 318,,,No,271,48,204,0,19
+Greenlee,003 Clifton,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 318,,,Under Votes,20,4,16,0,0
+Greenlee,003 Clifton,Proposition 319,,,Yes,420,151,243,1,25
+Greenlee,003 Clifton,Proposition 319,,,No,297,53,219,1,24
+Greenlee,003 Clifton,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 319,,,Under Votes,26,4,22,0,0
+Greenlee,003 Clifton,Proposition 320,,,Yes,309,119,173,2,15
+Greenlee,003 Clifton,Proposition 320,,,No,400,78,288,0,34
+Greenlee,003 Clifton,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 320,,,Under Votes,34,11,23,0,0
+Greenlee,003 Clifton,Proposition 403,,,Yes,255,97,137,0,21
+Greenlee,003 Clifton,Proposition 403,,,No,156,44,101,1,10
+Greenlee,003 Clifton,Proposition 403,,,Over Votes,0,0,0,0,0
+Greenlee,003 Clifton,Proposition 403,,,Under Votes,20,7,10,0,3
+Greenlee,004 Morenci,Registered Voters,,,,1177,,,,
+Greenlee,004 Morenci,Ballots Cast,,,,386,144,192,6,44
+Greenlee,004 Morenci,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,004 Morenci,U.S. House,6,REP,Juan Ciscomani,204,96,86,4,18
+Greenlee,004 Morenci,U.S. House,6,DEM,Joanna Mendoza,170,43,100,2,25
+Greenlee,004 Morenci,U.S. House,6,LBT,Jereme Lance Peters,5,2,2,0,1
+Greenlee,004 Morenci,U.S. House,6,GRN,Gary Swing,3,2,1,0,0
+Greenlee,004 Morenci,U.S. House,6,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,U.S. House,6,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,U.S. House,6,,Under Votes,4,1,3,0,0
+Greenlee,004 Morenci,Governor,,REP,Andy Biggs,198,93,84,4,17
+Greenlee,004 Morenci,Governor,,DEM,Katie Hobbs,172,47,100,1,24
+Greenlee,004 Morenci,Governor,,GRN,Risa Lombardo,8,2,5,0,1
+Greenlee,004 Morenci,Governor,,NOL,Teri Ann Hourihan,6,2,2,0,2
+Greenlee,004 Morenci,Governor,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,Governor,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Governor,,,Under Votes,1,0,1,0,0
+Greenlee,004 Morenci,State Senate,19,REP,Gail Griffin,214,98,91,4,21
+Greenlee,004 Morenci,State Senate,19,DEM,Bob Karp,165,43,98,1,23
+Greenlee,004 Morenci,State Senate,19,,Write-in,1,0,1,0,0
+Greenlee,004 Morenci,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,State Senate,19,,Under Votes,5,3,2,0,0
+Greenlee,004 Morenci,State Representative,19,REP,Lupe Diaz,178,83,75,4,16
+Greenlee,004 Morenci,State Representative,19,REP,David Gowan,199,96,81,4,18
+Greenlee,004 Morenci,State Representative,19,DEM,Jackie Anderson,161,39,98,1,23
+Greenlee,004 Morenci,State Representative,19,DEM,Aiden Swallow,140,34,84,0,22
+Greenlee,004 Morenci,State Representative,19,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,State Representative,19,,Under Votes,92,36,46,1,9
+Greenlee,004 Morenci,Secretary of State,,REP,Alexander Kolodin,196,92,82,4,18
+Greenlee,004 Morenci,Secretary of State,,DEM,Adrian Fontes,173,44,105,1,23
+Greenlee,004 Morenci,Secretary of State,,GRN,Duwayne Collier,10,6,2,0,2
+Greenlee,004 Morenci,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,Secretary of State,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Secretary of State,,,Under Votes,6,2,3,0,1
+Greenlee,004 Morenci,Attorney General,,REP,Warren Petersen,207,100,85,4,18
+Greenlee,004 Morenci,Attorney General,,DEM,Kris Mayes,174,43,105,1,25
+Greenlee,004 Morenci,Attorney General,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Attorney General,,,Under Votes,4,1,2,0,1
+Greenlee,004 Morenci,State Treasurer,,REP,Elijah Norton,205,99,83,4,19
+Greenlee,004 Morenci,State Treasurer,,DEM,Nick Mansour,173,44,104,1,24
+Greenlee,004 Morenci,State Treasurer,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,State Treasurer,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,State Treasurer,,,Under Votes,7,1,5,0,1
+Greenlee,004 Morenci,Superintendent of Public Instruction,,REP,Kimberly Yee,202,98,82,4,18
+Greenlee,004 Morenci,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,178,44,107,1,26
+Greenlee,004 Morenci,Superintendent of Public Instruction,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Superintendent of Public Instruction,,,Under Votes,5,2,3,0,0
+Greenlee,004 Morenci,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",211,98,87,4,22
+Greenlee,004 Morenci,State Mine Inspector,,DEM,Brian Matlock,168,46,100,1,21
+Greenlee,004 Morenci,State Mine Inspector,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,State Mine Inspector,,,Under Votes,6,0,5,0,1
+Greenlee,004 Morenci,Corporation Commissioner,,REP,Ralph Heap,170,79,72,4,15
+Greenlee,004 Morenci,Corporation Commissioner,,REP,Kevin Thompson,193,93,79,4,17
+Greenlee,004 Morenci,Corporation Commissioner,,DEM,Jonathon Hill,141,36,85,0,20
+Greenlee,004 Morenci,Corporation Commissioner,,DEM,Clara Pratte,162,39,98,1,24
+Greenlee,004 Morenci,Corporation Commissioner,,GRN,Mike Cease,26,7,13,0,6
+Greenlee,004 Morenci,Corporation Commissioner,,,Write-in,0,0,0,0,0
+Greenlee,004 Morenci,Corporation Commissioner,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Corporation Commissioner,,,Under Votes,78,34,37,1,6
+Greenlee,004 Morenci,Clerk of the Superior Court,,DEM,Madeline Montoya,292,106,153,1,32
+Greenlee,004 Morenci,Clerk of the Superior Court,,,Write-in,13,4,6,0,3
+Greenlee,004 Morenci,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Clerk of the Superior Court,,,Under Votes,80,34,33,4,9
+Greenlee,004 Morenci,Justice of the Peace,Precinct 1,IND,Ricardo Guerena,148,45,85,1,17
+Greenlee,004 Morenci,Justice of the Peace,Precinct 1,IND,Grace Nabor,211,92,92,3,24
+Greenlee,004 Morenci,Justice of the Peace,Precinct 1,,Write-in,3,2,0,0,1
+Greenlee,004 Morenci,Justice of the Peace,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Justice of the Peace,Precinct 1,,Under Votes,23,5,15,1,2
+Greenlee,004 Morenci,Constable,Precinct 1,IND,Manuel Nabor,321,123,158,3,37
+Greenlee,004 Morenci,Constable,Precinct 1,,Write-in,7,3,2,0,2
+Greenlee,004 Morenci,Constable,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Constable,Precinct 1,,Under Votes,57,18,32,2,5
+Greenlee,004 Morenci,Judicial Retention,Supreme Court - John Lopez IV,,Yes,216,89,101,2,24
+Greenlee,004 Morenci,Judicial Retention,Supreme Court - John Lopez IV,,No,116,38,63,1,14
+Greenlee,004 Morenci,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,53,17,28,2,6
+Greenlee,004 Morenci,Judicial Retention,Karl Eppich,,Yes,223,91,105,2,25
+Greenlee,004 Morenci,Judicial Retention,Karl Eppich,,No,99,34,53,1,11
+Greenlee,004 Morenci,Judicial Retention,Karl Eppich,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Judicial Retention,Karl Eppich,,Under Votes,63,19,34,2,8
+Greenlee,004 Morenci,Judicial Retention,Lacey Stover Gard,,Yes,222,88,107,2,25
+Greenlee,004 Morenci,Judicial Retention,Lacey Stover Gard,,No,101,37,52,1,11
+Greenlee,004 Morenci,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Judicial Retention,Lacey Stover Gard,,Under Votes,62,19,33,2,8
+Greenlee,004 Morenci,Judicial Retention,Christopher O'Neil,,Yes,231,92,111,2,26
+Greenlee,004 Morenci,Judicial Retention,Christopher O'Neil,,No,91,34,45,1,11
+Greenlee,004 Morenci,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Judicial Retention,Christopher O'Neil,,Under Votes,63,18,36,2,7
+Greenlee,004 Morenci,Judge of the Superior Court,,IND,Jeremy Ford,331,122,168,1,40
+Greenlee,004 Morenci,Judge of the Superior Court,,,Write-in,3,1,1,0,1
+Greenlee,004 Morenci,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Judge of the Superior Court,,,Under Votes,51,21,23,4,3
+Greenlee,004 Morenci,Board Member,GIFT-Morenci,,James Bryce,90,44,37,0,9
+Greenlee,004 Morenci,Board Member,GIFT-Morenci,,Sherry Carbajal,256,86,132,5,33
+Greenlee,004 Morenci,Board Member,GIFT-Morenci,,Write-in,1,0,0,0,1
+Greenlee,004 Morenci,Board Member,GIFT-Morenci,,Over Votes,1,0,1,0,0
+Greenlee,004 Morenci,Board Member,GIFT-Morenci,,Under Votes,37,14,22,0,1
+Greenlee,004 Morenci,Proposition 141,,,Yes,193,84,87,4,18
+Greenlee,004 Morenci,Proposition 141,,,No,180,51,102,1,26
+Greenlee,004 Morenci,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 141,,,Under Votes,12,9,3,0,0
+Greenlee,004 Morenci,Proposition 142,,,Yes,148,63,68,3,14
+Greenlee,004 Morenci,Proposition 142,,,No,230,77,122,2,29
+Greenlee,004 Morenci,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 142,,,Under Votes,7,4,2,0,1
+Greenlee,004 Morenci,Proposition 144,,,Yes,195,93,79,3,20
+Greenlee,004 Morenci,Proposition 144,,,No,186,48,112,2,24
+Greenlee,004 Morenci,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 144,,,Under Votes,4,3,1,0,0
+Greenlee,004 Morenci,Proposition 316,,,Yes,247,101,115,4,27
+Greenlee,004 Morenci,Proposition 316,,,No,128,38,72,1,17
+Greenlee,004 Morenci,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 316,,,Under Votes,10,5,5,0,0
+Greenlee,004 Morenci,Proposition 317,,,Yes,252,113,109,4,26
+Greenlee,004 Morenci,Proposition 317,,,No,127,29,79,1,18
+Greenlee,004 Morenci,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 317,,,Under Votes,6,2,4,0,0
+Greenlee,004 Morenci,Proposition 318,,,Yes,260,114,118,3,25
+Greenlee,004 Morenci,Proposition 318,,,No,121,28,72,2,19
+Greenlee,004 Morenci,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 318,,,Under Votes,4,2,2,0,0
+Greenlee,004 Morenci,Proposition 319,,,Yes,254,100,120,5,29
+Greenlee,004 Morenci,Proposition 319,,,No,127,42,70,0,15
+Greenlee,004 Morenci,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 319,,,Under Votes,4,2,2,0,0
+Greenlee,004 Morenci,Proposition 320,,,Yes,179,78,84,3,14
+Greenlee,004 Morenci,Proposition 320,,,No,201,62,107,2,30
+Greenlee,004 Morenci,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 320,,,Under Votes,5,4,1,0,0
+Greenlee,004 Morenci,Proposition 403,,,Yes,87,23,54,2,8
+Greenlee,004 Morenci,Proposition 403,,,No,34,19,12,0,3
+Greenlee,004 Morenci,Proposition 403,,,Over Votes,0,0,0,0,0
+Greenlee,004 Morenci,Proposition 403,,,Under Votes,6,1,5,0,0
+Greenlee,005 York/Sheldon,Registered Voters,,,,811,,,,
+Greenlee,005 York/Sheldon,Ballots Cast,,,,420,105,293,2,20
+Greenlee,005 York/Sheldon,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,005 York/Sheldon,U.S. House,6,REP,Juan Ciscomani,255,88,151,2,14
+Greenlee,005 York/Sheldon,U.S. House,6,DEM,Joanna Mendoza,145,14,127,0,4
+Greenlee,005 York/Sheldon,U.S. House,6,LBT,Jereme Lance Peters,9,0,7,0,2
+Greenlee,005 York/Sheldon,U.S. House,6,GRN,Gary Swing,4,3,1,0,0
+Greenlee,005 York/Sheldon,U.S. House,6,,Write-in,1,0,1,0,0
+Greenlee,005 York/Sheldon,U.S. House,6,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,U.S. House,6,,Under Votes,6,0,6,0,0
+Greenlee,005 York/Sheldon,Governor,,REP,Andy Biggs,248,89,144,2,13
+Greenlee,005 York/Sheldon,Governor,,DEM,Katie Hobbs,155,14,136,0,5
+Greenlee,005 York/Sheldon,Governor,,GRN,Risa Lombardo,7,1,5,0,1
+Greenlee,005 York/Sheldon,Governor,,NOL,Teri Ann Hourihan,7,0,6,0,1
+Greenlee,005 York/Sheldon,Governor,,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Governor,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Governor,,,Under Votes,3,1,2,0,0
+Greenlee,005 York/Sheldon,State Senate,19,REP,Gail Griffin,272,92,162,2,16
+Greenlee,005 York/Sheldon,State Senate,19,DEM,Bob Karp,139,12,123,0,4
+Greenlee,005 York/Sheldon,State Senate,19,,Write-in,1,0,1,0,0
+Greenlee,005 York/Sheldon,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,State Senate,19,,Under Votes,8,1,7,0,0
+Greenlee,005 York/Sheldon,State Representative,19,REP,Lupe Diaz,237,81,143,2,11
+Greenlee,005 York/Sheldon,State Representative,19,REP,David Gowan,244,85,142,2,15
+Greenlee,005 York/Sheldon,State Representative,19,DEM,Jackie Anderson,135,10,122,0,3
+Greenlee,005 York/Sheldon,State Representative,19,DEM,Aiden Swallow,122,11,107,0,4
+Greenlee,005 York/Sheldon,State Representative,19,,Write-in,2,0,2,0,0
+Greenlee,005 York/Sheldon,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,State Representative,19,,Under Votes,100,23,70,0,7
+Greenlee,005 York/Sheldon,Secretary of State,,REP,Alexander Kolodin,251,87,149,2,13
+Greenlee,005 York/Sheldon,Secretary of State,,DEM,Adrian Fontes,151,13,132,0,6
+Greenlee,005 York/Sheldon,Secretary of State,,GRN,Duwayne Collier,9,4,4,0,1
+Greenlee,005 York/Sheldon,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Secretary of State,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Secretary of State,,,Under Votes,9,1,8,0,0
+Greenlee,005 York/Sheldon,Attorney General,,REP,Warren Petersen,258,92,152,2,12
+Greenlee,005 York/Sheldon,Attorney General,,DEM,Kris Mayes,157,13,137,0,7
+Greenlee,005 York/Sheldon,Attorney General,,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Attorney General,,,Under Votes,5,0,4,0,1
+Greenlee,005 York/Sheldon,State Treasurer,,REP,Elijah Norton,268,93,162,2,11
+Greenlee,005 York/Sheldon,State Treasurer,,DEM,Nick Mansour,142,12,123,0,7
+Greenlee,005 York/Sheldon,State Treasurer,,,Write-in,1,0,1,0,0
+Greenlee,005 York/Sheldon,State Treasurer,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,State Treasurer,,,Under Votes,9,0,7,0,2
+Greenlee,005 York/Sheldon,Superintendent of Public Instruction,,REP,Kimberly Yee,263,89,157,2,15
+Greenlee,005 York/Sheldon,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,146,14,128,0,4
+Greenlee,005 York/Sheldon,Superintendent of Public Instruction,,,Write-in,1,0,1,0,0
+Greenlee,005 York/Sheldon,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Superintendent of Public Instruction,,,Under Votes,10,2,7,0,1
+Greenlee,005 York/Sheldon,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",259,88,156,2,13
+Greenlee,005 York/Sheldon,State Mine Inspector,,DEM,Brian Matlock,146,16,124,0,6
+Greenlee,005 York/Sheldon,State Mine Inspector,,,Write-in,1,1,0,0,0
+Greenlee,005 York/Sheldon,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,State Mine Inspector,,,Under Votes,14,0,13,0,1
+Greenlee,005 York/Sheldon,Corporation Commissioner,,REP,Ralph Heap,228,80,134,2,12
+Greenlee,005 York/Sheldon,Corporation Commissioner,,REP,Kevin Thompson,247,83,149,2,13
+Greenlee,005 York/Sheldon,Corporation Commissioner,,DEM,Jonathon Hill,135,13,117,0,5
+Greenlee,005 York/Sheldon,Corporation Commissioner,,DEM,Clara Pratte,139,14,120,0,5
+Greenlee,005 York/Sheldon,Corporation Commissioner,,GRN,Mike Cease,14,2,12,0,0
+Greenlee,005 York/Sheldon,Corporation Commissioner,,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Corporation Commissioner,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Corporation Commissioner,,,Under Votes,77,18,54,0,5
+Greenlee,005 York/Sheldon,Clerk of the Superior Court,,DEM,Madeline Montoya,287,67,207,2,11
+Greenlee,005 York/Sheldon,Clerk of the Superior Court,,,Write-in,7,2,4,0,1
+Greenlee,005 York/Sheldon,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Clerk of the Superior Court,,,Under Votes,126,36,82,0,8
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 1,IND,Ricardo Guerena,15,4,10,0,1
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 1,IND,Grace Nabor,8,3,5,0,0
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 1,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 1,,Under Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 2,REP,Mindy Claridge,327,93,218,2,14
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 2,,Write-in,4,0,3,0,1
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 2,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Justice of the Peace,Precinct 2,,Under Votes,66,5,57,0,4
+Greenlee,005 York/Sheldon,Constable,Precinct 1,IND,Manuel Nabor,16,6,10,0,0
+Greenlee,005 York/Sheldon,Constable,Precinct 1,,Write-in,1,0,1,0,0
+Greenlee,005 York/Sheldon,Constable,Precinct 1,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Constable,Precinct 1,,Under Votes,6,1,4,0,1
+Greenlee,005 York/Sheldon,Constable,Precinct 2,IND,Tom Haught,326,82,226,2,16
+Greenlee,005 York/Sheldon,Constable,Precinct 2,,Write-in,2,0,2,0,0
+Greenlee,005 York/Sheldon,Constable,Precinct 2,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Constable,Precinct 2,,Under Votes,69,16,50,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Supreme Court - John Lopez IV,,Yes,251,64,171,2,14
+Greenlee,005 York/Sheldon,Judicial Retention,Supreme Court - John Lopez IV,,No,92,19,70,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,77,22,52,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Karl Eppich,,Yes,252,65,170,2,15
+Greenlee,005 York/Sheldon,Judicial Retention,Karl Eppich,,No,86,17,67,0,2
+Greenlee,005 York/Sheldon,Judicial Retention,Karl Eppich,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Judicial Retention,Karl Eppich,,Under Votes,82,23,56,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Lacey Stover Gard,,Yes,255,63,176,2,14
+Greenlee,005 York/Sheldon,Judicial Retention,Lacey Stover Gard,,No,82,19,60,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Judicial Retention,Lacey Stover Gard,,Under Votes,83,23,57,0,3
+Greenlee,005 York/Sheldon,Judicial Retention,Christopher O'Neil,,Yes,255,63,176,2,14
+Greenlee,005 York/Sheldon,Judicial Retention,Christopher O'Neil,,No,78,17,59,0,2
+Greenlee,005 York/Sheldon,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Judicial Retention,Christopher O'Neil,,Under Votes,87,25,58,0,4
+Greenlee,005 York/Sheldon,Judge of the Superior Court,,IND,Jeremy Ford,312,76,223,2,11
+Greenlee,005 York/Sheldon,Judge of the Superior Court,,,Write-in,4,1,2,0,1
+Greenlee,005 York/Sheldon,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Judge of the Superior Court,,,Under Votes,104,28,68,0,8
+Greenlee,005 York/Sheldon,Board Member,GIFT-Morenci,,James Bryce,3,0,3,0,0
+Greenlee,005 York/Sheldon,Board Member,GIFT-Morenci,,Sherry Carbajal,0,0,0,0,0
+Greenlee,005 York/Sheldon,Board Member,GIFT-Morenci,,Write-in,0,0,0,0,0
+Greenlee,005 York/Sheldon,Board Member,GIFT-Morenci,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Board Member,GIFT-Morenci,,Under Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 141,,,Yes,227,70,142,2,13
+Greenlee,005 York/Sheldon,Proposition 141,,,No,173,28,138,0,7
+Greenlee,005 York/Sheldon,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 141,,,Under Votes,20,7,13,0,0
+Greenlee,005 York/Sheldon,Proposition 142,,,Yes,212,69,130,2,11
+Greenlee,005 York/Sheldon,Proposition 142,,,No,193,33,151,0,9
+Greenlee,005 York/Sheldon,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 142,,,Under Votes,15,3,12,0,0
+Greenlee,005 York/Sheldon,Proposition 144,,,Yes,251,88,148,2,13
+Greenlee,005 York/Sheldon,Proposition 144,,,No,156,14,135,0,7
+Greenlee,005 York/Sheldon,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 144,,,Under Votes,13,3,10,0,0
+Greenlee,005 York/Sheldon,Proposition 316,,,Yes,271,81,173,2,15
+Greenlee,005 York/Sheldon,Proposition 316,,,No,131,20,107,0,4
+Greenlee,005 York/Sheldon,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 316,,,Under Votes,18,4,13,0,1
+Greenlee,005 York/Sheldon,Proposition 317,,,Yes,292,89,185,2,16
+Greenlee,005 York/Sheldon,Proposition 317,,,No,116,13,99,0,4
+Greenlee,005 York/Sheldon,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 317,,,Under Votes,12,3,9,0,0
+Greenlee,005 York/Sheldon,Proposition 318,,,Yes,299,93,187,2,17
+Greenlee,005 York/Sheldon,Proposition 318,,,No,106,9,94,0,3
+Greenlee,005 York/Sheldon,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 318,,,Under Votes,15,3,12,0,0
+Greenlee,005 York/Sheldon,Proposition 319,,,Yes,264,78,169,2,15
+Greenlee,005 York/Sheldon,Proposition 319,,,No,142,24,113,0,5
+Greenlee,005 York/Sheldon,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 319,,,Under Votes,14,3,11,0,0
+Greenlee,005 York/Sheldon,Proposition 320,,,Yes,202,62,130,0,10
+Greenlee,005 York/Sheldon,Proposition 320,,,No,198,38,149,2,9
+Greenlee,005 York/Sheldon,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 320,,,Under Votes,20,5,14,0,1
+Greenlee,005 York/Sheldon,Proposition 404,,,Yes,225,63,146,1,15
+Greenlee,005 York/Sheldon,Proposition 404,,,No,168,39,123,1,5
+Greenlee,005 York/Sheldon,Proposition 404,,,Over Votes,0,0,0,0,0
+Greenlee,005 York/Sheldon,Proposition 404,,,Under Votes,24,3,21,0,0
+Greenlee,006 Duncan,Registered Voters,,,,862,,,,
+Greenlee,006 Duncan,Ballots Cast,,,,493,132,296,3,62
+Greenlee,006 Duncan,Ballots Cast - Blank,,,,0,0,0,0,0
+Greenlee,006 Duncan,U.S. House,6,REP,Juan Ciscomani,359,112,190,3,54
+Greenlee,006 Duncan,U.S. House,6,DEM,Joanna Mendoza,112,12,93,0,7
+Greenlee,006 Duncan,U.S. House,6,LBT,Jereme Lance Peters,11,4,6,0,1
+Greenlee,006 Duncan,U.S. House,6,GRN,Gary Swing,4,2,2,0,0
+Greenlee,006 Duncan,U.S. House,6,,Write-in,0,0,0,0,0
+Greenlee,006 Duncan,U.S. House,6,,Over Votes,1,0,1,0,0
+Greenlee,006 Duncan,U.S. House,6,,Under Votes,6,2,4,0,0
+Greenlee,006 Duncan,Governor,,REP,Andy Biggs,327,103,171,2,51
+Greenlee,006 Duncan,Governor,,DEM,Katie Hobbs,145,17,117,0,11
+Greenlee,006 Duncan,Governor,,GRN,Risa Lombardo,6,5,1,0,0
+Greenlee,006 Duncan,Governor,,NOL,Teri Ann Hourihan,8,6,1,1,0
+Greenlee,006 Duncan,Governor,,,Write-in,1,0,1,0,0
+Greenlee,006 Duncan,Governor,,,Over Votes,1,0,1,0,0
+Greenlee,006 Duncan,Governor,,,Under Votes,5,1,4,0,0
+Greenlee,006 Duncan,State Senate,19,REP,Gail Griffin,371,117,197,3,54
+Greenlee,006 Duncan,State Senate,19,DEM,Bob Karp,112,12,93,0,7
+Greenlee,006 Duncan,State Senate,19,,Write-in,1,1,0,0,0
+Greenlee,006 Duncan,State Senate,19,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,State Senate,19,,Under Votes,9,2,6,0,1
+Greenlee,006 Duncan,State Representative,19,REP,Lupe Diaz,302,96,162,3,41
+Greenlee,006 Duncan,State Representative,19,REP,David Gowan,352,113,187,3,49
+Greenlee,006 Duncan,State Representative,19,DEM,Jackie Anderson,98,11,80,0,7
+Greenlee,006 Duncan,State Representative,19,DEM,Aiden Swallow,104,13,84,0,7
+Greenlee,006 Duncan,State Representative,19,,Write-in,2,0,0,0,2
+Greenlee,006 Duncan,State Representative,19,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,State Representative,19,,Under Votes,128,31,79,0,18
+Greenlee,006 Duncan,Secretary of State,,REP,Alexander Kolodin,336,106,175,3,52
+Greenlee,006 Duncan,Secretary of State,,DEM,Adrian Fontes,125,18,98,0,9
+Greenlee,006 Duncan,Secretary of State,,GRN,Duwayne Collier,12,6,6,0,0
+Greenlee,006 Duncan,Secretary of State,,,Write-in,0,0,0,0,0
+Greenlee,006 Duncan,Secretary of State,,,Over Votes,1,0,1,0,0
+Greenlee,006 Duncan,Secretary of State,,,Under Votes,19,2,16,0,1
+Greenlee,006 Duncan,Attorney General,,REP,Warren Petersen,342,112,177,3,50
+Greenlee,006 Duncan,Attorney General,,DEM,Kris Mayes,132,15,106,0,11
+Greenlee,006 Duncan,Attorney General,,,Write-in,1,1,0,0,0
+Greenlee,006 Duncan,Attorney General,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Attorney General,,,Under Votes,18,4,13,0,1
+Greenlee,006 Duncan,State Treasurer,,REP,Elijah Norton,351,112,184,3,52
+Greenlee,006 Duncan,State Treasurer,,DEM,Nick Mansour,115,14,94,0,7
+Greenlee,006 Duncan,State Treasurer,,,Write-in,1,0,0,0,1
+Greenlee,006 Duncan,State Treasurer,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,State Treasurer,,,Under Votes,26,6,18,0,2
+Greenlee,006 Duncan,Superintendent of Public Instruction,,REP,Kimberly Yee,356,114,189,3,50
+Greenlee,006 Duncan,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,119,13,99,0,7
+Greenlee,006 Duncan,Superintendent of Public Instruction,,,Write-in,1,0,0,0,1
+Greenlee,006 Duncan,Superintendent of Public Instruction,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Superintendent of Public Instruction,,,Under Votes,17,5,8,0,4
+Greenlee,006 Duncan,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",353,109,189,3,52
+Greenlee,006 Duncan,State Mine Inspector,,DEM,Brian Matlock,119,17,94,0,8
+Greenlee,006 Duncan,State Mine Inspector,,,Write-in,0,0,0,0,0
+Greenlee,006 Duncan,State Mine Inspector,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,State Mine Inspector,,,Under Votes,21,6,13,0,2
+Greenlee,006 Duncan,Corporation Commissioner,,REP,Ralph Heap,308,92,168,2,46
+Greenlee,006 Duncan,Corporation Commissioner,,REP,Kevin Thompson,341,112,179,3,47
+Greenlee,006 Duncan,Corporation Commissioner,,DEM,Jonathon Hill,95,7,83,0,5
+Greenlee,006 Duncan,Corporation Commissioner,,DEM,Clara Pratte,113,18,86,0,9
+Greenlee,006 Duncan,Corporation Commissioner,,GRN,Mike Cease,19,7,9,1,2
+Greenlee,006 Duncan,Corporation Commissioner,,,Write-in,2,0,2,0,0
+Greenlee,006 Duncan,Corporation Commissioner,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Corporation Commissioner,,,Under Votes,108,28,65,0,15
+Greenlee,006 Duncan,Clerk of the Superior Court,,DEM,Madeline Montoya,382,101,235,3,43
+Greenlee,006 Duncan,Clerk of the Superior Court,,,Write-in,9,3,4,0,2
+Greenlee,006 Duncan,Clerk of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Clerk of the Superior Court,,,Under Votes,102,28,57,0,17
+Greenlee,006 Duncan,Justice of the Peace,Precinct 2,REP,Mindy Claridge,440,128,251,3,58
+Greenlee,006 Duncan,Justice of the Peace,Precinct 2,,Write-in,2,0,1,0,1
+Greenlee,006 Duncan,Justice of the Peace,Precinct 2,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Justice of the Peace,Precinct 2,,Under Votes,51,4,44,0,3
+Greenlee,006 Duncan,Constable,Precinct 2,IND,Tom Haught,421,123,242,3,53
+Greenlee,006 Duncan,Constable,Precinct 2,,Write-in,3,0,2,0,1
+Greenlee,006 Duncan,Constable,Precinct 2,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Constable,Precinct 2,,Under Votes,69,9,52,0,8
+Greenlee,006 Duncan,Judicial Retention,Supreme Court - John Lopez IV,,Yes,313,92,181,3,37
+Greenlee,006 Duncan,Judicial Retention,Supreme Court - John Lopez IV,,No,106,27,72,0,7
+Greenlee,006 Duncan,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,74,13,43,0,18
+Greenlee,006 Duncan,Judicial Retention,Karl Eppich,,Yes,316,96,181,3,36
+Greenlee,006 Duncan,Judicial Retention,Karl Eppich,,No,96,24,65,0,7
+Greenlee,006 Duncan,Judicial Retention,Karl Eppich,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Judicial Retention,Karl Eppich,,Under Votes,81,12,50,0,19
+Greenlee,006 Duncan,Judicial Retention,Lacey Stover Gard,,Yes,309,94,175,2,38
+Greenlee,006 Duncan,Judicial Retention,Lacey Stover Gard,,No,101,26,69,1,5
+Greenlee,006 Duncan,Judicial Retention,Lacey Stover Gard,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Judicial Retention,Lacey Stover Gard,,Under Votes,83,12,52,0,19
+Greenlee,006 Duncan,Judicial Retention,Christopher O'Neil,,Yes,310,98,172,3,37
+Greenlee,006 Duncan,Judicial Retention,Christopher O'Neil,,No,98,21,71,0,6
+Greenlee,006 Duncan,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Judicial Retention,Christopher O'Neil,,Under Votes,85,13,53,0,19
+Greenlee,006 Duncan,Judge of the Superior Court,,IND,Jeremy Ford,388,113,219,3,53
+Greenlee,006 Duncan,Judge of the Superior Court,,,Write-in,2,0,2,0,0
+Greenlee,006 Duncan,Judge of the Superior Court,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Judge of the Superior Court,,,Under Votes,103,19,75,0,9
+Greenlee,006 Duncan,Proposition 141,,,Yes,299,90,168,1,40
+Greenlee,006 Duncan,Proposition 141,,,No,172,40,111,2,19
+Greenlee,006 Duncan,Proposition 141,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 141,,,Under Votes,22,2,17,0,3
+Greenlee,006 Duncan,Proposition 142,,,Yes,238,75,126,0,37
+Greenlee,006 Duncan,Proposition 142,,,No,232,54,153,3,22
+Greenlee,006 Duncan,Proposition 142,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 142,,,Under Votes,23,3,17,0,3
+Greenlee,006 Duncan,Proposition 144,,,Yes,325,102,174,2,47
+Greenlee,006 Duncan,Proposition 144,,,No,156,27,117,1,11
+Greenlee,006 Duncan,Proposition 144,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 144,,,Under Votes,12,3,5,0,4
+Greenlee,006 Duncan,Proposition 316,,,Yes,333,95,192,3,43
+Greenlee,006 Duncan,Proposition 316,,,No,144,34,95,0,15
+Greenlee,006 Duncan,Proposition 316,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 316,,,Under Votes,16,3,9,0,4
+Greenlee,006 Duncan,Proposition 317,,,Yes,380,113,211,3,53
+Greenlee,006 Duncan,Proposition 317,,,No,102,16,80,0,6
+Greenlee,006 Duncan,Proposition 317,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 317,,,Under Votes,11,3,5,0,3
+Greenlee,006 Duncan,Proposition 318,,,Yes,388,118,215,2,53
+Greenlee,006 Duncan,Proposition 318,,,No,95,13,75,1,6
+Greenlee,006 Duncan,Proposition 318,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 318,,,Under Votes,10,1,6,0,3
+Greenlee,006 Duncan,Proposition 319,,,Yes,298,91,167,2,38
+Greenlee,006 Duncan,Proposition 319,,,No,183,39,122,1,21
+Greenlee,006 Duncan,Proposition 319,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 319,,,Under Votes,12,2,7,0,3
+Greenlee,006 Duncan,Proposition 320,,,Yes,259,87,141,1,30
+Greenlee,006 Duncan,Proposition 320,,,No,212,39,145,2,26
+Greenlee,006 Duncan,Proposition 320,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 320,,,Under Votes,22,6,10,0,6
+Greenlee,006 Duncan,Proposition 404,,,Yes,347,101,195,1,50
+Greenlee,006 Duncan,Proposition 404,,,No,125,29,84,2,10
+Greenlee,006 Duncan,Proposition 404,,,Over Votes,0,0,0,0,0
+Greenlee,006 Duncan,Proposition 404,,,Under Votes,21,2,17,0,2

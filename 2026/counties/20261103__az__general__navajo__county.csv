@@ -1,0 +1,245 @@
+county,office,district,party,candidate,votes,election_day,early_voting,late_early_voting,provisional
+Navajo,Registered Voters,,,,73154,,,,
+Navajo,Ballots Cast,,,,40455,14966,19849,5290,350
+Navajo,Ballots Cast - Blank,,,,8,5,3,0,0
+Navajo,U.S. House,2,REP,Eli Crane,19862,6520,10210,3013,119
+Navajo,U.S. House,2,DEM,Jonathan Nez,19350,8022,9030,2080,218
+Navajo,U.S. House,2,LBT,Curtis Goodwin,785,254,392,130,9
+Navajo,U.S. House,2,,Write-in,29,18,7,3,1
+Navajo,U.S. House,2,,Over Votes,34,22,11,1,0
+Navajo,U.S. House,2,,Under Votes,395,130,199,63,3
+Navajo,Governor,,REP,Andy Biggs,19724,6705,9955,2927,137
+Navajo,Governor,,DEM,Katie Hobbs,19138,7576,9257,2120,185
+Navajo,Governor,,GRN,Risa Lombardo,547,251,220,64,12
+Navajo,Governor,,NOL,Teri Ann Hourihan,523,189,225,104,5
+Navajo,Governor,,,Write-in,39,23,13,2,1
+Navajo,Governor,,,Over Votes,63,25,29,8,1
+Navajo,Governor,,,Under Votes,421,197,150,65,9
+Navajo,State Senate,6,DEM,Jamescita Peshlakai,13329,6862,4881,1411,175
+Navajo,State Senate,6,REP,Lloyd Johnson,3298,1579,1261,413,45
+Navajo,State Senate,6,,Write-in,72,48,19,3,2
+Navajo,State Senate,6,,Over Votes,9,7,2,0,0
+Navajo,State Senate,6,,Under Votes,283,168,78,32,5
+Navajo,State Senate,7,REP,Wendy Rogers,17335,5367,9234,2640,94
+Navajo,State Senate,7,DEM,"Michiel ""Mike"" Montiel",5711,819,4158,708,26
+Navajo,State Senate,7,,Write-in,30,11,15,4,0
+Navajo,State Senate,7,,Over Votes,1,0,0,1,0
+Navajo,State Senate,7,,Under Votes,387,105,201,78,3
+Navajo,State Representative,6,DEM,Mae Peshlakai,11333,5738,4242,1222,131
+Navajo,State Representative,6,DEM,Ian Teller,9776,4757,3822,1086,111
+Navajo,State Representative,6,GRN,Brendan Trachsel,1483,699,578,183,23
+Navajo,State Representative,6,,Write-in,315,153,122,38,2
+Navajo,State Representative,6,,Over Votes,8,4,4,0,0
+Navajo,State Representative,6,,Under Votes,11067,5977,3714,1189,187
+Navajo,State Representative,7,REP,"Walter ""Walt"" Blackman",16442,4902,8865,2596,79
+Navajo,State Representative,7,REP,David Cook Sr.,15667,5601,7596,2400,70
+Navajo,State Representative,7,DEM,"Samuel ""Sam"" Martin",5255,51,4854,328,22
+Navajo,State Representative,7,GRN,Richard Grayson,2212,3,1617,583,9
+Navajo,State Representative,7,,Write-in,26,9,16,1,0
+Navajo,State Representative,7,,Over Votes,6,2,2,2,0
+Navajo,State Representative,7,,Under Votes,7320,2036,4266,952,66
+Navajo,Secretary of State,,REP,Alexander Kolodin,19865,6837,9997,2895,136
+Navajo,Secretary of State,,DEM,Adrian Fontes,18548,7367,8920,2079,182
+Navajo,Secretary of State,,GRN,Duwayne Collier,906,425,368,99,14
+Navajo,Secretary of State,,,Write-in,43,28,13,0,2
+Navajo,Secretary of State,,,Over Votes,27,13,8,4,2
+Navajo,Secretary of State,,,Under Votes,1066,296,543,213,14
+Navajo,Attorney General,,REP,Warren Petersen,20589,7105,10343,2994,147
+Navajo,Attorney General,,DEM,Kris Mayes,18849,7542,9020,2099,188
+Navajo,Attorney General,,,Write-in,52,29,18,4,1
+Navajo,Attorney General,,,Over Votes,10,5,4,1,0
+Navajo,Attorney General,,,Under Votes,955,285,464,192,14
+Navajo,State Treasurer,,REP,Elijah Norton,20991,7243,10562,3031,155
+Navajo,State Treasurer,,DEM,Nick Mansour,18113,7303,8628,2000,182
+Navajo,State Treasurer,,,Write-in,77,41,28,6,2
+Navajo,State Treasurer,,,Over Votes,4,1,3,0,0
+Navajo,State Treasurer,,,Under Votes,1270,378,628,253,11
+Navajo,Superintendent of Public Instruction,,REP,Kimberly Yee,21048,7172,10613,3263,0
+Navajo,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,18221,7396,8695,1998,132
+Navajo,Superintendent of Public Instruction,,,Write-in,81,40,25,15,1
+Navajo,Superintendent of Public Instruction,,,Over Votes,1,0,1,0,0
+Navajo,Superintendent of Public Instruction,,,Under Votes,1104,358,515,214,17
+Navajo,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",20627,6968,10487,3029,143
+Navajo,State Mine Inspector,,DEM,Brian Matlock,18264,7506,8607,1959,192
+Navajo,State Mine Inspector,,,Write-in,93,46,37,8,2
+Navajo,State Mine Inspector,,,Over Votes,7,2,4,1,0
+Navajo,State Mine Inspector,,,Under Votes,1464,444,714,293,13
+Navajo,Corporation Commissioner,,REP,Kevin Thompson,19127,6348,9808,2850,121
+Navajo,Corporation Commissioner,,REP,Ralph Heap,18048,5805,9404,2737,102
+Navajo,Corporation Commissioner,,DEM,Jonathon Hill,15602,6034,7704,1719,145
+Navajo,Corporation Commissioner,,DEM,Clara Pratte,15287,5623,7730,1796,138
+Navajo,Corporation Commissioner,,GRN,Mike Cease,1189,457,597,124,11
+Navajo,Corporation Commissioner,,,Write-in,51,28,20,1,2
+Navajo,Corporation Commissioner,,,Over Votes,40,4,32,4,0
+Navajo,Corporation Commissioner,,,Under Votes,11566,5633,4403,1349,181
+Navajo,Clerk of the Superior Court,,REP,Michael Sample,29015,10522,14358,3904,231
+Navajo,Clerk of the Superior Court,,,Write-in,962,420,423,109,10
+Navajo,Clerk of the Superior Court,,,Over Votes,4,3,1,0,0
+Navajo,Clerk of the Superior Court,,,Under Votes,10474,4021,5067,1277,109
+Navajo,Justice of the Peace,Justice Prec. 1,DEM,Krista R. Wilkinson,3082,1460,1187,403,32
+Navajo,Justice of the Peace,Justice Prec. 1,,Write-in,107,39,42,25,1
+Navajo,Justice of the Peace,Justice Prec. 1,,Over Votes,1,1,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 1,,Under Votes,684,324,255,95,10
+Navajo,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,4341,1784,1919,590,48
+Navajo,Justice of the Peace,Justice Prec. 2,,Write-in,85,35,35,14,1
+Navajo,Justice of the Peace,Justice Prec. 2,,Over Votes,0,0,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 2,,Under Votes,553,235,230,79,9
+Navajo,Justice of the Peace,Justice Prec. 3,REP,Hunter T. Lewis,6983,2342,3497,1097,47
+Navajo,Justice of the Peace,Justice Prec. 3,,Write-in,94,20,61,13,0
+Navajo,Justice of the Peace,Justice Prec. 3,,Over Votes,0,0,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 3,,Under Votes,1285,288,796,201,0
+Navajo,Justice of the Peace,Justice Prec. 4,DEM,Susie Nelson,5569,2983,1988,509,89
+Navajo,Justice of the Peace,Justice Prec. 4,,Write-in,55,28,26,1,0
+Navajo,Justice of the Peace,Justice Prec. 4,,Over Votes,0,0,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 4,,Under Votes,482,332,114,26,10
+Navajo,Justice of the Peace,Justice Prec. 5,REP,Scott Tipton,7216,1976,4223,972,45
+Navajo,Justice of the Peace,Justice Prec. 5,,Write-in,151,26,107,17,1
+Navajo,Justice of the Peace,Justice Prec. 5,,Over Votes,1,1,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 5,,Under Votes,1731,259,1225,238,9
+Navajo,Justice of the Peace,Justice Prec. 6,DEM,Michael J. Caruth,3921,1613,1892,383,33
+Navajo,Justice of the Peace,Justice Prec. 6,REP,"Robert ""Scott"" Waddle",3731,1091,2057,568,15
+Navajo,Justice of the Peace,Justice Prec. 6,,Write-in,10,6,1,3,0
+Navajo,Justice of the Peace,Justice Prec. 6,,Over Votes,2,2,0,0,0
+Navajo,Justice of the Peace,Justice Prec. 6,,Under Votes,371,118,194,56,3
+Navajo,Constable,Justice Prec. 1,DEM,Phyllis Romo,3040,1456,1156,396,32
+Navajo,Constable,Justice Prec. 1,,Write-in,97,33,44,19,1
+Navajo,Constable,Justice Prec. 1,,Over Votes,1,1,0,0,0
+Navajo,Constable,Justice Prec. 1,,Under Votes,736,334,284,108,10
+Navajo,Constable,Justice Prec. 2,DEM,Suzanne Smith,4101,1666,1837,555,43
+Navajo,Constable,Justice Prec. 2,,Write-in,78,33,34,11,0
+Navajo,Constable,Justice Prec. 2,,Over Votes,0,0,0,0,0
+Navajo,Constable,Justice Prec. 2,,Under Votes,800,355,313,117,15
+Navajo,Constable,Justice Prec. 3,REP,Michelle Hunt,7026,2362,3532,1094,38
+Navajo,Constable,Justice Prec. 3,,Write-in,99,25,60,14,0
+Navajo,Constable,Justice Prec. 3,,Over Votes,1,1,0,0,0
+Navajo,Constable,Justice Prec. 3,,Under Votes,1236,265,762,203,6
+Navajo,Constable,Justice Prec. 4,DEM,Robert Black Jr.,5443,2908,1956,493,86
+Navajo,Constable,Justice Prec. 4,,Write-in,80,41,34,3,2
+Navajo,Constable,Justice Prec. 4,,Over Votes,0,0,0,0,0
+Navajo,Constable,Justice Prec. 4,,Under Votes,583,394,138,40,11
+Navajo,Constable,Justice Prec. 5,REP,John Roy,7224,1983,4229,965,47
+Navajo,Constable,Justice Prec. 5,,Write-in,129,22,95,11,1
+Navajo,Constable,Justice Prec. 5,,Over Votes,0,0,0,0,0
+Navajo,Constable,Justice Prec. 5,,Under Votes,1746,257,1231,251,7
+Navajo,Constable,Justice Prec. 6,REP,Robert Railey,5221,2415,2760,17,29
+Navajo,Constable,Justice Prec. 6,,Write-in,300,163,106,29,2
+Navajo,Constable,Justice Prec. 6,,Over Votes,0,0,0,0,0
+Navajo,Constable,Justice Prec. 6,,Under Votes,2514,252,1278,964,20
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,Yes,23507,8516,11786,3019,186
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,No,9677,3919,4515,1139,104
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,5,4,1,0,0
+Navajo,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,7266,2527,3547,1132,60
+Navajo,Judge of the Superior Court,1,,Joseph S. Clark,28683,10488,17931,0,264
+Navajo,Judge of the Superior Court,1,,Write-in,551,231,234,81,5
+Navajo,Judge of the Superior Court,1,,Over Votes,2,0,1,1,0
+Navajo,Judge of the Superior Court,1,,Under Votes,11219,3847,1682,5608,82
+Navajo,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,1389,435,731,215,8
+Navajo,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,1385,366,776,229,14
+Navajo,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,1094,355,570,152,17
+Navajo,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,963,289,497,167,10
+Navajo,Board Member,Winslow Unified School District #1,,Write-in,24,10,12,2,0
+Navajo,Board Member,Winslow Unified School District #1,,Over Votes,52,8,36,8,0
+Navajo,Board Member,Winslow Unified School District #1,,Under Votes,1183,471,496,193,23
+Navajo,Board Member,Pinon Unified School District #4,,Annette Gonnie,763,454,217,86,6
+Navajo,Board Member,Pinon Unified School District #4,,Bessie S. Allen,729,430,234,63,2
+Navajo,Board Member,Pinon Unified School District #4,,Linda King,713,417,217,73,6
+Navajo,Board Member,Pinon Unified School District #4,,Sheree G. Yazzie,693,442,179,67,5
+Navajo,Board Member,Pinon Unified School District #4,,Gloria Johns,600,334,193,70,3
+Navajo,Board Member,Pinon Unified School District #4,,Edith Denny,539,330,149,53,7
+Navajo,Board Member,Pinon Unified School District #4,,Write-in,16,7,9,0,0
+Navajo,Board Member,Pinon Unified School District #4,,Over Votes,32,16,14,0,2
+Navajo,Board Member,Pinon Unified School District #4,,Under Votes,1177,810,274,80,13
+Navajo,Board Member,Snowflake Unified School District #5,,"Carole ""Nellie"" Owens",2500,913,115,1451,21
+Navajo,Board Member,Snowflake Unified School District #5,,Carol S. Palmer,2218,759,1077,370,12
+Navajo,Board Member,Snowflake Unified School District #5,,Michael Lynn Johnson,2116,749,987,366,14
+Navajo,Board Member,Snowflake Unified School District #5,,Travis Kay,1885,711,852,305,17
+Navajo,Board Member,Snowflake Unified School District #5,,Write-in,30,12,16,2,0
+Navajo,Board Member,Snowflake Unified School District #5,,Over Votes,8,0,8,0,0
+Navajo,Board Member,Snowflake Unified School District #5,,Under Votes,2621,986,1265,348,22
+Navajo,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,3130,740,1884,486,20
+Navajo,Board Member,Show Low Unified School District #10,,William Paul Wyatt,2872,812,1685,351,24
+Navajo,Board Member,Show Low Unified School District #10,,Casey D. Williams,2710,716,1603,371,20
+Navajo,Board Member,Show Low Unified School District #10,,Lamista Schultz,1678,364,1090,219,5
+Navajo,Board Member,Show Low Unified School District #10,,Write-in,55,15,35,5,0
+Navajo,Board Member,Show Low Unified School District #10,,Over Votes,6,4,0,2,0
+Navajo,Board Member,Show Low Unified School District #10,,Under Votes,6255,1517,3855,848,35
+Navajo,Board Member,Kayenta Unified School District #27,,Dennison G. Young,1452,720,626,7,99
+Navajo,Board Member,Kayenta Unified School District #27,,Patricia A. Parrish,1451,667,616,137,31
+Navajo,Board Member,Kayenta Unified School District #27,,Royd R. Lee,1098,416,495,183,4
+Navajo,Board Member,Kayenta Unified School District #27,,Joan Gray,992,510,374,88,20
+Navajo,Board Member,Kayenta Unified School District #27,,Write-in,20,12,6,2,0
+Navajo,Board Member,Kayenta Unified School District #27,,Over Votes,2,0,2,0,0
+Navajo,Board Member,Kayenta Unified School District #27,,Under Votes,1891,1079,651,161,0
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Robert Quackenbush,358,151,151,54,2
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Sue Hileman,301,119,137,43,2
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Matt Lunati,216,87,95,33,1
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Write-in,3,1,2,0,0
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Over Votes,0,0,0,0,0
+Navajo,Board Member,Clay Springs-Pinedale Fire District,,Under Votes,430,166,193,68,3
+Navajo,Mayor,City of Winslow,,"Roberta ""Birdie"" Cano",1579,453,850,259,17
+Navajo,Mayor,City of Winslow,,Write-in,146,47,70,28,1
+Navajo,Mayor,City of Winslow,,Over Votes,0,0,0,0,0
+Navajo,Mayor,City of Winslow,,Under Votes,459,112,242,100,5
+Navajo,Councilmember,City of Winslow,,Shelley Caraway,1318,330,767,211,10
+Navajo,Councilmember,City of Winslow,,Darcey McKee,1242,314,705,213,10
+Navajo,Councilmember,City of Winslow,,David Morales,1220,305,692,212,11
+Navajo,Councilmember,City of Winslow,,Heather Pruett,970,260,524,177,9
+Navajo,Councilmember,City of Winslow,,Write-in,44,17,13,14,0
+Navajo,Councilmember,City of Winslow,,Over Votes,3,3,0,0,0
+Navajo,Councilmember,City of Winslow,,Under Votes,1755,607,785,334,29
+Navajo,Proposition 141,,,Yes,20392,7182,10106,2951,153
+Navajo,Proposition 141,,,No,18484,7074,9106,2128,176
+Navajo,Proposition 141,,,Over Votes,13,5,4,4,0
+Navajo,Proposition 141,,,Under Votes,1566,705,633,207,21
+Navajo,Proposition 142,,,No,20889,7505,10664,2549,171
+Navajo,Proposition 142,,,Yes,17813,6689,8467,2501,156
+Navajo,Proposition 142,,,Over Votes,9,3,4,2,0
+Navajo,Proposition 142,,,Under Votes,1744,769,714,238,23
+Navajo,Proposition 144,,,Yes,22510,8675,10598,3048,189
+Navajo,Proposition 144,,,No,16763,5689,8838,2095,141
+Navajo,Proposition 144,,,Over Votes,3,2,0,1,0
+Navajo,Proposition 144,,,Under Votes,1179,600,413,146,20
+Navajo,Proposition 316,,,Yes,23947,8210,12143,3403,191
+Navajo,Proposition 316,,,No,15293,6159,7274,1721,139
+Navajo,Proposition 316,,,Over Votes,6,2,4,0,0
+Navajo,Proposition 316,,,Under Votes,1209,595,428,166,20
+Navajo,Proposition 317,,,Yes,26239,9443,12983,3599,214
+Navajo,Proposition 317,,,No,13061,4947,6456,1546,112
+Navajo,Proposition 317,,,Over Votes,8,3,4,1,0
+Navajo,Proposition 317,,,Under Votes,1147,573,406,144,24
+Navajo,Proposition 318,,,Yes,26446,9401,13153,3678,214
+Navajo,Proposition 318,,,No,12872,5048,6261,1447,116
+Navajo,Proposition 318,,,Over Votes,6,3,3,0,0
+Navajo,Proposition 318,,,Under Votes,1131,514,432,165,20
+Navajo,Proposition 319,,,Yes,23156,8466,11132,3361,197
+Navajo,Proposition 319,,,No,16011,5919,8218,1741,133
+Navajo,Proposition 319,,,Over Votes,15,5,10,0,0
+Navajo,Proposition 319,,,Under Votes,1273,576,489,188,20
+Navajo,Proposition 320,,,Yes,19978,7437,9842,2545,154
+Navajo,Proposition 320,,,No,17944,6438,8944,2404,158
+Navajo,Proposition 320,,,Over Votes,9,2,5,2,0
+Navajo,Proposition 320,,,Under Votes,2524,1089,1058,339,38
+Navajo,Question 1,,,Yes,3200,736,1976,478,10
+Navajo,Question 1,,,No,3045,662,1951,422,10
+Navajo,Question 1,,,Over Votes,0,0,0,0,0
+Navajo,Question 1,,,Under Votes,220,66,112,38,4
+Navajo,Question 2,,,Yes,3154,752,1918,473,11
+Navajo,Question 2,,,No,3051,645,1981,415,10
+Navajo,Question 2,,,Over Votes,0,0,0,0,0
+Navajo,Question 2,,,Under Votes,260,67,140,50,3
+Navajo,Proposition 449,,,Yes,1278,308,730,230,10
+Navajo,Proposition 449,,,No,840,281,405,143,11
+Navajo,Proposition 449,,,Over Votes,0,0,0,0,0
+Navajo,Proposition 449,,,Under Votes,66,23,27,14,2
+Navajo,Proposition 450,,,Yes,1349,335,774,230,10
+Navajo,Proposition 450,,,No,732,247,342,132,11
+Navajo,Proposition 450,,,Over Votes,0,0,0,0,0
+Navajo,Proposition 450,,,Under Votes,103,30,46,25,2
+Navajo,Proposition 455,,,Yes,7175,1610,4598,929,38
+Navajo,Proposition 455,,,No,4207,1059,2475,647,26
+Navajo,Proposition 455,,,Over Votes,3,1,1,1,0
+Navajo,Proposition 455,,,Under Votes,499,136,269,86,8
+Navajo,Proposition 456,,,Yes,1153,266,686,197,4
+Navajo,Proposition 456,,,No,710,153,447,108,2
+Navajo,Proposition 456,,,Over Votes,0,0,0,0,0
+Navajo,Proposition 456,,,Under Votes,93,21,46,25,1

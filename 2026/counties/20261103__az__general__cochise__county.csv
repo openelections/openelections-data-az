@@ -1,0 +1,308 @@
+county,office,district,party,candidate,votes,election_day,early_voting,provisional
+Cochise,Registered Voters,,,,82634,,,
+Cochise,Ballots Cast,,,,46817,10548,36155,114
+Cochise,Ballots Cast - Blank,,,,361,2,359,0
+Cochise,U.S. House,6,REP,Juan Ciscomani,23229,6881,16284,64
+Cochise,U.S. House,6,DEM,Joanna Mendoza,13437,1786,11623,28
+Cochise,U.S. House,6,LBT,Jereme Lance Peters,711,200,510,1
+Cochise,U.S. House,6,GRN,Gary Swing,465,92,370,3
+Cochise,U.S. House,6,,Write-in,62,24,38,0
+Cochise,U.S. House,6,,Over Votes,13,0,13,0
+Cochise,U.S. House,6,,Under Votes,418,93,325,0
+Cochise,U.S. House,7,DEM,Adelita Grijalva,5762,755,4996,11
+Cochise,U.S. House,7,REP,Daniel Francis Butierez Sr.,2585,681,1897,7
+Cochise,U.S. House,7,,Write-in,25,6,19,0
+Cochise,U.S. House,7,,Over Votes,3,0,3,0
+Cochise,U.S. House,7,,Under Votes,107,30,77,0
+Cochise,Governor,,REP,Andy Biggs,24197,7366,16763,68
+Cochise,Governor,,DEM,Katie Hobbs,21005,2767,18194,44
+Cochise,Governor,,GRN,Risa Lombardo,564,135,428,1
+Cochise,Governor,,NOL,Teri Ann Hourihan,546,117,429,0
+Cochise,Governor,,,Write-in,48,25,23,0
+Cochise,Governor,,,Over Votes,37,0,37,0
+Cochise,Governor,,,Under Votes,412,135,276,1
+Cochise,State Senate,19,REP,Gail Griffin,25079,7325,17687,67
+Cochise,State Senate,19,DEM,Bob Karp,16554,2256,14269,29
+Cochise,State Senate,19,,Write-in,80,26,53,1
+Cochise,State Senate,19,,Over Votes,4,0,4,0
+Cochise,State Senate,19,,Under Votes,774,249,520,5
+Cochise,State Senate,21,DEM,Rosanna Gabaldón,2667,253,2408,6
+Cochise,State Senate,21,REP,Esteban Flores,1557,413,1138,6
+Cochise,State Senate,21,,Write-in,4,0,4,0
+Cochise,State Senate,21,,Over Votes,0,0,0,0
+Cochise,State Senate,21,,Under Votes,90,23,67,0
+Cochise,State Representative,19,REP,David Gowan,23217,6894,16257,66
+Cochise,State Representative,19,REP,Lupe Diaz,21335,6338,14945,52
+Cochise,State Representative,19,DEM,Jackie O'Donnell Anderson,15038,2100,12908,30
+Cochise,State Representative,19,DEM,Aiden Nicholette Swallow,14250,1927,12296,27
+Cochise,State Representative,19,,Write-in,83,34,49,0
+Cochise,State Representative,19,,Over Votes,6,0,6,0
+Cochise,State Representative,19,,Under Votes,11053,2419,8605,29
+Cochise,State Representative,21,DEM,Miranda Lopez,2364,249,2109,6
+Cochise,State Representative,21,DEM,Consuelo Hernandez,2290,228,2057,5
+Cochise,State Representative,21,REP,Christopher Kibbey,1563,417,1140,6
+Cochise,State Representative,21,,Write-in,21,10,11,0
+Cochise,State Representative,21,,Over Votes,0,0,0,0
+Cochise,State Representative,21,,Under Votes,2398,474,1917,7
+Cochise,Secretary of State,,REP,Alexander Kolodin,25231,7559,17600,72
+Cochise,Secretary of State,,DEM,Adrian Fontes,19835,2600,17198,37
+Cochise,Secretary of State,,GRN,Duwayne Collier,903,192,708,3
+Cochise,Secretary of State,,,Write-in,37,9,28,0
+Cochise,Secretary of State,,,Over Votes,12,0,12,0
+Cochise,Secretary of State,,,Under Votes,791,185,604,2
+Cochise,Attorney General,,REP,Warren Petersen,25306,7607,17629,70
+Cochise,Attorney General,,DEM,Kris Mayes,20630,2769,17819,42
+Cochise,Attorney General,,,Write-in,47,14,33,0
+Cochise,Attorney General,,,Over Votes,3,0,3,0
+Cochise,Attorney General,,,Under Votes,823,155,666,2
+Cochise,State Treasurer,,REP,Elijah Norton,26127,7697,18360,70
+Cochise,State Treasurer,,DEM,Nick Mansour,19529,2603,16886,40
+Cochise,State Treasurer,,,Write-in,63,18,45,0
+Cochise,State Treasurer,,,Over Votes,3,0,3,0
+Cochise,State Treasurer,,,Under Votes,1087,227,856,4
+Cochise,Superintendent of Public Instruction,,REP,Kimberly Yee,26282,7707,18506,69
+Cochise,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,19406,2599,16766,41
+Cochise,Superintendent of Public Instruction,,,Write-in,86,26,60,0
+Cochise,Superintendent of Public Instruction,,,Over Votes,5,0,5,0
+Cochise,Superintendent of Public Instruction,,,Under Votes,1030,213,813,4
+Cochise,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",26203,7672,18464,67
+Cochise,State Mine Inspector,,DEM,Brian Matlock,19300,2616,16643,41
+Cochise,State Mine Inspector,,,Write-in,59,10,48,1
+Cochise,State Mine Inspector,,,Over Votes,7,0,7,0
+Cochise,State Mine Inspector,,,Under Votes,1240,247,988,5
+Cochise,Corporation Commissioner,,REP,Kevin Thompson,24619,7245,17306,68
+Cochise,Corporation Commissioner,,REP,Ralph Heap,22602,6708,15839,55
+Cochise,Corporation Commissioner,,DEM,Clara Pratte,18131,2372,15719,40
+Cochise,Corporation Commissioner,,DEM,Jonathon Hill,16700,2139,14530,31
+Cochise,Corporation Commissioner,,GRN,Mike Cease,1593,325,1265,3
+Cochise,Corporation Commissioner,,,Write-in,46,18,28,0
+Cochise,Corporation Commissioner,,,Over Votes,52,0,52,0
+Cochise,Corporation Commissioner,,,Under Votes,9875,2283,7561,31
+Cochise,County Recorder,,REP,Billy Cloud,34060,8894,25082,84
+Cochise,County Recorder,,,Write-in,985,126,856,3
+Cochise,County Recorder,,,Over Votes,1,0,1,0
+Cochise,County Recorder,,,Under Votes,11763,1525,10211,27
+Cochise,Clerk of the Superior Court,,REP,Amy J. Hunley,33729,8813,24831,85
+Cochise,Clerk of the Superior Court,,,Write-in,932,118,812,2
+Cochise,Clerk of the Superior Court,,,Over Votes,2,0,2,0
+Cochise,Clerk of the Superior Court,,,Under Votes,12146,1614,10505,27
+Cochise,Justice of the Peace,Precinct 1,DEM,Janus Poppe,3939,591,3339,9
+Cochise,Justice of the Peace,Precinct 1,,Write-in,197,56,140,1
+Cochise,Justice of the Peace,Precinct 1,,Over Votes,1,0,1,0
+Cochise,Justice of the Peace,Precinct 1,,Under Votes,1684,574,1104,6
+Cochise,Justice of the Peace,Precinct 2,DEM,Juan Pablo Flores,3190,521,2664,5
+Cochise,Justice of the Peace,Precinct 2,REP,Christopher Crucilla,1501,386,1110,5
+Cochise,Justice of the Peace,Precinct 2,,Write-in,19,4,15,0
+Cochise,Justice of the Peace,Precinct 2,,Over Votes,5,0,5,0
+Cochise,Justice of the Peace,Precinct 2,,Under Votes,119,29,90,0
+Cochise,Justice of the Peace,Precinct 3,REP,Randy Judd,4613,1324,3281,8
+Cochise,Justice of the Peace,Precinct 3,,Write-in,103,13,90,0
+Cochise,Justice of the Peace,Precinct 3,,Over Votes,0,0,0,0
+Cochise,Justice of the Peace,Precinct 3,,Under Votes,1246,137,1106,3
+Cochise,Justice of the Peace,Precinct 4,REP,Trevor Ward,2892,993,1890,9
+Cochise,Justice of the Peace,Precinct 4,,Write-in,56,13,43,0
+Cochise,Justice of the Peace,Precinct 4,,Over Votes,0,0,0,0
+Cochise,Justice of the Peace,Precinct 4,,Under Votes,609,107,502,0
+Cochise,Justice of the Peace,Precinct 5,REP,Kenneth Curfman,19376,4903,14426,47
+Cochise,Justice of the Peace,Precinct 5,,Write-in,489,61,425,3
+Cochise,Justice of the Peace,Precinct 5,,Over Votes,4,0,4,0
+Cochise,Justice of the Peace,Precinct 5,,Under Votes,6486,747,5728,11
+Cochise,Justice of the Peace,Precinct 6,DEM,Ruben Adame,207,57,144,6
+Cochise,Justice of the Peace,Precinct 6,,Write-in,12,5,7,0
+Cochise,Justice of the Peace,Precinct 6,,Over Votes,0,0,0,0
+Cochise,Justice of the Peace,Precinct 6,,Under Votes,61,24,36,1
+Cochise,Constable,Precinct 1,,Write-in,414,107,304,3
+Cochise,Constable,Precinct 1,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 1,,Under Votes,5407,1114,4280,13
+Cochise,Constable,Precinct 2,,Write-in,410,66,343,1
+Cochise,Constable,Precinct 2,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 2,,Under Votes,4424,874,3541,9
+Cochise,Constable,Precinct 3,REP,Jon Drummond,4508,1315,3185,8
+Cochise,Constable,Precinct 3,,Write-in,91,9,82,0
+Cochise,Constable,Precinct 3,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 3,,Under Votes,1363,150,1210,3
+Cochise,Constable,Precinct 4,,Write-in,340,121,219,0
+Cochise,Constable,Precinct 4,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 4,,Under Votes,3217,992,2216,9
+Cochise,Constable,Precinct 5,REP,Melissa Wirthlin,19278,4907,14324,47
+Cochise,Constable,Precinct 5,,Write-in,445,60,383,2
+Cochise,Constable,Precinct 5,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 5,,Under Votes,6632,744,5876,12
+Cochise,Constable,Precinct 6,,Write-in,25,10,14,1
+Cochise,Constable,Precinct 6,,Over Votes,0,0,0,0
+Cochise,Constable,Precinct 6,,Under Votes,255,76,173,6
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,Yes,29205,7019,22120,66
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,No,9826,2069,7728,29
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,6,0,6,0
+Cochise,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,7772,1457,6296,19
+Cochise,Judicial Retention,Karl Eppich,,Yes,29525,6975,22483,67
+Cochise,Judicial Retention,Karl Eppich,,No,8833,2012,6794,27
+Cochise,Judicial Retention,Karl Eppich,,Over Votes,2,0,2,0
+Cochise,Judicial Retention,Karl Eppich,,Under Votes,8449,1558,6871,20
+Cochise,Judicial Retention,Lacey Stover Gard,,Yes,29297,6965,22263,69
+Cochise,Judicial Retention,Lacey Stover Gard,,No,8384,1985,6375,24
+Cochise,Judicial Retention,Lacey Stover Gard,,Over Votes,3,0,3,0
+Cochise,Judicial Retention,Lacey Stover Gard,,Under Votes,9125,1595,7509,21
+Cochise,Judicial Retention,Christopher O'Neil,,Yes,29310,6955,22292,63
+Cochise,Judicial Retention,Christopher O'Neil,,No,8052,1905,6121,26
+Cochise,Judicial Retention,Christopher O'Neil,,Over Votes,0,0,0,0
+Cochise,Judicial Retention,Christopher O'Neil,,Under Votes,9447,1685,7737,25
+Cochise,Judge of the Superior Court,1,,Joel Larson,33905,8009,25822,74
+Cochise,Judge of the Superior Court,1,,Write-in,708,124,582,2
+Cochise,Judge of the Superior Court,1,,Over Votes,7,0,7,0
+Cochise,Judge of the Superior Court,1,,Under Votes,12189,2412,9739,38
+Cochise,Judge of the Superior Court,2,,Deana Champagne,33159,8224,24856,79
+Cochise,Judge of the Superior Court,2,,Write-in,610,73,534,3
+Cochise,Judge of the Superior Court,2,,Over Votes,15,0,15,0
+Cochise,Judge of the Superior Court,2,,Under Votes,13025,2248,10745,32
+Cochise,Judge of the Superior Court,3,,David Thorn,31678,8017,23584,77
+Cochise,Judge of the Superior Court,3,,Write-in,853,110,740,3
+Cochise,Judge of the Superior Court,3,,Over Votes,2,0,2,0
+Cochise,Judge of the Superior Court,3,,Under Votes,14276,2418,11824,34
+Cochise,Board Member,San Simon Unified School District No. 18,,Peter Grill,295,39,252,4
+Cochise,Board Member,San Simon Unified School District No. 18,,Skyler Norris,177,33,140,4
+Cochise,Board Member,San Simon Unified School District No. 18,,Mary Sparkman,45,9,36,0
+Cochise,Board Member,San Simon Unified School District No. 18,,Write-in,1,1,0,0
+Cochise,Board Member,San Simon Unified School District No. 18,,Over Votes,0,0,0,0
+Cochise,Board Member,San Simon Unified School District No. 18,,Under Votes,190,16,172,2
+Cochise,Board Member,Mescal J6 Fire District,,Dana Law,496,152,343,1
+Cochise,Board Member,Mescal J6 Fire District,,Mike Nervik,414,143,271,0
+Cochise,Board Member,Mescal J6 Fire District,,Deborah Wise,411,108,303,0
+Cochise,Board Member,Mescal J6 Fire District,,Wade Temple II,378,114,264,0
+Cochise,Board Member,Mescal J6 Fire District,,Bruce Andrews,372,111,261,0
+Cochise,Board Member,Mescal J6 Fire District,,Stephanie Libercci,265,77,188,0
+Cochise,Board Member,Mescal J6 Fire District,,Write-in,12,7,5,0
+Cochise,Board Member,Mescal J6 Fire District,,Over Votes,0,0,0,0
+Cochise,Board Member,Mescal J6 Fire District,,Under Votes,829,215,612,2
+Cochise,Board Member,Palominas Fire District,,Sandra Thrasher,797,118,678,1
+Cochise,Board Member,Palominas Fire District,,Tommy Stoner,776,225,548,3
+Cochise,Board Member,Palominas Fire District,,Robert Montgomery,722,209,510,3
+Cochise,Board Member,Palominas Fire District,,Bowie Clemons,495,78,416,1
+Cochise,Board Member,Palominas Fire District,,Neal Maas,489,169,319,1
+Cochise,Board Member,Palominas Fire District,,Phil Wechsler,432,72,359,1
+Cochise,Board Member,Palominas Fire District,,Write-in,27,8,19,0
+Cochise,Board Member,Palominas Fire District,,Over Votes,6,0,6,0
+Cochise,Board Member,Palominas Fire District,,Under Votes,1914,252,1654,8
+Cochise,Board Member,San Simon Fire District,,Fernando Guzman,105,26,76,3
+Cochise,Board Member,San Simon Fire District,,Pati Fickett,92,24,66,2
+Cochise,Board Member,San Simon Fire District,,"Rebecca ""Becky"" J. Phifer",37,8,27,2
+Cochise,Board Member,San Simon Fire District,,Mary Sparkman,10,2,7,1
+Cochise,Board Member,San Simon Fire District,,Write-in,0,0,0,0
+Cochise,Board Member,San Simon Fire District,,Over Votes,0,0,0,0
+Cochise,Board Member,San Simon Fire District,,Under Votes,24,6,16,2
+Cochise,Board Member,San Simon Water District,,Clarence Hooker,59,11,44,4
+Cochise,Board Member,San Simon Water District,,"Robert ""Chuck"" Fickett",53,11,39,3
+Cochise,Board Member,San Simon Water District,,Jacqueline Noland,14,4,9,1
+Cochise,Board Member,San Simon Water District,,Mary Sparkman,5,1,3,1
+Cochise,Board Member,San Simon Water District,,Write-in,0,0,0,0
+Cochise,Board Member,San Simon Water District,,Over Votes,0,0,0,0
+Cochise,Board Member,San Simon Water District,,Under Votes,11,5,5,1
+Cochise,Councilmember,City of Tombstone Ward 4,,"James ""Lefty"" Newbauer",154,58,96,0
+Cochise,Councilmember,City of Tombstone Ward 4,,Jenn Burns,139,57,82,0
+Cochise,Councilmember,City of Tombstone Ward 4,,Write-in,7,2,5,0
+Cochise,Councilmember,City of Tombstone Ward 4,,Over Votes,0,0,0,0
+Cochise,Councilmember,City of Tombstone Ward 4,,Under Votes,18,3,15,0
+Cochise,Mayor,City of Sierra Vista,,Carolyn R. Flowers,5699,1067,4624,8
+Cochise,Mayor,City of Sierra Vista,,Mark Rodriguez,5004,1068,3920,16
+Cochise,Mayor,City of Sierra Vista,,Brandon Martin,3692,972,2710,10
+Cochise,Mayor,City of Sierra Vista,,Write-in,49,13,36,0
+Cochise,Mayor,City of Sierra Vista,,Over Votes,5,0,5,0
+Cochise,Mayor,City of Sierra Vista,,Under Votes,954,175,776,3
+Cochise,Councilmember,City of Sierra Vista,,Edward Wozniak,9532,2280,7225,27
+Cochise,Councilmember,City of Sierra Vista,,Brian Miers,9430,2246,7161,23
+Cochise,Councilmember,City of Sierra Vista,,Write-in,4609,1454,3141,14
+Cochise,Councilmember,City of Sierra Vista,,Over Votes,24,0,24,0
+Cochise,Councilmember,City of Sierra Vista,,Under Votes,38017,7200,30733,84
+Cochise,Mayor,Town of Huachuca City,,Christy Hirshberg,291,97,193,1
+Cochise,Mayor,Town of Huachuca City,,Keith Settlemeyer,149,57,88,4
+Cochise,Mayor,Town of Huachuca City,,Write-in,3,1,2,0
+Cochise,Mayor,Town of Huachuca City,,Over Votes,0,0,0,0
+Cochise,Mayor,Town of Huachuca City,,Under Votes,53,10,43,0
+Cochise,Councilmember,Town of Huachuca City,,Debra Trate,394,138,252,4
+Cochise,Councilmember,Town of Huachuca City,,Write-in,41,23,18,0
+Cochise,Councilmember,Town of Huachuca City,,Over Votes,0,0,0,0
+Cochise,Councilmember,Town of Huachuca City,,Under Votes,1053,334,708,11
+Cochise,Proposition 141,,,Yes,26923,6878,19983,62
+Cochise,Proposition 141,,,No,17911,3343,14522,46
+Cochise,Proposition 141,,,Over Votes,11,0,11,0
+Cochise,Proposition 141,,,Under Votes,1964,324,1634,6
+Cochise,Proposition 142,,,No,24011,4283,19676,52
+Cochise,Proposition 142,,,Yes,20822,5895,14872,55
+Cochise,Proposition 142,,,Over Votes,8,0,8,0
+Cochise,Proposition 142,,,Under Votes,1968,367,1594,7
+Cochise,Proposition 144,,,Yes,25525,7724,17727,74
+Cochise,Proposition 144,,,No,19630,2538,17057,35
+Cochise,Proposition 144,,,Over Votes,2,0,2,0
+Cochise,Proposition 144,,,Under Votes,1652,283,1364,5
+Cochise,Proposition 316,,,Yes,31092,7902,23110,80
+Cochise,Proposition 316,,,No,13739,2344,11366,29
+Cochise,Proposition 316,,,Over Votes,7,0,7,0
+Cochise,Proposition 316,,,Under Votes,1393,299,1089,5
+Cochise,Proposition 317,,,Yes,30225,8230,21916,79
+Cochise,Proposition 317,,,No,14643,2055,12558,30
+Cochise,Proposition 317,,,Over Votes,4,0,4,0
+Cochise,Proposition 317,,,Under Votes,1359,260,1094,5
+Cochise,Proposition 318,,,Yes,31199,8282,22838,79
+Cochise,Proposition 318,,,No,13539,2005,11503,31
+Cochise,Proposition 318,,,Over Votes,4,0,4,0
+Cochise,Proposition 318,,,Under Votes,923,258,661,4
+Cochise,Proposition 319,,,Yes,28921,7532,21308,81
+Cochise,Proposition 319,,,No,15441,2715,12699,27
+Cochise,Proposition 319,,,Over Votes,10,0,10,0
+Cochise,Proposition 319,,,Under Votes,1293,298,989,6
+Cochise,Proposition 320,,,Yes,24610,6790,17752,68
+Cochise,Proposition 320,,,No,19357,3337,15981,39
+Cochise,Proposition 320,,,Over Votes,5,0,5,0
+Cochise,Proposition 320,,,Under Votes,1693,418,1268,7
+Cochise,Proposition 400,City of Bisbee,,Yes,1526,159,1363,4
+Cochise,Proposition 400,City of Bisbee,,No,655,126,527,2
+Cochise,Proposition 400,City of Bisbee,,Over Votes,4,0,4,0
+Cochise,Proposition 400,City of Bisbee,,Under Votes,180,17,162,1
+Cochise,Proposition 401,City of Bisbee,,Yes,1425,136,1284,5
+Cochise,Proposition 401,City of Bisbee,,No,824,153,670,1
+Cochise,Proposition 401,City of Bisbee,,Over Votes,1,0,1,0
+Cochise,Proposition 401,City of Bisbee,,Under Votes,115,13,101,1
+Cochise,Proposition 402,City of Bisbee,,Yes,1732,212,1515,5
+Cochise,Proposition 402,City of Bisbee,,No,510,80,429,1
+Cochise,Proposition 402,City of Bisbee,,Over Votes,1,0,1,0
+Cochise,Proposition 402,City of Bisbee,,Under Votes,122,10,111,1
+Cochise,Proposition 403,City of Bisbee,,Yes,1803,224,1574,5
+Cochise,Proposition 403,City of Bisbee,,No,433,66,366,1
+Cochise,Proposition 403,City of Bisbee,,Over Votes,1,0,1,0
+Cochise,Proposition 403,City of Bisbee,,Under Votes,128,12,115,1
+Cochise,Proposition 404,City of Bisbee,,Yes,1297,152,1143,2
+Cochise,Proposition 404,City of Bisbee,,No,931,138,789,4
+Cochise,Proposition 404,City of Bisbee,,Over Votes,0,0,0,0
+Cochise,Proposition 404,City of Bisbee,,Under Votes,137,12,124,1
+Cochise,Proposition 405,City of Bisbee,,Yes,1801,220,1578,3
+Cochise,Proposition 405,City of Bisbee,,No,393,70,321,2
+Cochise,Proposition 405,City of Bisbee,,Over Votes,0,0,0,0
+Cochise,Proposition 405,City of Bisbee,,Under Votes,171,12,157,2
+Cochise,Proposition 406,City of Bisbee,,Yes,1929,222,1704,3
+Cochise,Proposition 406,City of Bisbee,,No,286,71,214,1
+Cochise,Proposition 406,City of Bisbee,,Over Votes,0,0,0,0
+Cochise,Proposition 406,City of Bisbee,,Under Votes,150,9,138,3
+Cochise,Proposition 407,City of Bisbee,,Yes,2012,247,1762,3
+Cochise,Proposition 407,City of Bisbee,,No,225,48,175,2
+Cochise,Proposition 407,City of Bisbee,,Over Votes,0,0,0,0
+Cochise,Proposition 407,City of Bisbee,,Under Votes,128,7,119,2
+Cochise,Proposition 408,City of Sierra Vista,,Yes,11130,2330,8777,23
+Cochise,Proposition 408,City of Sierra Vista,,No,2916,758,2148,10
+Cochise,Proposition 408,City of Sierra Vista,,Over Votes,0,0,0,0
+Cochise,Proposition 408,City of Sierra Vista,,Under Votes,840,207,629,4
+Cochise,Proposition 409,Northern Cochise Community Hospital District,,Yes,2186,661,1521,4
+Cochise,Proposition 409,Northern Cochise Community Hospital District,,No,1341,467,867,7
+Cochise,Proposition 409,Northern Cochise Community Hospital District,,Over Votes,0,0,0,0
+Cochise,Proposition 409,Northern Cochise Community Hospital District,,Under Votes,75,27,48,0
+Cochise,M&O Budget Override,Bisbee Unified School District No. 2,,Yes,1864,265,1594,5
+Cochise,M&O Budget Override,Bisbee Unified School District No. 2,,No,916,153,760,3
+Cochise,M&O Budget Override,Bisbee Unified School District No. 2,,Over Votes,0,0,0,0
+Cochise,M&O Budget Override,Bisbee Unified School District No. 2,,Under Votes,243,19,224,0
+Cochise,M&O Budget Override,Palominas Elementary School District No. 49,,No,2616,650,1962,4
+Cochise,M&O Budget Override,Palominas Elementary School District No. 49,,Yes,2302,493,1804,5
+Cochise,M&O Budget Override,Palominas Elementary School District No. 49,,Over Votes,1,0,1,0
+Cochise,M&O Budget Override,Palominas Elementary School District No. 49,,Under Votes,337,49,288,0
+Cochise,M&O Budget Override,St. David Unified School District No. 21,,No,973,248,723,2
+Cochise,M&O Budget Override,St. David Unified School District No. 21,,Yes,787,209,575,3
+Cochise,M&O Budget Override,St. David Unified School District No. 21,,Over Votes,1,0,1,0
+Cochise,M&O Budget Override,St. David Unified School District No. 21,,Under Votes,127,22,104,1

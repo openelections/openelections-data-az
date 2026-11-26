@@ -1,0 +1,1351 @@
+county,precinct,office,district,party,candidate,votes,election_day,early_voting,provisional
+La Paz,051 Parker,Registered Voters,,,,3582,,,
+La Paz,051 Parker,Ballots Cast,,,,1164,443,713,8
+La Paz,051 Parker,Ballots Cast - Blank,,,,1,0,1,0
+La Paz,051 Parker,U.S. House,9,DEM,Danielle Sterbinsky,568,206,359,3
+La Paz,051 Parker,U.S. House,9,REP,Paul Gosar,566,225,336,5
+La Paz,051 Parker,U.S. House,9,,Write-in,3,1,2,0
+La Paz,051 Parker,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,051 Parker,U.S. House,9,,Under Votes,27,11,16,0
+La Paz,051 Parker,Governor,,DEM,Katie Hobbs,592,206,383,3
+La Paz,051 Parker,Governor,,REP,Andy Biggs,519,212,302,5
+La Paz,051 Parker,Governor,,NOL,Teri Ann Hourihan,18,11,7,0
+La Paz,051 Parker,Governor,,GRN,Risa Lombardo,15,5,10,0
+La Paz,051 Parker,Governor,,,Write-in,1,1,0,0
+La Paz,051 Parker,Governor,,,Over Votes,4,2,2,0
+La Paz,051 Parker,Governor,,,Under Votes,15,6,9,0
+La Paz,051 Parker,State Senate,30,REP,Leo Biasiucci,731,299,425,7
+La Paz,051 Parker,State Senate,30,,Write-in,30,15,15,0
+La Paz,051 Parker,State Senate,30,,Over Votes,1,0,1,0
+La Paz,051 Parker,State Senate,30,,Under Votes,402,129,272,1
+La Paz,051 Parker,State Representative,30,DEM,Brian McMahan,586,214,369,3
+La Paz,051 Parker,State Representative,30,REP,David Rose,504,203,296,5
+La Paz,051 Parker,State Representative,30,REP,Mike Gannuscio,480,211,265,4
+La Paz,051 Parker,State Representative,30,,Write-in,8,6,2,0
+La Paz,051 Parker,State Representative,30,,Over Votes,2,0,2,0
+La Paz,051 Parker,State Representative,30,,Under Votes,748,252,492,4
+La Paz,051 Parker,Secretary of State,,DEM,Adrian Fontes,592,217,372,3
+La Paz,051 Parker,Secretary of State,,REP,Alexander Kolodin,524,213,306,5
+La Paz,051 Parker,Secretary of State,,GRN,Duwayne Collier,30,6,24,0
+La Paz,051 Parker,Secretary of State,,,Write-in,0,0,0,0
+La Paz,051 Parker,Secretary of State,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Secretary of State,,,Under Votes,17,7,10,0
+La Paz,051 Parker,Attorney General,,DEM,Kris Mayes,594,213,378,3
+La Paz,051 Parker,Attorney General,,REP,Warren Petersen,551,224,322,5
+La Paz,051 Parker,Attorney General,,,Write-in,1,0,1,0
+La Paz,051 Parker,Attorney General,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Attorney General,,,Under Votes,17,6,11,0
+La Paz,051 Parker,State Treasurer,,DEM,Nick Mansour,566,209,354,3
+La Paz,051 Parker,State Treasurer,,REP,Elijah Norton,565,224,336,5
+La Paz,051 Parker,State Treasurer,,,Write-in,2,1,1,0
+La Paz,051 Parker,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,051 Parker,State Treasurer,,,Under Votes,31,9,22,0
+La Paz,051 Parker,Superintendent of Public Instruction,,REP,Kimberly Yee,574,229,340,5
+La Paz,051 Parker,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,562,206,353,3
+La Paz,051 Parker,Superintendent of Public Instruction,,,Write-in,4,2,2,0
+La Paz,051 Parker,Superintendent of Public Instruction,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Superintendent of Public Instruction,,,Under Votes,23,6,17,0
+La Paz,051 Parker,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",564,223,336,5
+La Paz,051 Parker,State Mine Inspector,,DEM,Brian Matlock,563,208,352,3
+La Paz,051 Parker,State Mine Inspector,,,Write-in,5,3,2,0
+La Paz,051 Parker,State Mine Inspector,,,Over Votes,1,0,1,0
+La Paz,051 Parker,State Mine Inspector,,,Under Votes,31,9,22,0
+La Paz,051 Parker,Corporation Commissioner,,DEM,Clara Pratte,515,185,327,3
+La Paz,051 Parker,Corporation Commissioner,,REP,Kevin Thompson,500,198,297,5
+La Paz,051 Parker,Corporation Commissioner,,DEM,Jonathon Hill,482,162,317,3
+La Paz,051 Parker,Corporation Commissioner,,REP,Ralph Heap,466,179,283,4
+La Paz,051 Parker,Corporation Commissioner,,GRN,Mike Cease,59,21,38,0
+La Paz,051 Parker,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,051 Parker,Corporation Commissioner,,,Over Votes,2,0,2,0
+La Paz,051 Parker,Corporation Commissioner,,,Under Votes,304,141,162,1
+La Paz,051 Parker,County Assessor,,REP,Kari Ann Noeltner,794,312,475,7
+La Paz,051 Parker,County Assessor,,,Write-in,29,16,13,0
+La Paz,051 Parker,County Assessor,,,Over Votes,2,1,1,0
+La Paz,051 Parker,County Assessor,,,Under Votes,339,114,224,1
+La Paz,051 Parker,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",813,316,490,7
+La Paz,051 Parker,County School Superintendent,,,Write-in,27,18,9,0
+La Paz,051 Parker,County School Superintendent,,,Over Votes,1,0,1,0
+La Paz,051 Parker,County School Superintendent,,,Under Votes,323,109,213,1
+La Paz,051 Parker,Clerk of the Superior Court,,REP,Hollie Lucas,819,321,491,7
+La Paz,051 Parker,Clerk of the Superior Court,,,Write-in,23,15,8,0
+La Paz,051 Parker,Clerk of the Superior Court,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Clerk of the Superior Court,,,Under Votes,321,107,213,1
+La Paz,051 Parker,Justice of the Peace,,REP,Tiffany Dyer,836,332,498,6
+La Paz,051 Parker,Justice of the Peace,,,Write-in,26,13,13,0
+La Paz,051 Parker,Justice of the Peace,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Justice of the Peace,,,Under Votes,301,98,201,2
+La Paz,051 Parker,Constable,,DEM,John Hoge,788,305,479,4
+La Paz,051 Parker,Constable,,,Write-in,41,20,21,0
+La Paz,051 Parker,Constable,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Constable,,,Under Votes,334,118,212,4
+La Paz,051 Parker,Judicial Retention,Supreme Court - John Lopez IV,,Yes,674,251,420,3
+La Paz,051 Parker,Judicial Retention,Supreme Court - John Lopez IV,,No,251,113,137,1
+La Paz,051 Parker,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,3,2,1,0
+La Paz,051 Parker,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,236,77,155,4
+La Paz,051 Parker,Judge of the Superior Court,,,Thomas Dorsey,780,299,477,4
+La Paz,051 Parker,Judge of the Superior Court,,,Write-in,18,9,9,0
+La Paz,051 Parker,Judge of the Superior Court,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Judge of the Superior Court,,,Under Votes,365,135,226,4
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Dolores A. Ferris,748,276,469,3
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Amelia Flores,629,225,402,2
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Marlon Short Jr.,625,259,363,3
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Omar Iniguez Morales,469,197,269,3
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Write-in,15,8,7,0
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Over Votes,3,3,0,0
+La Paz,051 Parker,Board Member,Parker Unified School District #27,,Under Votes,997,361,623,13
+La Paz,051 Parker,Proposition 141,,,Yes,588,217,369,2
+La Paz,051 Parker,Proposition 141,,,No,500,195,299,6
+La Paz,051 Parker,Proposition 141,,,Over Votes,1,1,0,0
+La Paz,051 Parker,Proposition 141,,,Under Votes,75,30,45,0
+La Paz,051 Parker,Proposition 142,,,No,612,221,387,4
+La Paz,051 Parker,Proposition 142,,,Yes,471,195,273,3
+La Paz,051 Parker,Proposition 142,,,Over Votes,1,1,0,0
+La Paz,051 Parker,Proposition 142,,,Under Votes,80,26,53,1
+La Paz,051 Parker,Proposition 144,,,Yes,621,263,353,5
+La Paz,051 Parker,Proposition 144,,,No,491,159,329,3
+La Paz,051 Parker,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,051 Parker,Proposition 144,,,Under Votes,52,21,31,0
+La Paz,051 Parker,Proposition 316,,,Yes,702,273,426,3
+La Paz,051 Parker,Proposition 316,,,No,393,146,243,4
+La Paz,051 Parker,Proposition 316,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Proposition 316,,,Under Votes,68,24,43,1
+La Paz,051 Parker,Proposition 317,,,Yes,741,290,446,5
+La Paz,051 Parker,Proposition 317,,,No,373,136,234,3
+La Paz,051 Parker,Proposition 317,,,Over Votes,1,0,1,0
+La Paz,051 Parker,Proposition 317,,,Under Votes,49,17,32,0
+La Paz,051 Parker,Proposition 318,,,Yes,796,309,483,4
+La Paz,051 Parker,Proposition 318,,,No,312,115,193,4
+La Paz,051 Parker,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,051 Parker,Proposition 318,,,Under Votes,56,19,37,0
+La Paz,051 Parker,Proposition 319,,,Yes,726,281,438,7
+La Paz,051 Parker,Proposition 319,,,No,380,138,241,1
+La Paz,051 Parker,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,051 Parker,Proposition 319,,,Under Votes,58,24,34,0
+La Paz,051 Parker,Proposition 320,,,Yes,618,248,367,3
+La Paz,051 Parker,Proposition 320,,,No,466,167,294,5
+La Paz,051 Parker,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,051 Parker,Proposition 320,,,Under Votes,80,28,52,0
+La Paz,052 Poston,Registered Voters,,,,718,,,
+La Paz,052 Poston,Ballots Cast,,,,225,110,115,0
+La Paz,052 Poston,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,052 Poston,U.S. House,9,DEM,Danielle Sterbinsky,149,72,77,0
+La Paz,052 Poston,U.S. House,9,REP,Paul Gosar,68,34,34,0
+La Paz,052 Poston,U.S. House,9,,Write-in,0,0,0,0
+La Paz,052 Poston,U.S. House,9,,Over Votes,1,0,1,0
+La Paz,052 Poston,U.S. House,9,,Under Votes,7,4,3,0
+La Paz,052 Poston,Governor,,DEM,Katie Hobbs,151,72,79,0
+La Paz,052 Poston,Governor,,REP,Andy Biggs,64,31,33,0
+La Paz,052 Poston,Governor,,GRN,Risa Lombardo,6,5,1,0
+La Paz,052 Poston,Governor,,NOL,Teri Ann Hourihan,0,0,0,0
+La Paz,052 Poston,Governor,,,Write-in,0,0,0,0
+La Paz,052 Poston,Governor,,,Over Votes,1,0,1,0
+La Paz,052 Poston,Governor,,,Under Votes,3,2,1,0
+La Paz,052 Poston,State Senate,30,REP,Leo Biasiucci,103,53,50,0
+La Paz,052 Poston,State Senate,30,,Write-in,10,7,3,0
+La Paz,052 Poston,State Senate,30,,Over Votes,0,0,0,0
+La Paz,052 Poston,State Senate,30,,Under Votes,112,50,62,0
+La Paz,052 Poston,State Representative,30,DEM,Brian McMahan,152,75,77,0
+La Paz,052 Poston,State Representative,30,REP,Mike Gannuscio,67,35,32,0
+La Paz,052 Poston,State Representative,30,REP,David Rose,67,37,30,0
+La Paz,052 Poston,State Representative,30,,Write-in,3,2,1,0
+La Paz,052 Poston,State Representative,30,,Over Votes,0,0,0,0
+La Paz,052 Poston,State Representative,30,,Under Votes,161,71,90,0
+La Paz,052 Poston,Secretary of State,,DEM,Adrian Fontes,156,78,78,0
+La Paz,052 Poston,Secretary of State,,REP,Alexander Kolodin,62,28,34,0
+La Paz,052 Poston,Secretary of State,,GRN,Duwayne Collier,2,1,1,0
+La Paz,052 Poston,Secretary of State,,,Write-in,0,0,0,0
+La Paz,052 Poston,Secretary of State,,,Over Votes,1,0,1,0
+La Paz,052 Poston,Secretary of State,,,Under Votes,4,3,1,0
+La Paz,052 Poston,Attorney General,,DEM,Kris Mayes,153,76,77,0
+La Paz,052 Poston,Attorney General,,REP,Warren Petersen,65,31,34,0
+La Paz,052 Poston,Attorney General,,,Write-in,1,0,1,0
+La Paz,052 Poston,Attorney General,,,Over Votes,1,0,1,0
+La Paz,052 Poston,Attorney General,,,Under Votes,5,3,2,0
+La Paz,052 Poston,State Treasurer,,DEM,Nick Mansour,153,75,78,0
+La Paz,052 Poston,State Treasurer,,REP,Elijah Norton,69,33,36,0
+La Paz,052 Poston,State Treasurer,,,Write-in,0,0,0,0
+La Paz,052 Poston,State Treasurer,,,Over Votes,1,0,1,0
+La Paz,052 Poston,State Treasurer,,,Under Votes,2,2,0,0
+La Paz,052 Poston,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,150,72,78,0
+La Paz,052 Poston,Superintendent of Public Instruction,,REP,Kimberly Yee,70,34,36,0
+La Paz,052 Poston,Superintendent of Public Instruction,,,Write-in,0,0,0,0
+La Paz,052 Poston,Superintendent of Public Instruction,,,Over Votes,1,0,1,0
+La Paz,052 Poston,Superintendent of Public Instruction,,,Under Votes,4,4,0,0
+La Paz,052 Poston,State Mine Inspector,,DEM,Brian Matlock,150,76,74,0
+La Paz,052 Poston,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",68,30,38,0
+La Paz,052 Poston,State Mine Inspector,,,Write-in,1,0,1,0
+La Paz,052 Poston,State Mine Inspector,,,Over Votes,1,0,1,0
+La Paz,052 Poston,State Mine Inspector,,,Under Votes,5,4,1,0
+La Paz,052 Poston,Corporation Commissioner,,DEM,Clara Pratte,140,65,75,0
+La Paz,052 Poston,Corporation Commissioner,,DEM,Jonathon Hill,129,63,66,0
+La Paz,052 Poston,Corporation Commissioner,,REP,Kevin Thompson,64,32,32,0
+La Paz,052 Poston,Corporation Commissioner,,REP,Ralph Heap,50,26,24,0
+La Paz,052 Poston,Corporation Commissioner,,GRN,Mike Cease,7,5,2,0
+La Paz,052 Poston,Corporation Commissioner,,,Write-in,1,0,1,0
+La Paz,052 Poston,Corporation Commissioner,,,Over Votes,2,0,2,0
+La Paz,052 Poston,Corporation Commissioner,,,Under Votes,57,29,28,0
+La Paz,052 Poston,County Assessor,,REP,Kari Ann Noeltner,119,62,57,0
+La Paz,052 Poston,County Assessor,,,Write-in,9,6,3,0
+La Paz,052 Poston,County Assessor,,,Over Votes,0,0,0,0
+La Paz,052 Poston,County Assessor,,,Under Votes,97,42,55,0
+La Paz,052 Poston,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",129,68,61,0
+La Paz,052 Poston,County School Superintendent,,,Write-in,7,5,2,0
+La Paz,052 Poston,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,052 Poston,County School Superintendent,,,Under Votes,89,37,52,0
+La Paz,052 Poston,Clerk of the Superior Court,,REP,Hollie Lucas,129,68,61,0
+La Paz,052 Poston,Clerk of the Superior Court,,,Write-in,8,5,3,0
+La Paz,052 Poston,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Clerk of the Superior Court,,,Under Votes,88,37,51,0
+La Paz,052 Poston,Justice of the Peace,,REP,Tiffany Dyer,136,70,66,0
+La Paz,052 Poston,Justice of the Peace,,,Write-in,8,5,3,0
+La Paz,052 Poston,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Justice of the Peace,,,Under Votes,81,35,46,0
+La Paz,052 Poston,Constable,,DEM,John Hoge,180,94,86,0
+La Paz,052 Poston,Constable,,,Write-in,6,3,3,0
+La Paz,052 Poston,Constable,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Constable,,,Under Votes,39,13,26,0
+La Paz,052 Poston,Judicial Retention,Supreme Court - John Lopez IV,,Yes,135,67,68,0
+La Paz,052 Poston,Judicial Retention,Supreme Court - John Lopez IV,,No,62,33,29,0
+La Paz,052 Poston,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,052 Poston,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,28,10,18,0
+La Paz,052 Poston,Judge of the Superior Court,,,Thomas Dorsey,156,85,71,0
+La Paz,052 Poston,Judge of the Superior Court,,,Write-in,5,4,1,0
+La Paz,052 Poston,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Judge of the Superior Court,,,Under Votes,64,21,43,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Dolores A. Ferris,151,73,78,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Marlon Short Jr.,143,79,64,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Amelia Flores,142,70,72,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Omar Iniguez Morales,98,46,52,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Write-in,6,2,4,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Over Votes,3,0,3,0
+La Paz,052 Poston,Board Member,Parker Unified School District #27,,Under Votes,132,60,72,0
+La Paz,052 Poston,Proposition 141,,,No,115,63,52,0
+La Paz,052 Poston,Proposition 141,,,Yes,101,45,56,0
+La Paz,052 Poston,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 141,,,Under Votes,9,2,7,0
+La Paz,052 Poston,Proposition 142,,,No,146,72,74,0
+La Paz,052 Poston,Proposition 142,,,Yes,67,34,33,0
+La Paz,052 Poston,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 142,,,Under Votes,12,4,8,0
+La Paz,052 Poston,Proposition 144,,,No,124,54,70,0
+La Paz,052 Poston,Proposition 144,,,Yes,97,54,43,0
+La Paz,052 Poston,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 144,,,Under Votes,4,2,2,0
+La Paz,052 Poston,Proposition 316,,,Yes,122,60,62,0
+La Paz,052 Poston,Proposition 316,,,No,96,48,48,0
+La Paz,052 Poston,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 316,,,Under Votes,7,2,5,0
+La Paz,052 Poston,Proposition 317,,,Yes,122,63,59,0
+La Paz,052 Poston,Proposition 317,,,No,98,46,52,0
+La Paz,052 Poston,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 317,,,Under Votes,5,1,4,0
+La Paz,052 Poston,Proposition 318,,,Yes,129,64,65,0
+La Paz,052 Poston,Proposition 318,,,No,92,45,47,0
+La Paz,052 Poston,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 318,,,Under Votes,4,1,3,0
+La Paz,052 Poston,Proposition 319,,,Yes,126,68,58,0
+La Paz,052 Poston,Proposition 319,,,No,93,41,52,0
+La Paz,052 Poston,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 319,,,Under Votes,6,1,5,0
+La Paz,052 Poston,Proposition 320,,,No,110,52,58,0
+La Paz,052 Poston,Proposition 320,,,Yes,105,54,51,0
+La Paz,052 Poston,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,052 Poston,Proposition 320,,,Under Votes,10,4,6,0
+La Paz,054 Upriver,Registered Voters,,,,2654,,,
+La Paz,054 Upriver,Ballots Cast,,,,1038,253,784,1
+La Paz,054 Upriver,Ballots Cast - Blank,,,,1,0,1,0
+La Paz,054 Upriver,U.S. House,9,REP,Paul Gosar,807,213,593,1
+La Paz,054 Upriver,U.S. House,9,DEM,Danielle Sterbinsky,202,34,168,0
+La Paz,054 Upriver,U.S. House,9,,Write-in,1,0,1,0
+La Paz,054 Upriver,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,054 Upriver,U.S. House,9,,Under Votes,28,6,22,0
+La Paz,054 Upriver,Governor,,REP,Andy Biggs,785,206,578,1
+La Paz,054 Upriver,Governor,,DEM,Katie Hobbs,227,39,188,0
+La Paz,054 Upriver,Governor,,GRN,Risa Lombardo,5,1,4,0
+La Paz,054 Upriver,Governor,,NOL,Teri Ann Hourihan,5,2,3,0
+La Paz,054 Upriver,Governor,,,Write-in,2,1,1,0
+La Paz,054 Upriver,Governor,,,Over Votes,1,0,1,0
+La Paz,054 Upriver,Governor,,,Under Votes,13,4,9,0
+La Paz,054 Upriver,State Senate,30,REP,Leo Biasiucci,841,221,619,1
+La Paz,054 Upriver,State Senate,30,,Write-in,13,1,12,0
+La Paz,054 Upriver,State Senate,30,,Over Votes,0,0,0,0
+La Paz,054 Upriver,State Senate,30,,Under Votes,184,31,153,0
+La Paz,054 Upriver,State Representative,30,REP,Mike Gannuscio,678,182,496,0
+La Paz,054 Upriver,State Representative,30,REP,David Rose,671,181,489,1
+La Paz,054 Upriver,State Representative,30,DEM,Brian McMahan,210,33,177,0
+La Paz,054 Upriver,State Representative,30,,Write-in,4,1,3,0
+La Paz,054 Upriver,State Representative,30,,Over Votes,0,0,0,0
+La Paz,054 Upriver,State Representative,30,,Under Votes,513,109,403,1
+La Paz,054 Upriver,Secretary of State,,REP,Alexander Kolodin,801,212,588,1
+La Paz,054 Upriver,Secretary of State,,DEM,Adrian Fontes,204,34,170,0
+La Paz,054 Upriver,Secretary of State,,GRN,Duwayne Collier,11,3,8,0
+La Paz,054 Upriver,Secretary of State,,,Write-in,1,0,1,0
+La Paz,054 Upriver,Secretary of State,,,Over Votes,1,0,1,0
+La Paz,054 Upriver,Secretary of State,,,Under Votes,20,4,16,0
+La Paz,054 Upriver,Attorney General,,REP,Warren Petersen,798,212,585,1
+La Paz,054 Upriver,Attorney General,,DEM,Kris Mayes,217,38,179,0
+La Paz,054 Upriver,Attorney General,,,Write-in,2,0,2,0
+La Paz,054 Upriver,Attorney General,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Attorney General,,,Under Votes,21,3,18,0
+La Paz,054 Upriver,State Treasurer,,REP,Elijah Norton,805,215,589,1
+La Paz,054 Upriver,State Treasurer,,DEM,Nick Mansour,204,35,169,0
+La Paz,054 Upriver,State Treasurer,,,Write-in,2,0,2,0
+La Paz,054 Upriver,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,State Treasurer,,,Under Votes,27,3,24,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,REP,Kimberly Yee,804,216,587,1
+La Paz,054 Upriver,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,206,33,173,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,,Write-in,0,0,0,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,,Under Votes,28,4,24,0
+La Paz,054 Upriver,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",801,219,582,0
+La Paz,054 Upriver,State Mine Inspector,,DEM,Brian Matlock,202,30,171,1
+La Paz,054 Upriver,State Mine Inspector,,,Write-in,2,0,2,0
+La Paz,054 Upriver,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,State Mine Inspector,,,Under Votes,33,4,29,0
+La Paz,054 Upriver,Corporation Commissioner,,REP,Kevin Thompson,706,185,520,1
+La Paz,054 Upriver,Corporation Commissioner,,REP,Ralph Heap,656,171,485,0
+La Paz,054 Upriver,Corporation Commissioner,,DEM,Clara Pratte,186,32,154,0
+La Paz,054 Upriver,Corporation Commissioner,,DEM,Jonathon Hill,171,27,144,0
+La Paz,054 Upriver,Corporation Commissioner,,GRN,Mike Cease,27,7,20,0
+La Paz,054 Upriver,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,054 Upriver,Corporation Commissioner,,,Over Votes,2,0,2,0
+La Paz,054 Upriver,Corporation Commissioner,,,Under Votes,328,84,243,1
+La Paz,054 Upriver,County Assessor,,REP,Kari Ann Noeltner,848,218,629,1
+La Paz,054 Upriver,County Assessor,,,Write-in,14,1,13,0
+La Paz,054 Upriver,County Assessor,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,County Assessor,,,Under Votes,176,34,142,0
+La Paz,054 Upriver,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",845,223,622,0
+La Paz,054 Upriver,County School Superintendent,,,Write-in,14,2,12,0
+La Paz,054 Upriver,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,County School Superintendent,,,Under Votes,179,28,150,1
+La Paz,054 Upriver,Clerk of the Superior Court,,REP,Hollie Lucas,857,224,632,1
+La Paz,054 Upriver,Clerk of the Superior Court,,,Write-in,14,1,13,0
+La Paz,054 Upriver,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Clerk of the Superior Court,,,Under Votes,167,28,139,0
+La Paz,054 Upriver,Justice of the Peace,,REP,Tiffany Dyer,862,227,634,1
+La Paz,054 Upriver,Justice of the Peace,,,Write-in,12,1,11,0
+La Paz,054 Upriver,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Justice of the Peace,,,Under Votes,164,25,139,0
+La Paz,054 Upriver,Constable,,DEM,John Hoge,430,102,327,1
+La Paz,054 Upriver,Constable,,,Write-in,59,15,44,0
+La Paz,054 Upriver,Constable,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Constable,,,Under Votes,549,136,413,0
+La Paz,054 Upriver,Judicial Retention,Supreme Court - John Lopez IV,,Yes,595,158,437,0
+La Paz,054 Upriver,Judicial Retention,Supreme Court - John Lopez IV,,No,175,37,138,0
+La Paz,054 Upriver,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,1,1,0,0
+La Paz,054 Upriver,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,267,57,209,1
+La Paz,054 Upriver,Judge of the Superior Court,,,Thomas Dorsey,682,172,509,1
+La Paz,054 Upriver,Judge of the Superior Court,,,Write-in,16,2,14,0
+La Paz,054 Upriver,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Judge of the Superior Court,,,Under Votes,340,79,261,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Dolores A. Ferris,488,107,381,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Marlon Short Jr.,453,102,350,1
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Amelia Flores,425,81,344,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Omar Iniguez Morales,241,72,169,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Write-in,17,1,16,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Board Member,Parker Unified School District #27,,Under Votes,1490,396,1092,2
+La Paz,054 Upriver,Proposition 141,,,Yes,645,170,474,1
+La Paz,054 Upriver,Proposition 141,,,No,324,63,261,0
+La Paz,054 Upriver,Proposition 141,,,Over Votes,1,0,1,0
+La Paz,054 Upriver,Proposition 141,,,Under Votes,68,20,48,0
+La Paz,054 Upriver,Proposition 142,,,Yes,506,138,367,1
+La Paz,054 Upriver,Proposition 142,,,No,450,93,357,0
+La Paz,054 Upriver,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 142,,,Under Votes,82,22,60,0
+La Paz,054 Upriver,Proposition 144,,,Yes,749,197,551,1
+La Paz,054 Upriver,Proposition 144,,,No,239,40,199,0
+La Paz,054 Upriver,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 144,,,Under Votes,50,16,34,0
+La Paz,054 Upriver,Proposition 316,,,Yes,742,179,562,1
+La Paz,054 Upriver,Proposition 316,,,No,232,57,175,0
+La Paz,054 Upriver,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 316,,,Under Votes,64,17,47,0
+La Paz,054 Upriver,Proposition 317,,,Yes,837,209,627,1
+La Paz,054 Upriver,Proposition 317,,,No,146,26,120,0
+La Paz,054 Upriver,Proposition 317,,,Over Votes,1,1,0,0
+La Paz,054 Upriver,Proposition 317,,,Under Votes,54,17,37,0
+La Paz,054 Upriver,Proposition 318,,,Yes,838,211,626,1
+La Paz,054 Upriver,Proposition 318,,,No,144,22,122,0
+La Paz,054 Upriver,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 318,,,Under Votes,56,20,36,0
+La Paz,054 Upriver,Proposition 319,,,Yes,650,169,480,1
+La Paz,054 Upriver,Proposition 319,,,No,322,63,259,0
+La Paz,054 Upriver,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 319,,,Under Votes,66,21,45,0
+La Paz,054 Upriver,Proposition 320,,,Yes,644,174,470,0
+La Paz,054 Upriver,Proposition 320,,,No,282,52,229,1
+La Paz,054 Upriver,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,054 Upriver,Proposition 320,,,Under Votes,112,27,85,0
+La Paz,055 Bouse,Registered Voters,,,,819,,,
+La Paz,055 Bouse,Ballots Cast,,,,415,132,280,3
+La Paz,055 Bouse,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,055 Bouse,U.S. House,9,REP,Paul Gosar,331,109,219,3
+La Paz,055 Bouse,U.S. House,9,DEM,Danielle Sterbinsky,76,20,56,0
+La Paz,055 Bouse,U.S. House,9,,Write-in,1,0,1,0
+La Paz,055 Bouse,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,055 Bouse,U.S. House,9,,Under Votes,7,3,4,0
+La Paz,055 Bouse,Governor,,REP,Andy Biggs,317,107,208,2
+La Paz,055 Bouse,Governor,,DEM,Katie Hobbs,90,23,67,0
+La Paz,055 Bouse,Governor,,NOL,Teri Ann Hourihan,5,1,3,1
+La Paz,055 Bouse,Governor,,GRN,Risa Lombardo,1,0,1,0
+La Paz,055 Bouse,Governor,,,Write-in,0,0,0,0
+La Paz,055 Bouse,Governor,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Governor,,,Under Votes,2,1,1,0
+La Paz,055 Bouse,State Senate,30,REP,Leo Biasiucci,340,111,226,3
+La Paz,055 Bouse,State Senate,30,,Write-in,6,3,3,0
+La Paz,055 Bouse,State Senate,30,,Over Votes,0,0,0,0
+La Paz,055 Bouse,State Senate,30,,Under Votes,69,18,51,0
+La Paz,055 Bouse,State Representative,30,REP,David Rose,293,91,199,3
+La Paz,055 Bouse,State Representative,30,REP,Mike Gannuscio,244,86,156,2
+La Paz,055 Bouse,State Representative,30,DEM,Brian McMahan,75,20,55,0
+La Paz,055 Bouse,State Representative,30,,Write-in,1,1,0,0
+La Paz,055 Bouse,State Representative,30,,Over Votes,0,0,0,0
+La Paz,055 Bouse,State Representative,30,,Under Votes,217,66,150,1
+La Paz,055 Bouse,Secretary of State,,REP,Alexander Kolodin,319,107,209,3
+La Paz,055 Bouse,Secretary of State,,DEM,Adrian Fontes,78,20,58,0
+La Paz,055 Bouse,Secretary of State,,GRN,Duwayne Collier,8,3,5,0
+La Paz,055 Bouse,Secretary of State,,,Write-in,1,0,1,0
+La Paz,055 Bouse,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Secretary of State,,,Under Votes,9,2,7,0
+La Paz,055 Bouse,Attorney General,,REP,Warren Petersen,323,107,213,3
+La Paz,055 Bouse,Attorney General,,DEM,Kris Mayes,84,22,62,0
+La Paz,055 Bouse,Attorney General,,,Write-in,1,0,1,0
+La Paz,055 Bouse,Attorney General,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Attorney General,,,Under Votes,7,3,4,0
+La Paz,055 Bouse,State Treasurer,,REP,Elijah Norton,328,109,216,3
+La Paz,055 Bouse,State Treasurer,,DEM,Nick Mansour,78,19,59,0
+La Paz,055 Bouse,State Treasurer,,,Write-in,1,0,1,0
+La Paz,055 Bouse,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,State Treasurer,,,Under Votes,8,4,4,0
+La Paz,055 Bouse,Superintendent of Public Instruction,,REP,Kimberly Yee,328,108,217,3
+La Paz,055 Bouse,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,73,20,53,0
+La Paz,055 Bouse,Superintendent of Public Instruction,,,Write-in,2,0,2,0
+La Paz,055 Bouse,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Superintendent of Public Instruction,,,Under Votes,12,4,8,0
+La Paz,055 Bouse,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",325,106,216,3
+La Paz,055 Bouse,State Mine Inspector,,DEM,Brian Matlock,79,22,57,0
+La Paz,055 Bouse,State Mine Inspector,,,Write-in,1,0,1,0
+La Paz,055 Bouse,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,State Mine Inspector,,,Under Votes,10,4,6,0
+La Paz,055 Bouse,Corporation Commissioner,,REP,Kevin Thompson,297,96,198,3
+La Paz,055 Bouse,Corporation Commissioner,,REP,Ralph Heap,264,84,178,2
+La Paz,055 Bouse,Corporation Commissioner,,DEM,Clara Pratte,67,20,47,0
+La Paz,055 Bouse,Corporation Commissioner,,DEM,Jonathon Hill,61,14,47,0
+La Paz,055 Bouse,Corporation Commissioner,,GRN,Mike Cease,11,5,6,0
+La Paz,055 Bouse,Corporation Commissioner,,,Write-in,3,0,3,0
+La Paz,055 Bouse,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Corporation Commissioner,,,Under Votes,127,45,81,1
+La Paz,055 Bouse,County Assessor,,REP,Kari Ann Noeltner,348,108,237,3
+La Paz,055 Bouse,County Assessor,,,Write-in,8,2,6,0
+La Paz,055 Bouse,County Assessor,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,County Assessor,,,Under Votes,59,22,37,0
+La Paz,055 Bouse,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",347,109,236,2
+La Paz,055 Bouse,County School Superintendent,,,Write-in,6,3,3,0
+La Paz,055 Bouse,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,County School Superintendent,,,Under Votes,62,20,41,1
+La Paz,055 Bouse,Clerk of the Superior Court,,REP,Hollie Lucas,344,112,229,3
+La Paz,055 Bouse,Clerk of the Superior Court,,,Write-in,3,1,2,0
+La Paz,055 Bouse,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Clerk of the Superior Court,,,Under Votes,68,19,49,0
+La Paz,055 Bouse,Justice of the Peace,,REP,Tiffany Dyer,346,110,233,3
+La Paz,055 Bouse,Justice of the Peace,,,Write-in,2,1,1,0
+La Paz,055 Bouse,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Justice of the Peace,,,Under Votes,67,21,46,0
+La Paz,055 Bouse,Constable,,DEM,John Hoge,197,59,137,1
+La Paz,055 Bouse,Constable,,,Write-in,23,3,20,0
+La Paz,055 Bouse,Constable,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Constable,,,Under Votes,195,70,123,2
+La Paz,055 Bouse,Judicial Retention,Supreme Court - John Lopez IV,,Yes,245,72,171,2
+La Paz,055 Bouse,Judicial Retention,Supreme Court - John Lopez IV,,No,72,20,51,1
+La Paz,055 Bouse,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,98,40,58,0
+La Paz,055 Bouse,Judge of the Superior Court,,,Thomas Dorsey,280,77,202,1
+La Paz,055 Bouse,Judge of the Superior Court,,,Write-in,4,0,4,0
+La Paz,055 Bouse,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Judge of the Superior Court,,,Under Votes,131,55,74,2
+La Paz,055 Bouse,Proposition 141,,,Yes,243,73,170,0
+La Paz,055 Bouse,Proposition 141,,,No,134,41,90,3
+La Paz,055 Bouse,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 141,,,Under Votes,38,18,20,0
+La Paz,055 Bouse,Proposition 142,,,Yes,194,64,130,0
+La Paz,055 Bouse,Proposition 142,,,No,174,49,122,3
+La Paz,055 Bouse,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 142,,,Under Votes,47,19,28,0
+La Paz,055 Bouse,Proposition 144,,,Yes,286,95,190,1
+La Paz,055 Bouse,Proposition 144,,,No,104,23,79,2
+La Paz,055 Bouse,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 144,,,Under Votes,25,14,11,0
+La Paz,055 Bouse,Proposition 316,,,Yes,296,89,206,1
+La Paz,055 Bouse,Proposition 316,,,No,89,29,58,2
+La Paz,055 Bouse,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 316,,,Under Votes,30,14,16,0
+La Paz,055 Bouse,Proposition 317,,,Yes,323,100,221,2
+La Paz,055 Bouse,Proposition 317,,,No,67,20,47,0
+La Paz,055 Bouse,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 317,,,Under Votes,25,12,12,1
+La Paz,055 Bouse,Proposition 318,,,Yes,326,101,223,2
+La Paz,055 Bouse,Proposition 318,,,No,65,21,44,0
+La Paz,055 Bouse,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 318,,,Under Votes,24,10,13,1
+La Paz,055 Bouse,Proposition 319,,,Yes,258,88,168,2
+La Paz,055 Bouse,Proposition 319,,,No,127,31,96,0
+La Paz,055 Bouse,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 319,,,Under Votes,30,13,16,1
+La Paz,055 Bouse,Proposition 320,,,Yes,251,77,173,1
+La Paz,055 Bouse,Proposition 320,,,No,129,38,90,1
+La Paz,055 Bouse,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,055 Bouse,Proposition 320,,,Under Votes,35,17,17,1
+La Paz,056 Wenden,Registered Voters,,,,277,,,
+La Paz,056 Wenden,Ballots Cast,,,,92,27,64,1
+La Paz,056 Wenden,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,056 Wenden,U.S. House,9,REP,Paul Gosar,60,21,38,1
+La Paz,056 Wenden,U.S. House,9,DEM,Danielle Sterbinsky,30,5,25,0
+La Paz,056 Wenden,U.S. House,9,,Write-in,0,0,0,0
+La Paz,056 Wenden,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,056 Wenden,U.S. House,9,,Under Votes,2,1,1,0
+La Paz,056 Wenden,Governor,,REP,Andy Biggs,48,19,28,1
+La Paz,056 Wenden,Governor,,DEM,Katie Hobbs,36,6,30,0
+La Paz,056 Wenden,Governor,,NOL,Teri Ann Hourihan,7,1,6,0
+La Paz,056 Wenden,Governor,,GRN,Risa Lombardo,0,0,0,0
+La Paz,056 Wenden,Governor,,,Write-in,0,0,0,0
+La Paz,056 Wenden,Governor,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Governor,,,Under Votes,1,1,0,0
+La Paz,056 Wenden,State Senate,30,REP,Leo Biasiucci,69,22,46,1
+La Paz,056 Wenden,State Senate,30,,Write-in,6,1,5,0
+La Paz,056 Wenden,State Senate,30,,Over Votes,0,0,0,0
+La Paz,056 Wenden,State Senate,30,,Under Votes,17,4,13,0
+La Paz,056 Wenden,State Representative,30,REP,Mike Gannuscio,52,20,32,0
+La Paz,056 Wenden,State Representative,30,REP,David Rose,45,15,29,1
+La Paz,056 Wenden,State Representative,30,DEM,Brian McMahan,30,5,25,0
+La Paz,056 Wenden,State Representative,30,,Write-in,1,0,1,0
+La Paz,056 Wenden,State Representative,30,,Over Votes,0,0,0,0
+La Paz,056 Wenden,State Representative,30,,Under Votes,56,14,41,1
+La Paz,056 Wenden,Secretary of State,,REP,Alexander Kolodin,55,19,35,1
+La Paz,056 Wenden,Secretary of State,,DEM,Adrian Fontes,35,7,28,0
+La Paz,056 Wenden,Secretary of State,,GRN,Duwayne Collier,0,0,0,0
+La Paz,056 Wenden,Secretary of State,,,Write-in,0,0,0,0
+La Paz,056 Wenden,Secretary of State,,,Over Votes,1,0,1,0
+La Paz,056 Wenden,Secretary of State,,,Under Votes,1,1,0,0
+La Paz,056 Wenden,Attorney General,,REP,Warren Petersen,54,20,33,1
+La Paz,056 Wenden,Attorney General,,DEM,Kris Mayes,37,6,31,0
+La Paz,056 Wenden,Attorney General,,,Write-in,0,0,0,0
+La Paz,056 Wenden,Attorney General,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Attorney General,,,Under Votes,1,1,0,0
+La Paz,056 Wenden,State Treasurer,,REP,Elijah Norton,58,20,37,1
+La Paz,056 Wenden,State Treasurer,,DEM,Nick Mansour,31,6,25,0
+La Paz,056 Wenden,State Treasurer,,,Write-in,1,0,1,0
+La Paz,056 Wenden,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,State Treasurer,,,Under Votes,2,1,1,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,REP,Kimberly Yee,61,20,40,1
+La Paz,056 Wenden,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,27,5,22,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,,Write-in,2,0,2,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,,Under Votes,2,2,0,0
+La Paz,056 Wenden,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",58,21,36,1
+La Paz,056 Wenden,State Mine Inspector,,DEM,Brian Matlock,29,4,25,0
+La Paz,056 Wenden,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,056 Wenden,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,State Mine Inspector,,,Under Votes,5,2,3,0
+La Paz,056 Wenden,Corporation Commissioner,,REP,Kevin Thompson,51,20,30,1
+La Paz,056 Wenden,Corporation Commissioner,,REP,Ralph Heap,49,20,29,0
+La Paz,056 Wenden,Corporation Commissioner,,DEM,Clara Pratte,26,4,22,0
+La Paz,056 Wenden,Corporation Commissioner,,DEM,Jonathon Hill,25,4,21,0
+La Paz,056 Wenden,Corporation Commissioner,,GRN,Mike Cease,0,0,0,0
+La Paz,056 Wenden,Corporation Commissioner,,,Write-in,1,0,1,0
+La Paz,056 Wenden,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Corporation Commissioner,,,Under Votes,32,6,25,1
+La Paz,056 Wenden,County Assessor,,REP,Kari Ann Noeltner,71,22,48,1
+La Paz,056 Wenden,County Assessor,,,Write-in,7,1,6,0
+La Paz,056 Wenden,County Assessor,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,County Assessor,,,Under Votes,14,4,10,0
+La Paz,056 Wenden,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",72,23,48,1
+La Paz,056 Wenden,County School Superintendent,,,Write-in,5,0,5,0
+La Paz,056 Wenden,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,County School Superintendent,,,Under Votes,15,4,11,0
+La Paz,056 Wenden,Clerk of the Superior Court,,REP,Hollie Lucas,73,23,49,1
+La Paz,056 Wenden,Clerk of the Superior Court,,,Write-in,4,0,4,0
+La Paz,056 Wenden,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Clerk of the Superior Court,,,Under Votes,15,4,11,0
+La Paz,056 Wenden,Justice of the Peace,,REP,Tiffany Dyer,73,22,50,1
+La Paz,056 Wenden,Justice of the Peace,,,Write-in,4,1,3,0
+La Paz,056 Wenden,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Justice of the Peace,,,Under Votes,15,4,11,0
+La Paz,056 Wenden,Constable,,DEM,John Hoge,50,12,38,0
+La Paz,056 Wenden,Constable,,,Write-in,10,3,7,0
+La Paz,056 Wenden,Constable,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Constable,,,Under Votes,32,12,19,1
+La Paz,056 Wenden,Judicial Retention,Supreme Court - John Lopez IV,,Yes,58,17,40,1
+La Paz,056 Wenden,Judicial Retention,Supreme Court - John Lopez IV,,No,18,5,13,0
+La Paz,056 Wenden,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,16,5,11,0
+La Paz,056 Wenden,Judge of the Superior Court,,,Thomas Dorsey,69,19,49,1
+La Paz,056 Wenden,Judge of the Superior Court,,,Write-in,2,0,2,0
+La Paz,056 Wenden,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Judge of the Superior Court,,,Under Votes,21,8,13,0
+La Paz,056 Wenden,Proposition 141,,,Yes,51,17,33,1
+La Paz,056 Wenden,Proposition 141,,,No,33,7,26,0
+La Paz,056 Wenden,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 141,,,Under Votes,8,3,5,0
+La Paz,056 Wenden,Proposition 142,,,No,45,8,36,1
+La Paz,056 Wenden,Proposition 142,,,Yes,39,16,23,0
+La Paz,056 Wenden,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 142,,,Under Votes,8,3,5,0
+La Paz,056 Wenden,Proposition 144,,,Yes,49,18,30,1
+La Paz,056 Wenden,Proposition 144,,,No,37,7,30,0
+La Paz,056 Wenden,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 144,,,Under Votes,6,2,4,0
+La Paz,056 Wenden,Proposition 316,,,Yes,51,18,32,1
+La Paz,056 Wenden,Proposition 316,,,No,34,7,27,0
+La Paz,056 Wenden,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 316,,,Under Votes,7,2,5,0
+La Paz,056 Wenden,Proposition 317,,,Yes,63,20,42,1
+La Paz,056 Wenden,Proposition 317,,,No,22,5,17,0
+La Paz,056 Wenden,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 317,,,Under Votes,7,2,5,0
+La Paz,056 Wenden,Proposition 318,,,Yes,60,18,41,1
+La Paz,056 Wenden,Proposition 318,,,No,26,7,19,0
+La Paz,056 Wenden,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 318,,,Under Votes,6,2,4,0
+La Paz,056 Wenden,Proposition 319,,,Yes,51,17,33,1
+La Paz,056 Wenden,Proposition 319,,,No,33,8,25,0
+La Paz,056 Wenden,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 319,,,Under Votes,8,2,6,0
+La Paz,056 Wenden,Proposition 320,,,Yes,48,13,34,1
+La Paz,056 Wenden,Proposition 320,,,No,37,12,25,0
+La Paz,056 Wenden,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,056 Wenden,Proposition 320,,,Under Votes,7,2,5,0
+La Paz,057 Salome,Registered Voters,,,,1396,,,
+La Paz,057 Salome,Ballots Cast,,,,707,158,545,4
+La Paz,057 Salome,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,057 Salome,U.S. House,9,REP,Paul Gosar,521,130,388,3
+La Paz,057 Salome,U.S. House,9,DEM,Danielle Sterbinsky,170,24,145,1
+La Paz,057 Salome,U.S. House,9,,Write-in,2,0,2,0
+La Paz,057 Salome,U.S. House,9,,Over Votes,1,0,1,0
+La Paz,057 Salome,U.S. House,9,,Under Votes,13,4,9,0
+La Paz,057 Salome,Governor,,REP,Andy Biggs,501,131,367,3
+La Paz,057 Salome,Governor,,DEM,Katie Hobbs,184,25,159,0
+La Paz,057 Salome,Governor,,NOL,Teri Ann Hourihan,10,1,8,1
+La Paz,057 Salome,Governor,,GRN,Risa Lombardo,4,1,3,0
+La Paz,057 Salome,Governor,,,Write-in,1,0,1,0
+La Paz,057 Salome,Governor,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Governor,,,Under Votes,7,0,7,0
+La Paz,057 Salome,State Senate,30,REP,Leo Biasiucci,551,134,414,3
+La Paz,057 Salome,State Senate,30,,Write-in,8,2,6,0
+La Paz,057 Salome,State Senate,30,,Over Votes,1,0,1,0
+La Paz,057 Salome,State Senate,30,,Under Votes,147,22,124,1
+La Paz,057 Salome,State Representative,30,REP,David Rose,475,118,354,3
+La Paz,057 Salome,State Representative,30,REP,Mike Gannuscio,399,103,293,3
+La Paz,057 Salome,State Representative,30,DEM,Brian McMahan,152,22,129,1
+La Paz,057 Salome,State Representative,30,,Write-in,2,0,2,0
+La Paz,057 Salome,State Representative,30,,Over Votes,2,0,2,0
+La Paz,057 Salome,State Representative,30,,Under Votes,384,73,310,1
+La Paz,057 Salome,Secretary of State,,REP,Alexander Kolodin,521,131,387,3
+La Paz,057 Salome,Secretary of State,,DEM,Adrian Fontes,161,23,137,1
+La Paz,057 Salome,Secretary of State,,GRN,Duwayne Collier,12,2,10,0
+La Paz,057 Salome,Secretary of State,,,Write-in,1,0,1,0
+La Paz,057 Salome,Secretary of State,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Secretary of State,,,Under Votes,11,2,9,0
+La Paz,057 Salome,Attorney General,,REP,Warren Petersen,524,135,386,3
+La Paz,057 Salome,Attorney General,,DEM,Kris Mayes,172,22,149,1
+La Paz,057 Salome,Attorney General,,,Write-in,0,0,0,0
+La Paz,057 Salome,Attorney General,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Attorney General,,,Under Votes,10,1,9,0
+La Paz,057 Salome,State Treasurer,,REP,Elijah Norton,532,134,395,3
+La Paz,057 Salome,State Treasurer,,DEM,Nick Mansour,162,23,138,1
+La Paz,057 Salome,State Treasurer,,,Write-in,0,0,0,0
+La Paz,057 Salome,State Treasurer,,,Over Votes,1,0,1,0
+La Paz,057 Salome,State Treasurer,,,Under Votes,12,1,11,0
+La Paz,057 Salome,Superintendent of Public Instruction,,REP,Kimberly Yee,530,131,396,3
+La Paz,057 Salome,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,158,23,134,1
+La Paz,057 Salome,Superintendent of Public Instruction,,,Write-in,1,0,1,0
+La Paz,057 Salome,Superintendent of Public Instruction,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Superintendent of Public Instruction,,,Under Votes,17,4,13,0
+La Paz,057 Salome,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",537,135,399,3
+La Paz,057 Salome,State Mine Inspector,,DEM,Brian Matlock,154,20,133,1
+La Paz,057 Salome,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,057 Salome,State Mine Inspector,,,Over Votes,1,0,1,0
+La Paz,057 Salome,State Mine Inspector,,,Under Votes,15,3,12,0
+La Paz,057 Salome,Corporation Commissioner,,REP,Kevin Thompson,495,124,368,3
+La Paz,057 Salome,Corporation Commissioner,,REP,Ralph Heap,421,107,311,3
+La Paz,057 Salome,Corporation Commissioner,,DEM,Clara Pratte,134,17,117,0
+La Paz,057 Salome,Corporation Commissioner,,DEM,Jonathon Hill,131,17,114,0
+La Paz,057 Salome,Corporation Commissioner,,GRN,Mike Cease,19,3,15,1
+La Paz,057 Salome,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,057 Salome,Corporation Commissioner,,,Over Votes,6,0,6,0
+La Paz,057 Salome,Corporation Commissioner,,,Under Votes,208,48,159,1
+La Paz,057 Salome,County Assessor,,REP,Kari Ann Noeltner,575,141,430,4
+La Paz,057 Salome,County Assessor,,,Write-in,7,1,6,0
+La Paz,057 Salome,County Assessor,,,Over Votes,1,0,1,0
+La Paz,057 Salome,County Assessor,,,Under Votes,124,16,108,0
+La Paz,057 Salome,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",570,138,428,4
+La Paz,057 Salome,County School Superintendent,,,Write-in,6,1,5,0
+La Paz,057 Salome,County School Superintendent,,,Over Votes,1,0,1,0
+La Paz,057 Salome,County School Superintendent,,,Under Votes,130,19,111,0
+La Paz,057 Salome,Clerk of the Superior Court,,REP,Hollie Lucas,567,142,421,4
+La Paz,057 Salome,Clerk of the Superior Court,,,Write-in,7,1,6,0
+La Paz,057 Salome,Clerk of the Superior Court,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Clerk of the Superior Court,,,Under Votes,132,15,117,0
+La Paz,057 Salome,Justice of the Peace,,REP,Tiffany Dyer,553,134,415,4
+La Paz,057 Salome,Justice of the Peace,,,Write-in,6,1,5,0
+La Paz,057 Salome,Justice of the Peace,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Justice of the Peace,,,Under Votes,147,23,124,0
+La Paz,057 Salome,Constable,,DEM,John Hoge,302,48,253,1
+La Paz,057 Salome,Constable,,,Write-in,37,8,29,0
+La Paz,057 Salome,Constable,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Constable,,,Under Votes,368,102,263,3
+La Paz,057 Salome,Judicial Retention,Supreme Court - John Lopez IV,,Yes,394,85,307,2
+La Paz,057 Salome,Judicial Retention,Supreme Court - John Lopez IV,,No,130,40,88,2
+La Paz,057 Salome,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,057 Salome,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,183,33,150,0
+La Paz,057 Salome,Judge of the Superior Court,,,Thomas Dorsey,463,100,360,3
+La Paz,057 Salome,Judge of the Superior Court,,,Write-in,9,1,8,0
+La Paz,057 Salome,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Judge of the Superior Court,,,Under Votes,235,57,177,1
+La Paz,057 Salome,Proposition 141,,,Yes,447,100,344,3
+La Paz,057 Salome,Proposition 141,,,No,219,46,172,1
+La Paz,057 Salome,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 141,,,Under Votes,41,12,29,0
+La Paz,057 Salome,Proposition 142,,,Yes,340,78,259,3
+La Paz,057 Salome,Proposition 142,,,No,309,63,245,1
+La Paz,057 Salome,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 142,,,Under Votes,58,17,41,0
+La Paz,057 Salome,Proposition 144,,,Yes,501,121,377,3
+La Paz,057 Salome,Proposition 144,,,No,181,31,149,1
+La Paz,057 Salome,Proposition 144,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Proposition 144,,,Under Votes,24,6,18,0
+La Paz,057 Salome,Proposition 316,,,Yes,529,119,406,4
+La Paz,057 Salome,Proposition 316,,,No,143,29,114,0
+La Paz,057 Salome,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 316,,,Under Votes,35,10,25,0
+La Paz,057 Salome,Proposition 317,,,Yes,566,131,431,4
+La Paz,057 Salome,Proposition 317,,,No,117,21,96,0
+La Paz,057 Salome,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 317,,,Under Votes,24,6,18,0
+La Paz,057 Salome,Proposition 318,,,Yes,579,135,441,3
+La Paz,057 Salome,Proposition 318,,,No,101,17,83,1
+La Paz,057 Salome,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 318,,,Under Votes,27,6,21,0
+La Paz,057 Salome,Proposition 319,,,Yes,436,113,319,4
+La Paz,057 Salome,Proposition 319,,,No,239,38,201,0
+La Paz,057 Salome,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,057 Salome,Proposition 319,,,Under Votes,32,7,25,0
+La Paz,057 Salome,Proposition 320,,,Yes,437,107,326,4
+La Paz,057 Salome,Proposition 320,,,No,212,39,173,0
+La Paz,057 Salome,Proposition 320,,,Over Votes,1,0,1,0
+La Paz,057 Salome,Proposition 320,,,Under Votes,57,12,45,0
+La Paz,058 Quartzsite Two,Registered Voters,,,,1995,,,
+La Paz,058 Quartzsite Two,Ballots Cast,,,,805,271,527,7
+La Paz,058 Quartzsite Two,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,058 Quartzsite Two,U.S. House,9,REP,Paul Gosar,547,219,324,4
+La Paz,058 Quartzsite Two,U.S. House,9,DEM,Danielle Sterbinsky,236,47,187,2
+La Paz,058 Quartzsite Two,U.S. House,9,,Write-in,2,1,1,0
+La Paz,058 Quartzsite Two,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,U.S. House,9,,Under Votes,20,4,15,1
+La Paz,058 Quartzsite Two,Governor,,REP,Andy Biggs,522,212,306,4
+La Paz,058 Quartzsite Two,Governor,,DEM,Katie Hobbs,250,50,198,2
+La Paz,058 Quartzsite Two,Governor,,NOL,Teri Ann Hourihan,15,6,9,0
+La Paz,058 Quartzsite Two,Governor,,GRN,Risa Lombardo,7,3,4,0
+La Paz,058 Quartzsite Two,Governor,,,Write-in,1,0,1,0
+La Paz,058 Quartzsite Two,Governor,,,Over Votes,1,0,1,0
+La Paz,058 Quartzsite Two,Governor,,,Under Votes,8,0,7,1
+La Paz,058 Quartzsite Two,State Senate,30,REP,Leo Biasiucci,591,222,365,4
+La Paz,058 Quartzsite Two,State Senate,30,,Write-in,14,2,12,0
+La Paz,058 Quartzsite Two,State Senate,30,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,State Senate,30,,Under Votes,199,47,149,3
+La Paz,058 Quartzsite Two,State Representative,30,REP,David Rose,473,192,278,3
+La Paz,058 Quartzsite Two,State Representative,30,REP,Mike Gannuscio,449,177,268,4
+La Paz,058 Quartzsite Two,State Representative,30,DEM,Brian McMahan,237,49,186,2
+La Paz,058 Quartzsite Two,State Representative,30,,Write-in,3,0,3,0
+La Paz,058 Quartzsite Two,State Representative,30,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,State Representative,30,,Under Votes,446,124,317,5
+La Paz,058 Quartzsite Two,Secretary of State,,REP,Alexander Kolodin,533,218,311,4
+La Paz,058 Quartzsite Two,Secretary of State,,DEM,Adrian Fontes,235,43,190,2
+La Paz,058 Quartzsite Two,Secretary of State,,GRN,Duwayne Collier,18,5,13,0
+La Paz,058 Quartzsite Two,Secretary of State,,,Write-in,1,1,0,0
+La Paz,058 Quartzsite Two,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Secretary of State,,,Under Votes,17,4,12,1
+La Paz,058 Quartzsite Two,Attorney General,,REP,Warren Petersen,540,219,317,4
+La Paz,058 Quartzsite Two,Attorney General,,DEM,Kris Mayes,246,51,193,2
+La Paz,058 Quartzsite Two,Attorney General,,,Write-in,0,0,0,0
+La Paz,058 Quartzsite Two,Attorney General,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Attorney General,,,Under Votes,18,1,16,1
+La Paz,058 Quartzsite Two,State Treasurer,,REP,Elijah Norton,548,216,327,5
+La Paz,058 Quartzsite Two,State Treasurer,,DEM,Nick Mansour,233,49,182,2
+La Paz,058 Quartzsite Two,State Treasurer,,,Write-in,1,1,0,0
+La Paz,058 Quartzsite Two,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,State Treasurer,,,Under Votes,22,5,17,0
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,REP,Kimberly Yee,542,218,319,5
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,238,46,190,2
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,,Write-in,3,0,3,0
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,,Under Votes,21,7,14,0
+La Paz,058 Quartzsite Two,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",543,213,325,5
+La Paz,058 Quartzsite Two,State Mine Inspector,,DEM,Brian Matlock,230,47,181,2
+La Paz,058 Quartzsite Two,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,058 Quartzsite Two,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,State Mine Inspector,,,Under Votes,31,11,20,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,Kevin Thompson,490,192,293,5
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,Ralph Heap,460,189,267,4
+La Paz,058 Quartzsite Two,Corporation Commissioner,,DEM,Clara Pratte,223,45,176,2
+La Paz,058 Quartzsite Two,Corporation Commissioner,,DEM,Jonathon Hill,188,31,155,2
+La Paz,058 Quartzsite Two,Corporation Commissioner,,GRN,Mike Cease,17,7,10,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,,Write-in,2,0,2,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,,Over Votes,4,0,4,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,,Under Votes,224,78,145,1
+La Paz,058 Quartzsite Two,County Assessor,,REP,Kari Ann Noeltner,613,229,380,4
+La Paz,058 Quartzsite Two,County Assessor,,,Write-in,14,2,12,0
+La Paz,058 Quartzsite Two,County Assessor,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,County Assessor,,,Under Votes,177,40,134,3
+La Paz,058 Quartzsite Two,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",608,230,373,5
+La Paz,058 Quartzsite Two,County School Superintendent,,,Write-in,16,4,12,0
+La Paz,058 Quartzsite Two,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,County School Superintendent,,,Under Votes,180,37,141,2
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,REP,Hollie Lucas,606,232,369,5
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,,Write-in,12,1,11,0
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,,Under Votes,186,38,146,2
+La Paz,058 Quartzsite Two,Justice of the Peace,,REP,Tiffany Dyer,617,233,379,5
+La Paz,058 Quartzsite Two,Justice of the Peace,,,Write-in,12,1,11,0
+La Paz,058 Quartzsite Two,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Justice of the Peace,,,Under Votes,175,37,136,2
+La Paz,058 Quartzsite Two,Constable,,DEM,John Hoge,381,105,274,2
+La Paz,058 Quartzsite Two,Constable,,,Write-in,37,16,21,0
+La Paz,058 Quartzsite Two,Constable,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Constable,,,Under Votes,386,150,231,5
+La Paz,058 Quartzsite Two,Judicial Retention,Supreme Court - John Lopez IV,,Yes,445,137,305,3
+La Paz,058 Quartzsite Two,Judicial Retention,Supreme Court - John Lopez IV,,No,179,66,111,2
+La Paz,058 Quartzsite Two,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,180,68,110,2
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,,Thomas Dorsey,509,177,329,3
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,,Write-in,13,7,6,0
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,,Under Votes,282,87,191,4
+La Paz,058 Quartzsite Two,Board Member,Quartzsite Elementary School,,Roxanne Villarreal,314,100,214,0
+La Paz,058 Quartzsite Two,Board Member,Quartzsite Elementary School,,Monica Timberlake,311,105,205,1
+La Paz,058 Quartzsite Two,Board Member,Quartzsite Elementary School,,Write-in,342,108,232,2
+La Paz,058 Quartzsite Two,Board Member,Quartzsite Elementary School,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Board Member,Quartzsite Elementary School,,Under Votes,641,229,401,11
+La Paz,058 Quartzsite Two,Proposition 141,,,Yes,471,168,299,4
+La Paz,058 Quartzsite Two,Proposition 141,,,No,272,83,188,1
+La Paz,058 Quartzsite Two,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 141,,,Under Votes,61,20,39,2
+La Paz,058 Quartzsite Two,Proposition 142,,,No,383,109,273,1
+La Paz,058 Quartzsite Two,Proposition 142,,,Yes,361,145,212,4
+La Paz,058 Quartzsite Two,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 142,,,Under Votes,60,17,41,2
+La Paz,058 Quartzsite Two,Proposition 144,,,Yes,525,213,308,4
+La Paz,058 Quartzsite Two,Proposition 144,,,No,248,47,200,1
+La Paz,058 Quartzsite Two,Proposition 144,,,Over Votes,1,0,1,0
+La Paz,058 Quartzsite Two,Proposition 144,,,Under Votes,30,11,17,2
+La Paz,058 Quartzsite Two,Proposition 316,,,Yes,570,203,362,5
+La Paz,058 Quartzsite Two,Proposition 316,,,No,194,56,138,0
+La Paz,058 Quartzsite Two,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 316,,,Under Votes,40,12,26,2
+La Paz,058 Quartzsite Two,Proposition 317,,,Yes,591,226,361,4
+La Paz,058 Quartzsite Two,Proposition 317,,,No,182,34,147,1
+La Paz,058 Quartzsite Two,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 317,,,Under Votes,31,11,18,2
+La Paz,058 Quartzsite Two,Proposition 318,,,Yes,576,219,353,4
+La Paz,058 Quartzsite Two,Proposition 318,,,No,197,43,153,1
+La Paz,058 Quartzsite Two,Proposition 318,,,Over Votes,1,0,1,0
+La Paz,058 Quartzsite Two,Proposition 318,,,Under Votes,30,9,19,2
+La Paz,058 Quartzsite Two,Proposition 319,,,Yes,502,184,315,3
+La Paz,058 Quartzsite Two,Proposition 319,,,No,267,76,189,2
+La Paz,058 Quartzsite Two,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 319,,,Under Votes,35,11,22,2
+La Paz,058 Quartzsite Two,Proposition 320,,,Yes,469,174,292,3
+La Paz,058 Quartzsite Two,Proposition 320,,,No,280,83,195,2
+La Paz,058 Quartzsite Two,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,058 Quartzsite Two,Proposition 320,,,Under Votes,55,14,39,2
+La Paz,059 Cibola,Registered Voters,,,,175,,,
+La Paz,059 Cibola,Ballots Cast,,,,51,14,37,0
+La Paz,059 Cibola,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,059 Cibola,U.S. House,9,REP,Paul Gosar,42,13,29,0
+La Paz,059 Cibola,U.S. House,9,DEM,Danielle Sterbinsky,6,0,6,0
+La Paz,059 Cibola,U.S. House,9,,Write-in,0,0,0,0
+La Paz,059 Cibola,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,059 Cibola,U.S. House,9,,Under Votes,3,1,2,0
+La Paz,059 Cibola,Governor,,REP,Andy Biggs,37,11,26,0
+La Paz,059 Cibola,Governor,,DEM,Katie Hobbs,11,3,8,0
+La Paz,059 Cibola,Governor,,NOL,Teri Ann Hourihan,2,0,2,0
+La Paz,059 Cibola,Governor,,GRN,Risa Lombardo,0,0,0,0
+La Paz,059 Cibola,Governor,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Governor,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Governor,,,Under Votes,1,0,1,0
+La Paz,059 Cibola,State Senate,30,REP,Leo Biasiucci,44,13,31,0
+La Paz,059 Cibola,State Senate,30,,Write-in,0,0,0,0
+La Paz,059 Cibola,State Senate,30,,Over Votes,0,0,0,0
+La Paz,059 Cibola,State Senate,30,,Under Votes,7,1,6,0
+La Paz,059 Cibola,State Representative,30,REP,David Rose,36,11,25,0
+La Paz,059 Cibola,State Representative,30,REP,Mike Gannuscio,31,7,24,0
+La Paz,059 Cibola,State Representative,30,DEM,Brian McMahan,7,0,7,0
+La Paz,059 Cibola,State Representative,30,,Write-in,0,0,0,0
+La Paz,059 Cibola,State Representative,30,,Over Votes,0,0,0,0
+La Paz,059 Cibola,State Representative,30,,Under Votes,28,10,18,0
+La Paz,059 Cibola,Secretary of State,,REP,Alexander Kolodin,43,13,30,0
+La Paz,059 Cibola,Secretary of State,,DEM,Adrian Fontes,5,0,5,0
+La Paz,059 Cibola,Secretary of State,,GRN,Duwayne Collier,0,0,0,0
+La Paz,059 Cibola,Secretary of State,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Secretary of State,,,Under Votes,3,1,2,0
+La Paz,059 Cibola,Attorney General,,REP,Warren Petersen,43,12,31,0
+La Paz,059 Cibola,Attorney General,,DEM,Kris Mayes,8,2,6,0
+La Paz,059 Cibola,Attorney General,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Attorney General,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Attorney General,,,Under Votes,0,0,0,0
+La Paz,059 Cibola,State Treasurer,,REP,Elijah Norton,44,13,31,0
+La Paz,059 Cibola,State Treasurer,,DEM,Nick Mansour,6,0,6,0
+La Paz,059 Cibola,State Treasurer,,,Write-in,0,0,0,0
+La Paz,059 Cibola,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,State Treasurer,,,Under Votes,1,1,0,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,REP,Kimberly Yee,44,13,31,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,6,0,6,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,,Write-in,1,1,0,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,,Under Votes,0,0,0,0
+La Paz,059 Cibola,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",43,12,31,0
+La Paz,059 Cibola,State Mine Inspector,,DEM,Brian Matlock,7,1,6,0
+La Paz,059 Cibola,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,059 Cibola,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,State Mine Inspector,,,Under Votes,1,1,0,0
+La Paz,059 Cibola,Corporation Commissioner,,REP,Kevin Thompson,37,12,25,0
+La Paz,059 Cibola,Corporation Commissioner,,REP,Ralph Heap,32,8,24,0
+La Paz,059 Cibola,Corporation Commissioner,,DEM,Jonathon Hill,6,0,6,0
+La Paz,059 Cibola,Corporation Commissioner,,DEM,Clara Pratte,6,0,6,0
+La Paz,059 Cibola,Corporation Commissioner,,GRN,Mike Cease,0,0,0,0
+La Paz,059 Cibola,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Corporation Commissioner,,,Under Votes,21,8,13,0
+La Paz,059 Cibola,County Assessor,,REP,Kari Ann Noeltner,44,13,31,0
+La Paz,059 Cibola,County Assessor,,,Write-in,0,0,0,0
+La Paz,059 Cibola,County Assessor,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,County Assessor,,,Under Votes,7,1,6,0
+La Paz,059 Cibola,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",43,12,31,0
+La Paz,059 Cibola,County School Superintendent,,,Write-in,0,0,0,0
+La Paz,059 Cibola,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,County School Superintendent,,,Under Votes,8,2,6,0
+La Paz,059 Cibola,Clerk of the Superior Court,,REP,Hollie Lucas,43,13,30,0
+La Paz,059 Cibola,Clerk of the Superior Court,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Clerk of the Superior Court,,,Under Votes,8,1,7,0
+La Paz,059 Cibola,Justice of the Peace,,REP,Tiffany Dyer,41,10,31,0
+La Paz,059 Cibola,Justice of the Peace,,,Write-in,0,0,0,0
+La Paz,059 Cibola,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Justice of the Peace,,,Under Votes,10,4,6,0
+La Paz,059 Cibola,Constable,,DEM,John Hoge,17,1,16,0
+La Paz,059 Cibola,Constable,,,Write-in,2,1,1,0
+La Paz,059 Cibola,Constable,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Constable,,,Under Votes,32,12,20,0
+La Paz,059 Cibola,Judicial Retention,Supreme Court - John Lopez IV,,Yes,25,7,18,0
+La Paz,059 Cibola,Judicial Retention,Supreme Court - John Lopez IV,,No,10,2,8,0
+La Paz,059 Cibola,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,16,5,11,0
+La Paz,059 Cibola,Judge of the Superior Court,,,Thomas Dorsey,29,6,23,0
+La Paz,059 Cibola,Judge of the Superior Court,,,Write-in,2,1,1,0
+La Paz,059 Cibola,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Judge of the Superior Court,,,Under Votes,20,7,13,0
+La Paz,059 Cibola,Board Member,Quartzsite Elementary School,,Roxanne Villarreal,24,3,21,0
+La Paz,059 Cibola,Board Member,Quartzsite Elementary School,,Monica Timberlake,11,3,8,0
+La Paz,059 Cibola,Board Member,Quartzsite Elementary School,,Write-in,7,7,0,0
+La Paz,059 Cibola,Board Member,Quartzsite Elementary School,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Board Member,Quartzsite Elementary School,,Under Votes,60,15,45,0
+La Paz,059 Cibola,Proposition 141,,,Yes,24,8,16,0
+La Paz,059 Cibola,Proposition 141,,,No,23,4,19,0
+La Paz,059 Cibola,Proposition 141,,,Over Votes,2,0,2,0
+La Paz,059 Cibola,Proposition 141,,,Under Votes,2,2,0,0
+La Paz,059 Cibola,Proposition 142,,,Yes,26,8,18,0
+La Paz,059 Cibola,Proposition 142,,,No,22,4,18,0
+La Paz,059 Cibola,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 142,,,Under Votes,3,2,1,0
+La Paz,059 Cibola,Proposition 144,,,Yes,36,11,25,0
+La Paz,059 Cibola,Proposition 144,,,No,11,1,10,0
+La Paz,059 Cibola,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 144,,,Under Votes,4,2,2,0
+La Paz,059 Cibola,Proposition 316,,,Yes,38,10,28,0
+La Paz,059 Cibola,Proposition 316,,,No,10,2,8,0
+La Paz,059 Cibola,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 316,,,Under Votes,3,2,1,0
+La Paz,059 Cibola,Proposition 317,,,Yes,41,11,30,0
+La Paz,059 Cibola,Proposition 317,,,No,7,1,6,0
+La Paz,059 Cibola,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 317,,,Under Votes,3,2,1,0
+La Paz,059 Cibola,Proposition 318,,,Yes,41,11,30,0
+La Paz,059 Cibola,Proposition 318,,,No,7,1,6,0
+La Paz,059 Cibola,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 318,,,Under Votes,3,2,1,0
+La Paz,059 Cibola,Proposition 319,,,Yes,31,6,25,0
+La Paz,059 Cibola,Proposition 319,,,No,15,4,11,0
+La Paz,059 Cibola,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 319,,,Under Votes,5,4,1,0
+La Paz,059 Cibola,Proposition 320,,,Yes,37,9,28,0
+La Paz,059 Cibola,Proposition 320,,,No,10,2,8,0
+La Paz,059 Cibola,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,059 Cibola,Proposition 320,,,Under Votes,4,3,1,0
+La Paz,060 Ehrenberg,Registered Voters,,,,886,,,
+La Paz,060 Ehrenberg,Ballots Cast,,,,238,84,154,0
+La Paz,060 Ehrenberg,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,060 Ehrenberg,U.S. House,9,REP,Paul Gosar,184,75,109,0
+La Paz,060 Ehrenberg,U.S. House,9,DEM,Danielle Sterbinsky,44,6,38,0
+La Paz,060 Ehrenberg,U.S. House,9,,Write-in,1,1,0,0
+La Paz,060 Ehrenberg,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,U.S. House,9,,Under Votes,9,2,7,0
+La Paz,060 Ehrenberg,Governor,,REP,Andy Biggs,182,72,110,0
+La Paz,060 Ehrenberg,Governor,,DEM,Katie Hobbs,49,8,41,0
+La Paz,060 Ehrenberg,Governor,,GRN,Risa Lombardo,2,1,1,0
+La Paz,060 Ehrenberg,Governor,,NOL,Teri Ann Hourihan,2,2,0,0
+La Paz,060 Ehrenberg,Governor,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,Governor,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Governor,,,Under Votes,3,1,2,0
+La Paz,060 Ehrenberg,State Senate,30,REP,Leo Biasiucci,191,72,119,0
+La Paz,060 Ehrenberg,State Senate,30,,Write-in,4,0,4,0
+La Paz,060 Ehrenberg,State Senate,30,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,State Senate,30,,Under Votes,43,12,31,0
+La Paz,060 Ehrenberg,State Representative,30,REP,David Rose,152,72,80,0
+La Paz,060 Ehrenberg,State Representative,30,REP,Mike Gannuscio,150,60,90,0
+La Paz,060 Ehrenberg,State Representative,30,DEM,Brian McMahan,45,5,40,0
+La Paz,060 Ehrenberg,State Representative,30,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,State Representative,30,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,State Representative,30,,Under Votes,129,31,98,0
+La Paz,060 Ehrenberg,Secretary of State,,REP,Alexander Kolodin,188,77,111,0
+La Paz,060 Ehrenberg,Secretary of State,,DEM,Adrian Fontes,43,5,38,0
+La Paz,060 Ehrenberg,Secretary of State,,GRN,Duwayne Collier,3,2,1,0
+La Paz,060 Ehrenberg,Secretary of State,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Secretary of State,,,Under Votes,4,0,4,0
+La Paz,060 Ehrenberg,Attorney General,,REP,Warren Petersen,185,76,109,0
+La Paz,060 Ehrenberg,Attorney General,,DEM,Kris Mayes,48,8,40,0
+La Paz,060 Ehrenberg,Attorney General,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,Attorney General,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Attorney General,,,Under Votes,5,0,5,0
+La Paz,060 Ehrenberg,State Treasurer,,REP,Elijah Norton,189,77,112,0
+La Paz,060 Ehrenberg,State Treasurer,,DEM,Nick Mansour,43,6,37,0
+La Paz,060 Ehrenberg,State Treasurer,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,State Treasurer,,,Under Votes,6,1,5,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,REP,Kimberly Yee,187,77,110,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,46,7,39,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,,Under Votes,5,0,5,0
+La Paz,060 Ehrenberg,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",186,75,111,0
+La Paz,060 Ehrenberg,State Mine Inspector,,DEM,Brian Matlock,45,8,37,0
+La Paz,060 Ehrenberg,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,State Mine Inspector,,,Under Votes,7,1,6,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,Kevin Thompson,160,67,93,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,Ralph Heap,158,68,90,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,DEM,Clara Pratte,42,6,36,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,DEM,Jonathon Hill,35,6,29,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,GRN,Mike Cease,8,2,6,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,,Under Votes,73,19,54,0
+La Paz,060 Ehrenberg,County Assessor,,REP,Kari Ann Noeltner,199,77,122,0
+La Paz,060 Ehrenberg,County Assessor,,,Write-in,4,0,4,0
+La Paz,060 Ehrenberg,County Assessor,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,County Assessor,,,Under Votes,35,7,28,0
+La Paz,060 Ehrenberg,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",197,75,122,0
+La Paz,060 Ehrenberg,County School Superintendent,,,Write-in,3,1,2,0
+La Paz,060 Ehrenberg,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,County School Superintendent,,,Under Votes,38,8,30,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,REP,Hollie Lucas,193,74,119,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,,Write-in,1,0,1,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,,Under Votes,44,10,34,0
+La Paz,060 Ehrenberg,Justice of the Peace,,REP,Tiffany Dyer,198,76,122,0
+La Paz,060 Ehrenberg,Justice of the Peace,,,Write-in,3,1,2,0
+La Paz,060 Ehrenberg,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Justice of the Peace,,,Under Votes,37,7,30,0
+La Paz,060 Ehrenberg,Constable,,DEM,John Hoge,96,37,59,0
+La Paz,060 Ehrenberg,Constable,,,Write-in,14,5,9,0
+La Paz,060 Ehrenberg,Constable,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Constable,,,Under Votes,128,42,86,0
+La Paz,060 Ehrenberg,Judicial Retention,Supreme Court - John Lopez IV,,Yes,140,54,86,0
+La Paz,060 Ehrenberg,Judicial Retention,Supreme Court - John Lopez IV,,No,41,17,24,0
+La Paz,060 Ehrenberg,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,57,13,44,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,,Thomas Dorsey,166,60,106,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,,Write-in,1,0,1,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,,Under Votes,71,24,47,0
+La Paz,060 Ehrenberg,Board Member,Quartzsite Elementary School,,Roxanne Villarreal,124,48,76,0
+La Paz,060 Ehrenberg,Board Member,Quartzsite Elementary School,,Monica Timberlake,111,44,67,0
+La Paz,060 Ehrenberg,Board Member,Quartzsite Elementary School,,Write-in,39,14,25,0
+La Paz,060 Ehrenberg,Board Member,Quartzsite Elementary School,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Board Member,Quartzsite Elementary School,,Under Votes,202,62,140,0
+La Paz,060 Ehrenberg,Proposition 141,,,Yes,151,52,99,0
+La Paz,060 Ehrenberg,Proposition 141,,,No,72,29,43,0
+La Paz,060 Ehrenberg,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 141,,,Under Votes,15,3,12,0
+La Paz,060 Ehrenberg,Proposition 142,,,Yes,119,47,72,0
+La Paz,060 Ehrenberg,Proposition 142,,,No,99,34,65,0
+La Paz,060 Ehrenberg,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 142,,,Under Votes,20,3,17,0
+La Paz,060 Ehrenberg,Proposition 144,,,Yes,179,67,112,0
+La Paz,060 Ehrenberg,Proposition 144,,,No,48,14,34,0
+La Paz,060 Ehrenberg,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 144,,,Under Votes,11,3,8,0
+La Paz,060 Ehrenberg,Proposition 316,,,Yes,166,63,103,0
+La Paz,060 Ehrenberg,Proposition 316,,,No,55,16,39,0
+La Paz,060 Ehrenberg,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 316,,,Under Votes,17,5,12,0
+La Paz,060 Ehrenberg,Proposition 317,,,Yes,197,75,122,0
+La Paz,060 Ehrenberg,Proposition 317,,,No,28,6,22,0
+La Paz,060 Ehrenberg,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 317,,,Under Votes,13,3,10,0
+La Paz,060 Ehrenberg,Proposition 318,,,Yes,196,71,125,0
+La Paz,060 Ehrenberg,Proposition 318,,,No,30,10,20,0
+La Paz,060 Ehrenberg,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 318,,,Under Votes,12,3,9,0
+La Paz,060 Ehrenberg,Proposition 319,,,Yes,141,50,91,0
+La Paz,060 Ehrenberg,Proposition 319,,,No,83,31,52,0
+La Paz,060 Ehrenberg,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 319,,,Under Votes,14,3,11,0
+La Paz,060 Ehrenberg,Proposition 320,,,Yes,142,56,86,0
+La Paz,060 Ehrenberg,Proposition 320,,,No,74,21,53,0
+La Paz,060 Ehrenberg,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,060 Ehrenberg,Proposition 320,,,Under Votes,22,7,15,0
+La Paz,062 Vicksburg,Registered Voters,,,,348,,,
+La Paz,062 Vicksburg,Ballots Cast,,,,156,27,125,4
+La Paz,062 Vicksburg,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,062 Vicksburg,U.S. House,9,REP,Paul Gosar,115,24,88,3
+La Paz,062 Vicksburg,U.S. House,9,DEM,Danielle Sterbinsky,37,3,33,1
+La Paz,062 Vicksburg,U.S. House,9,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,U.S. House,9,,Under Votes,4,0,4,0
+La Paz,062 Vicksburg,Governor,,REP,Andy Biggs,108,24,81,3
+La Paz,062 Vicksburg,Governor,,DEM,Katie Hobbs,42,3,38,1
+La Paz,062 Vicksburg,Governor,,NOL,Teri Ann Hourihan,3,0,3,0
+La Paz,062 Vicksburg,Governor,,GRN,Risa Lombardo,2,0,2,0
+La Paz,062 Vicksburg,Governor,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Governor,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Governor,,,Under Votes,1,0,1,0
+La Paz,062 Vicksburg,State Senate,30,REP,Leo Biasiucci,127,22,101,4
+La Paz,062 Vicksburg,State Senate,30,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,State Senate,30,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,State Senate,30,,Under Votes,29,5,24,0
+La Paz,062 Vicksburg,State Representative,30,REP,David Rose,107,22,83,2
+La Paz,062 Vicksburg,State Representative,30,REP,Mike Gannuscio,91,20,70,1
+La Paz,062 Vicksburg,State Representative,30,DEM,Brian McMahan,40,3,35,2
+La Paz,062 Vicksburg,State Representative,30,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,State Representative,30,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,State Representative,30,,Under Votes,74,9,62,3
+La Paz,062 Vicksburg,Secretary of State,,REP,Alexander Kolodin,113,24,86,3
+La Paz,062 Vicksburg,Secretary of State,,DEM,Adrian Fontes,36,3,32,1
+La Paz,062 Vicksburg,Secretary of State,,GRN,Duwayne Collier,5,0,5,0
+La Paz,062 Vicksburg,Secretary of State,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Secretary of State,,,Under Votes,2,0,2,0
+La Paz,062 Vicksburg,Attorney General,,REP,Warren Petersen,114,23,87,4
+La Paz,062 Vicksburg,Attorney General,,DEM,Kris Mayes,38,3,35,0
+La Paz,062 Vicksburg,Attorney General,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Attorney General,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Attorney General,,,Under Votes,4,1,3,0
+La Paz,062 Vicksburg,State Treasurer,,REP,Elijah Norton,115,24,88,3
+La Paz,062 Vicksburg,State Treasurer,,DEM,Nick Mansour,38,3,35,0
+La Paz,062 Vicksburg,State Treasurer,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,State Treasurer,,,Under Votes,3,0,2,1
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,REP,Kimberly Yee,115,24,87,4
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,39,3,36,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,,Under Votes,2,0,2,0
+La Paz,062 Vicksburg,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",116,24,89,3
+La Paz,062 Vicksburg,State Mine Inspector,,DEM,Brian Matlock,36,3,32,1
+La Paz,062 Vicksburg,State Mine Inspector,,,Write-in,2,0,2,0
+La Paz,062 Vicksburg,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,State Mine Inspector,,,Under Votes,2,0,2,0
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,Kevin Thompson,108,23,82,3
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,Ralph Heap,92,21,69,2
+La Paz,062 Vicksburg,Corporation Commissioner,,DEM,Clara Pratte,37,3,33,1
+La Paz,062 Vicksburg,Corporation Commissioner,,DEM,Jonathon Hill,36,2,33,1
+La Paz,062 Vicksburg,Corporation Commissioner,,GRN,Mike Cease,3,0,3,0
+La Paz,062 Vicksburg,Corporation Commissioner,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Corporation Commissioner,,,Under Votes,36,5,30,1
+La Paz,062 Vicksburg,County Assessor,,REP,Kari Ann Noeltner,136,26,106,4
+La Paz,062 Vicksburg,County Assessor,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,County Assessor,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,County Assessor,,,Under Votes,20,1,19,0
+La Paz,062 Vicksburg,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",132,23,105,4
+La Paz,062 Vicksburg,County School Superintendent,,,Write-in,1,1,0,0
+La Paz,062 Vicksburg,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,County School Superintendent,,,Under Votes,23,3,20,0
+La Paz,062 Vicksburg,Clerk of the Superior Court,,REP,Hollie Lucas,127,25,98,4
+La Paz,062 Vicksburg,Clerk of the Superior Court,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Clerk of the Superior Court,,,Under Votes,29,2,27,0
+La Paz,062 Vicksburg,Justice of the Peace,,REP,Tiffany Dyer,134,25,105,4
+La Paz,062 Vicksburg,Justice of the Peace,,,Write-in,0,0,0,0
+La Paz,062 Vicksburg,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Justice of the Peace,,,Under Votes,22,2,20,0
+La Paz,062 Vicksburg,Constable,,DEM,John Hoge,73,7,65,1
+La Paz,062 Vicksburg,Constable,,,Write-in,12,4,8,0
+La Paz,062 Vicksburg,Constable,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Constable,,,Under Votes,71,16,52,3
+La Paz,062 Vicksburg,Judicial Retention,Supreme Court - John Lopez IV,,Yes,96,14,79,3
+La Paz,062 Vicksburg,Judicial Retention,Supreme Court - John Lopez IV,,No,27,8,19,0
+La Paz,062 Vicksburg,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,33,5,27,1
+La Paz,062 Vicksburg,Judge of the Superior Court,,,Thomas Dorsey,105,18,84,3
+La Paz,062 Vicksburg,Judge of the Superior Court,,,Write-in,3,0,3,0
+La Paz,062 Vicksburg,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Judge of the Superior Court,,,Under Votes,48,9,38,1
+La Paz,062 Vicksburg,Proposition 141,,,Yes,86,11,73,2
+La Paz,062 Vicksburg,Proposition 141,,,No,62,15,46,1
+La Paz,062 Vicksburg,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 141,,,Under Votes,8,1,6,1
+La Paz,062 Vicksburg,Proposition 142,,,No,76,16,59,1
+La Paz,062 Vicksburg,Proposition 142,,,Yes,74,10,61,3
+La Paz,062 Vicksburg,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 142,,,Under Votes,6,1,5,0
+La Paz,062 Vicksburg,Proposition 144,,,Yes,105,21,80,4
+La Paz,062 Vicksburg,Proposition 144,,,No,50,5,45,0
+La Paz,062 Vicksburg,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 144,,,Under Votes,1,1,0,0
+La Paz,062 Vicksburg,Proposition 316,,,Yes,116,21,91,4
+La Paz,062 Vicksburg,Proposition 316,,,No,36,5,31,0
+La Paz,062 Vicksburg,Proposition 316,,,Over Votes,1,0,1,0
+La Paz,062 Vicksburg,Proposition 316,,,Under Votes,3,1,2,0
+La Paz,062 Vicksburg,Proposition 317,,,Yes,115,23,88,4
+La Paz,062 Vicksburg,Proposition 317,,,No,38,3,35,0
+La Paz,062 Vicksburg,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 317,,,Under Votes,3,1,2,0
+La Paz,062 Vicksburg,Proposition 318,,,Yes,114,21,89,4
+La Paz,062 Vicksburg,Proposition 318,,,No,40,5,35,0
+La Paz,062 Vicksburg,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 318,,,Under Votes,2,1,1,0
+La Paz,062 Vicksburg,Proposition 319,,,Yes,101,17,83,1
+La Paz,062 Vicksburg,Proposition 319,,,No,51,8,40,3
+La Paz,062 Vicksburg,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 319,,,Under Votes,4,2,2,0
+La Paz,062 Vicksburg,Proposition 320,,,Yes,101,14,83,4
+La Paz,062 Vicksburg,Proposition 320,,,No,51,13,38,0
+La Paz,062 Vicksburg,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,062 Vicksburg,Proposition 320,,,Under Votes,4,0,4,0
+La Paz,064 Quartzsite Three,Registered Voters,,,,1043,,,
+La Paz,064 Quartzsite Three,Ballots Cast,,,,452,128,319,5
+La Paz,064 Quartzsite Three,Ballots Cast - Blank,,,,0,0,0,0
+La Paz,064 Quartzsite Three,U.S. House,9,REP,Paul Gosar,319,111,203,5
+La Paz,064 Quartzsite Three,U.S. House,9,DEM,Danielle Sterbinsky,119,15,104,0
+La Paz,064 Quartzsite Three,U.S. House,9,,Write-in,0,0,0,0
+La Paz,064 Quartzsite Three,U.S. House,9,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,U.S. House,9,,Under Votes,14,2,12,0
+La Paz,064 Quartzsite Three,Governor,,REP,Andy Biggs,309,111,193,5
+La Paz,064 Quartzsite Three,Governor,,DEM,Katie Hobbs,126,15,111,0
+La Paz,064 Quartzsite Three,Governor,,NOL,Teri Ann Hourihan,7,0,7,0
+La Paz,064 Quartzsite Three,Governor,,GRN,Risa Lombardo,6,1,5,0
+La Paz,064 Quartzsite Three,Governor,,,Write-in,0,0,0,0
+La Paz,064 Quartzsite Three,Governor,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Governor,,,Under Votes,4,1,3,0
+La Paz,064 Quartzsite Three,State Senate,30,REP,Leo Biasiucci,345,116,224,5
+La Paz,064 Quartzsite Three,State Senate,30,,Write-in,11,2,9,0
+La Paz,064 Quartzsite Three,State Senate,30,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,State Senate,30,,Under Votes,96,10,86,0
+La Paz,064 Quartzsite Three,State Representative,30,REP,David Rose,291,105,181,5
+La Paz,064 Quartzsite Three,State Representative,30,REP,Mike Gannuscio,259,91,165,3
+La Paz,064 Quartzsite Three,State Representative,30,DEM,Brian McMahan,124,15,109,0
+La Paz,064 Quartzsite Three,State Representative,30,,Write-in,3,0,3,0
+La Paz,064 Quartzsite Three,State Representative,30,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,State Representative,30,,Under Votes,227,45,180,2
+La Paz,064 Quartzsite Three,Secretary of State,,REP,Alexander Kolodin,315,111,199,5
+La Paz,064 Quartzsite Three,Secretary of State,,DEM,Adrian Fontes,122,15,107,0
+La Paz,064 Quartzsite Three,Secretary of State,,GRN,Duwayne Collier,9,1,8,0
+La Paz,064 Quartzsite Three,Secretary of State,,,Write-in,1,0,1,0
+La Paz,064 Quartzsite Three,Secretary of State,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Secretary of State,,,Under Votes,5,1,4,0
+La Paz,064 Quartzsite Three,Attorney General,,REP,Warren Petersen,311,110,196,5
+La Paz,064 Quartzsite Three,Attorney General,,DEM,Kris Mayes,129,16,113,0
+La Paz,064 Quartzsite Three,Attorney General,,,Write-in,1,0,1,0
+La Paz,064 Quartzsite Three,Attorney General,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Attorney General,,,Under Votes,11,2,9,0
+La Paz,064 Quartzsite Three,State Treasurer,,REP,Elijah Norton,321,113,203,5
+La Paz,064 Quartzsite Three,State Treasurer,,DEM,Nick Mansour,123,14,109,0
+La Paz,064 Quartzsite Three,State Treasurer,,,Write-in,1,0,1,0
+La Paz,064 Quartzsite Three,State Treasurer,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,State Treasurer,,,Under Votes,7,1,6,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,REP,Kimberly Yee,322,111,207,4
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,119,15,104,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,,Write-in,0,0,0,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,,Under Votes,11,2,8,1
+La Paz,064 Quartzsite Three,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",324,109,210,5
+La Paz,064 Quartzsite Three,State Mine Inspector,,DEM,Brian Matlock,118,16,102,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,,Write-in,0,0,0,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,,Under Votes,10,3,7,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,Kevin Thompson,306,106,196,4
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,Ralph Heap,279,95,180,4
+La Paz,064 Quartzsite Three,Corporation Commissioner,,DEM,Clara Pratte,109,13,96,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,DEM,Jonathon Hill,98,12,86,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,GRN,Mike Cease,10,2,8,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,,Write-in,1,1,0,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,,Under Votes,101,27,72,2
+La Paz,064 Quartzsite Three,County Assessor,,REP,Kari Ann Noeltner,357,116,237,4
+La Paz,064 Quartzsite Three,County Assessor,,,Write-in,8,2,6,0
+La Paz,064 Quartzsite Three,County Assessor,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,County Assessor,,,Under Votes,87,10,76,1
+La Paz,064 Quartzsite Three,County School Superintendent,,REP,"Lonnie ""Doc"" Lewis",345,112,229,4
+La Paz,064 Quartzsite Three,County School Superintendent,,,Write-in,11,4,7,0
+La Paz,064 Quartzsite Three,County School Superintendent,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,County School Superintendent,,,Under Votes,96,12,83,1
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,REP,Hollie Lucas,349,112,233,4
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,,Write-in,8,2,6,0
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,,Under Votes,95,14,80,1
+La Paz,064 Quartzsite Three,Justice of the Peace,,REP,Tiffany Dyer,347,114,229,4
+La Paz,064 Quartzsite Three,Justice of the Peace,,,Write-in,8,2,6,0
+La Paz,064 Quartzsite Three,Justice of the Peace,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Justice of the Peace,,,Under Votes,97,12,84,1
+La Paz,064 Quartzsite Three,Constable,,DEM,John Hoge,224,49,175,0
+La Paz,064 Quartzsite Three,Constable,,,Write-in,19,13,6,0
+La Paz,064 Quartzsite Three,Constable,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Constable,,,Under Votes,209,66,138,5
+La Paz,064 Quartzsite Three,Judicial Retention,Supreme Court - John Lopez IV,,Yes,252,69,180,3
+La Paz,064 Quartzsite Three,Judicial Retention,Supreme Court - John Lopez IV,,No,89,35,53,1
+La Paz,064 Quartzsite Three,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,111,24,86,1
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,,Thomas Dorsey,291,89,199,3
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,,Write-in,11,4,7,0
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,,Under Votes,150,35,113,2
+La Paz,064 Quartzsite Three,Board Member,Quartzsite Elementary School,,Roxanne Villarreal,219,56,160,3
+La Paz,064 Quartzsite Three,Board Member,Quartzsite Elementary School,,Monica Timberlake,179,45,131,3
+La Paz,064 Quartzsite Three,Board Member,Quartzsite Elementary School,,Write-in,136,53,83,0
+La Paz,064 Quartzsite Three,Board Member,Quartzsite Elementary School,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Board Member,Quartzsite Elementary School,,Under Votes,370,102,264,4
+La Paz,064 Quartzsite Three,Proposition 141,,,Yes,265,85,177,3
+La Paz,064 Quartzsite Three,Proposition 141,,,No,155,38,116,1
+La Paz,064 Quartzsite Three,Proposition 141,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 141,,,Under Votes,32,5,26,1
+La Paz,064 Quartzsite Three,Proposition 142,,,No,212,58,152,2
+La Paz,064 Quartzsite Three,Proposition 142,,,Yes,205,63,140,2
+La Paz,064 Quartzsite Three,Proposition 142,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 142,,,Under Votes,35,7,27,1
+La Paz,064 Quartzsite Three,Proposition 144,,,Yes,311,108,200,3
+La Paz,064 Quartzsite Three,Proposition 144,,,No,130,15,114,1
+La Paz,064 Quartzsite Three,Proposition 144,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 144,,,Under Votes,11,5,5,1
+La Paz,064 Quartzsite Three,Proposition 316,,,Yes,332,99,230,3
+La Paz,064 Quartzsite Three,Proposition 316,,,No,104,24,80,0
+La Paz,064 Quartzsite Three,Proposition 316,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 316,,,Under Votes,16,5,9,2
+La Paz,064 Quartzsite Three,Proposition 317,,,Yes,352,113,235,4
+La Paz,064 Quartzsite Three,Proposition 317,,,No,85,11,74,0
+La Paz,064 Quartzsite Three,Proposition 317,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 317,,,Under Votes,15,4,10,1
+La Paz,064 Quartzsite Three,Proposition 318,,,Yes,349,113,232,4
+La Paz,064 Quartzsite Three,Proposition 318,,,No,86,10,76,0
+La Paz,064 Quartzsite Three,Proposition 318,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 318,,,Under Votes,17,5,11,1
+La Paz,064 Quartzsite Three,Proposition 319,,,Yes,307,85,219,3
+La Paz,064 Quartzsite Three,Proposition 319,,,No,127,37,89,1
+La Paz,064 Quartzsite Three,Proposition 319,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 319,,,Under Votes,18,6,11,1
+La Paz,064 Quartzsite Three,Proposition 320,,,Yes,298,95,200,3
+La Paz,064 Quartzsite Three,Proposition 320,,,No,115,22,93,0
+La Paz,064 Quartzsite Three,Proposition 320,,,Over Votes,0,0,0,0
+La Paz,064 Quartzsite Three,Proposition 320,,,Under Votes,39,11,26,2

@@ -1,0 +1,2487 @@
+county,precinct,office,district,party,candidate,votes
+Navajo,RED BUTTE,Registered Voters,,,,9908
+Navajo,RED BUTTE,Ballots Cast,,,,4859
+Navajo,RED BUTTE,Ballots Cast - Blank,,,,2
+Navajo,STONE BUTTE,Registered Voters,,,,2413
+Navajo,STONE BUTTE,Ballots Cast,,,,1247
+Navajo,STONE BUTTE,Ballots Cast - Blank,,,,3
+Navajo,BLACK BUTTES,Registered Voters,,,,5260
+Navajo,BLACK BUTTES,Ballots Cast,,,,2526
+Navajo,BLACK BUTTES,Ballots Cast - Blank,,,,0
+Navajo,HUBBELL,Registered Voters,,,,4542
+Navajo,HUBBELL,Ballots Cast,,,,2434
+Navajo,HUBBELL,Ballots Cast - Blank,,,,1
+Navajo,CEDAR VALLEY,Registered Voters,,,,5188
+Navajo,CEDAR VALLEY,Ballots Cast,,,,2911
+Navajo,CEDAR VALLEY,Ballots Cast - Blank,,,,0
+Navajo,PAINTED DESERT,Registered Voters,,,,1532
+Navajo,PAINTED DESERT,Ballots Cast,,,,734
+Navajo,PAINTED DESERT,Ballots Cast - Blank,,,,0
+Navajo,PALOMINO,Registered Voters,,,,0
+Navajo,PALOMINO,Ballots Cast,,,,0
+Navajo,PALOMINO,Ballots Cast - Blank,,,,0
+Navajo,MAVERIK,Registered Voters,,,,29
+Navajo,MAVERIK,Ballots Cast,,,,16
+Navajo,MAVERIK,Ballots Cast - Blank,,,,0
+Navajo,WILD HORSE,Registered Voters,,,,6
+Navajo,WILD HORSE,Ballots Cast,,,,3
+Navajo,WILD HORSE,Ballots Cast - Blank,,,,0
+Navajo,PIONEER,Registered Voters,,,,10738
+Navajo,PIONEER,Ballots Cast,,,,6358
+Navajo,PIONEER,Ballots Cast - Blank,,,,1
+Navajo,ANTELOPE,Registered Voters,,,,363
+Navajo,ANTELOPE,Ballots Cast,,,,229
+Navajo,ANTELOPE,Ballots Cast - Blank,,,,0
+Navajo,JUNIPER,Registered Voters,,,,3048
+Navajo,JUNIPER,Ballots Cast,,,,1693
+Navajo,JUNIPER,Ballots Cast - Blank,,,,0
+Navajo,MOGOLLON,Registered Voters,,,,3097
+Navajo,MOGOLLON,Ballots Cast,,,,2004
+Navajo,MOGOLLON,Ballots Cast - Blank,,,,0
+Navajo,BISON,Registered Voters,,,,12010
+Navajo,BISON,Ballots Cast,,,,7336
+Navajo,BISON,Ballots Cast - Blank,,,,1
+Navajo,SITGREAVES,Registered Voters,,,,1646
+Navajo,SITGREAVES,Ballots Cast,,,,941
+Navajo,SITGREAVES,Ballots Cast - Blank,,,,0
+Navajo,SUNRISE,Registered Voters,,,,6077
+Navajo,SUNRISE,Ballots Cast,,,,2280
+Navajo,SUNRISE,Ballots Cast - Blank,,,,0
+Navajo,CANYON BUTTE,Registered Voters,,,,0
+Navajo,CANYON BUTTE,Ballots Cast,,,,0
+Navajo,CANYON BUTTE,Ballots Cast - Blank,,,,0
+Navajo,ELK,Registered Voters,,,,109
+Navajo,ELK,Ballots Cast,,,,70
+Navajo,ELK,Ballots Cast - Blank,,,,0
+Navajo,WOODLAND,Registered Voters,,,,7188
+Navajo,WOODLAND,Ballots Cast,,,,4814
+Navajo,WOODLAND,Ballots Cast - Blank,,,,0
+Navajo,RED BUTTE,U.S. House,2,REP,Eli Crane,327
+Navajo,RED BUTTE,U.S. House,2,DEM,Jonathan Nez,4418
+Navajo,RED BUTTE,U.S. House,2,LBT,Curtis Goodwin,77
+Navajo,RED BUTTE,U.S. House,2,,Write-in,1
+Navajo,RED BUTTE,U.S. House,2,,Over Votes,4
+Navajo,RED BUTTE,U.S. House,2,,Under Votes,32
+Navajo,STONE BUTTE,U.S. House,2,REP,Eli Crane,47
+Navajo,STONE BUTTE,U.S. House,2,DEM,Jonathan Nez,1169
+Navajo,STONE BUTTE,U.S. House,2,LBT,Curtis Goodwin,17
+Navajo,STONE BUTTE,U.S. House,2,,Write-in,2
+Navajo,STONE BUTTE,U.S. House,2,,Over Votes,4
+Navajo,STONE BUTTE,U.S. House,2,,Under Votes,8
+Navajo,BLACK BUTTES,U.S. House,2,REP,Eli Crane,378
+Navajo,BLACK BUTTES,U.S. House,2,DEM,Jonathan Nez,2112
+Navajo,BLACK BUTTES,U.S. House,2,LBT,Curtis Goodwin,9
+Navajo,BLACK BUTTES,U.S. House,2,,Write-in,6
+Navajo,BLACK BUTTES,U.S. House,2,,Over Votes,4
+Navajo,BLACK BUTTES,U.S. House,2,,Under Votes,17
+Navajo,HUBBELL,U.S. House,2,REP,Eli Crane,802
+Navajo,HUBBELL,U.S. House,2,DEM,Jonathan Nez,1509
+Navajo,HUBBELL,U.S. House,2,LBT,Curtis Goodwin,73
+Navajo,HUBBELL,U.S. House,2,,Write-in,5
+Navajo,HUBBELL,U.S. House,2,,Over Votes,1
+Navajo,HUBBELL,U.S. House,2,,Under Votes,44
+Navajo,CEDAR VALLEY,U.S. House,2,REP,Eli Crane,734
+Navajo,CEDAR VALLEY,U.S. House,2,DEM,Jonathan Nez,2113
+Navajo,CEDAR VALLEY,U.S. House,2,LBT,Curtis Goodwin,37
+Navajo,CEDAR VALLEY,U.S. House,2,,Write-in,4
+Navajo,CEDAR VALLEY,U.S. House,2,,Over Votes,2
+Navajo,CEDAR VALLEY,U.S. House,2,,Under Votes,21
+Navajo,PAINTED DESERT,U.S. House,2,REP,Eli Crane,355
+Navajo,PAINTED DESERT,U.S. House,2,DEM,Jonathan Nez,348
+Navajo,PAINTED DESERT,U.S. House,2,LBT,Curtis Goodwin,22
+Navajo,PAINTED DESERT,U.S. House,2,,Write-in,1
+Navajo,PAINTED DESERT,U.S. House,2,,Over Votes,1
+Navajo,PAINTED DESERT,U.S. House,2,,Under Votes,7
+Navajo,PALOMINO,U.S. House,2,REP,Eli Crane,0
+Navajo,PALOMINO,U.S. House,2,DEM,Jonathan Nez,0
+Navajo,PALOMINO,U.S. House,2,LBT,Curtis Goodwin,0
+Navajo,PALOMINO,U.S. House,2,,Write-in,0
+Navajo,PALOMINO,U.S. House,2,,Over Votes,0
+Navajo,PALOMINO,U.S. House,2,,Under Votes,0
+Navajo,MAVERIK,U.S. House,2,REP,Eli Crane,9
+Navajo,MAVERIK,U.S. House,2,DEM,Jonathan Nez,4
+Navajo,MAVERIK,U.S. House,2,LBT,Curtis Goodwin,2
+Navajo,MAVERIK,U.S. House,2,,Write-in,0
+Navajo,MAVERIK,U.S. House,2,,Over Votes,0
+Navajo,MAVERIK,U.S. House,2,,Under Votes,3
+Navajo,PIONEER,U.S. House,2,REP,Eli Crane,5119
+Navajo,PIONEER,U.S. House,2,DEM,Jonathan Nez,1020
+Navajo,PIONEER,U.S. House,2,LBT,Curtis Goodwin,157
+Navajo,PIONEER,U.S. House,2,,Write-in,5
+Navajo,PIONEER,U.S. House,2,,Over Votes,0
+Navajo,PIONEER,U.S. House,2,,Under Votes,57
+Navajo,ANTELOPE,U.S. House,2,REP,Eli Crane,178
+Navajo,ANTELOPE,U.S. House,2,DEM,Jonathan Nez,45
+Navajo,ANTELOPE,U.S. House,2,LBT,Curtis Goodwin,4
+Navajo,ANTELOPE,U.S. House,2,,Write-in,0
+Navajo,ANTELOPE,U.S. House,2,,Over Votes,0
+Navajo,ANTELOPE,U.S. House,2,,Under Votes,2
+Navajo,JUNIPER,U.S. House,2,REP,Eli Crane,1284
+Navajo,JUNIPER,U.S. House,2,DEM,Jonathan Nez,394
+Navajo,JUNIPER,U.S. House,2,LBT,Curtis Goodwin,1
+Navajo,JUNIPER,U.S. House,2,,Write-in,1
+Navajo,JUNIPER,U.S. House,2,,Over Votes,2
+Navajo,JUNIPER,U.S. House,2,,Under Votes,11
+Navajo,MOGOLLON,U.S. House,2,REP,Eli Crane,1485
+Navajo,MOGOLLON,U.S. House,2,DEM,Jonathan Nez,462
+Navajo,MOGOLLON,U.S. House,2,LBT,Curtis Goodwin,42
+Navajo,MOGOLLON,U.S. House,2,,Write-in,0
+Navajo,MOGOLLON,U.S. House,2,,Over Votes,1
+Navajo,MOGOLLON,U.S. House,2,,Under Votes,14
+Navajo,BISON,U.S. House,2,REP,Eli Crane,5157
+Navajo,BISON,U.S. House,2,DEM,Jonathan Nez,1853
+Navajo,BISON,U.S. House,2,LBT,Curtis Goodwin,229
+Navajo,BISON,U.S. House,2,,Write-in,2
+Navajo,BISON,U.S. House,2,,Over Votes,6
+Navajo,BISON,U.S. House,2,,Under Votes,90
+Navajo,SITGREAVES,U.S. House,2,REP,Eli Crane,638
+Navajo,SITGREAVES,U.S. House,2,DEM,Jonathan Nez,268
+Navajo,SITGREAVES,U.S. House,2,LBT,Curtis Goodwin,20
+Navajo,SITGREAVES,U.S. House,2,,Write-in,1
+Navajo,SITGREAVES,U.S. House,2,,Over Votes,0
+Navajo,SITGREAVES,U.S. House,2,,Under Votes,14
+Navajo,SUNRISE,U.S. House,2,REP,Eli Crane,193
+Navajo,SUNRISE,U.S. House,2,DEM,Jonathan Nez,2049
+Navajo,SUNRISE,U.S. House,2,LBT,Curtis Goodwin,17
+Navajo,SUNRISE,U.S. House,2,,Write-in,1
+Navajo,SUNRISE,U.S. House,2,,Over Votes,9
+Navajo,SUNRISE,U.S. House,2,,Under Votes,11
+Navajo,CANYON BUTTE,U.S. House,2,REP,Eli Crane,0
+Navajo,CANYON BUTTE,U.S. House,2,DEM,Jonathan Nez,0
+Navajo,CANYON BUTTE,U.S. House,2,LBT,Curtis Goodwin,0
+Navajo,CANYON BUTTE,U.S. House,2,,Write-in,0
+Navajo,CANYON BUTTE,U.S. House,2,,Over Votes,0
+Navajo,CANYON BUTTE,U.S. House,2,,Under Votes,0
+Navajo,ELK,U.S. House,2,REP,Eli Crane,50
+Navajo,ELK,U.S. House,2,DEM,Jonathan Nez,17
+Navajo,ELK,U.S. House,2,LBT,Curtis Goodwin,3
+Navajo,ELK,U.S. House,2,,Write-in,0
+Navajo,ELK,U.S. House,2,,Over Votes,0
+Navajo,ELK,U.S. House,2,,Under Votes,0
+Navajo,WOODLAND,U.S. House,2,REP,Eli Crane,3106
+Navajo,WOODLAND,U.S. House,2,DEM,Jonathan Nez,1569
+Navajo,WOODLAND,U.S. House,2,LBT,Curtis Goodwin,75
+Navajo,WOODLAND,U.S. House,2,,Write-in,0
+Navajo,WOODLAND,U.S. House,2,,Over Votes,0
+Navajo,WOODLAND,U.S. House,2,,Under Votes,64
+Navajo,RED BUTTE,Governor,,REP,Andy Biggs,498
+Navajo,RED BUTTE,Governor,,DEM,Katie Hobbs,4064
+Navajo,RED BUTTE,Governor,,GRN,Risa Lombardo,105
+Navajo,RED BUTTE,Governor,,NOL,Teri Ann Hourihan,86
+Navajo,RED BUTTE,Governor,,,Write-in,13
+Navajo,RED BUTTE,Governor,,,Over Votes,11
+Navajo,RED BUTTE,Governor,,,Under Votes,82
+Navajo,STONE BUTTE,Governor,,REP,Andy Biggs,77
+Navajo,STONE BUTTE,Governor,,DEM,Katie Hobbs,1098
+Navajo,STONE BUTTE,Governor,,GRN,Risa Lombardo,30
+Navajo,STONE BUTTE,Governor,,NOL,Teri Ann Hourihan,13
+Navajo,STONE BUTTE,Governor,,,Write-in,1
+Navajo,STONE BUTTE,Governor,,,Over Votes,4
+Navajo,STONE BUTTE,Governor,,,Under Votes,24
+Navajo,BLACK BUTTES,Governor,,REP,Andy Biggs,318
+Navajo,BLACK BUTTES,Governor,,DEM,Katie Hobbs,2084
+Navajo,BLACK BUTTES,Governor,,GRN,Risa Lombardo,61
+Navajo,BLACK BUTTES,Governor,,NOL,Teri Ann Hourihan,27
+Navajo,BLACK BUTTES,Governor,,,Write-in,3
+Navajo,BLACK BUTTES,Governor,,,Over Votes,5
+Navajo,BLACK BUTTES,Governor,,,Under Votes,28
+Navajo,HUBBELL,Governor,,REP,Andy Biggs,782
+Navajo,HUBBELL,Governor,,DEM,Katie Hobbs,1526
+Navajo,HUBBELL,Governor,,GRN,Risa Lombardo,39
+Navajo,HUBBELL,Governor,,NOL,Teri Ann Hourihan,28
+Navajo,HUBBELL,Governor,,,Write-in,2
+Navajo,HUBBELL,Governor,,,Over Votes,2
+Navajo,HUBBELL,Governor,,,Under Votes,95
+Navajo,CEDAR VALLEY,Governor,,REP,Andy Biggs,803
+Navajo,CEDAR VALLEY,Governor,,DEM,Katie Hobbs,1966
+Navajo,CEDAR VALLEY,Governor,,GRN,Risa Lombardo,49
+Navajo,CEDAR VALLEY,Governor,,NOL,Teri Ann Hourihan,44
+Navajo,CEDAR VALLEY,Governor,,,Write-in,3
+Navajo,CEDAR VALLEY,Governor,,,Over Votes,6
+Navajo,CEDAR VALLEY,Governor,,,Under Votes,40
+Navajo,PAINTED DESERT,Governor,,REP,Andy Biggs,348
+Navajo,PAINTED DESERT,Governor,,DEM,Katie Hobbs,352
+Navajo,PAINTED DESERT,Governor,,GRN,Risa Lombardo,12
+Navajo,PAINTED DESERT,Governor,,NOL,Teri Ann Hourihan,10
+Navajo,PAINTED DESERT,Governor,,,Write-in,1
+Navajo,PAINTED DESERT,Governor,,,Over Votes,1
+Navajo,PAINTED DESERT,Governor,,,Under Votes,10
+Navajo,PALOMINO,Governor,,REP,Andy Biggs,0
+Navajo,PALOMINO,Governor,,DEM,Katie Hobbs,0
+Navajo,PALOMINO,Governor,,GRN,Risa Lombardo,0
+Navajo,PALOMINO,Governor,,NOL,Teri Ann Hourihan,0
+Navajo,PALOMINO,Governor,,,Write-in,0
+Navajo,PALOMINO,Governor,,,Over Votes,0
+Navajo,PALOMINO,Governor,,,Under Votes,0
+Navajo,MAVERIK,Governor,,REP,Andy Biggs,11
+Navajo,MAVERIK,Governor,,DEM,Katie Hobbs,3
+Navajo,MAVERIK,Governor,,GRN,Risa Lombardo,0
+Navajo,MAVERIK,Governor,,NOL,Teri Ann Hourihan,1
+Navajo,MAVERIK,Governor,,,Write-in,0
+Navajo,MAVERIK,Governor,,,Over Votes,0
+Navajo,MAVERIK,Governor,,,Under Votes,1
+Navajo,WILD HORSE,Governor,,REP,Andy Biggs,3
+Navajo,WILD HORSE,Governor,,DEM,Katie Hobbs,0
+Navajo,WILD HORSE,Governor,,GRN,Risa Lombardo,0
+Navajo,WILD HORSE,Governor,,NOL,Teri Ann Hourihan,0
+Navajo,WILD HORSE,Governor,,,Write-in,0
+Navajo,WILD HORSE,Governor,,,Over Votes,0
+Navajo,WILD HORSE,Governor,,,Under Votes,0
+Navajo,PIONEER,Governor,,REP,Andy Biggs,5082
+Navajo,PIONEER,Governor,,DEM,Katie Hobbs,1071
+Navajo,PIONEER,Governor,,GRN,Risa Lombardo,60
+Navajo,PIONEER,Governor,,NOL,Teri Ann Hourihan,90
+Navajo,PIONEER,Governor,,,Write-in,6
+Navajo,PIONEER,Governor,,,Over Votes,9
+Navajo,PIONEER,Governor,,,Under Votes,40
+Navajo,ANTELOPE,Governor,,REP,Andy Biggs,170
+Navajo,ANTELOPE,Governor,,DEM,Katie Hobbs,52
+Navajo,ANTELOPE,Governor,,GRN,Risa Lombardo,1
+Navajo,ANTELOPE,Governor,,NOL,Teri Ann Hourihan,4
+Navajo,ANTELOPE,Governor,,,Write-in,0
+Navajo,ANTELOPE,Governor,,,Over Votes,0
+Navajo,ANTELOPE,Governor,,,Under Votes,2
+Navajo,JUNIPER,Governor,,REP,Andy Biggs,1266
+Navajo,JUNIPER,Governor,,DEM,Katie Hobbs,366
+Navajo,JUNIPER,Governor,,GRN,Risa Lombardo,25
+Navajo,JUNIPER,Governor,,NOL,Teri Ann Hourihan,23
+Navajo,JUNIPER,Governor,,,Write-in,1
+Navajo,JUNIPER,Governor,,,Over Votes,1
+Navajo,JUNIPER,Governor,,,Under Votes,1
+Navajo,MOGOLLON,Governor,,REP,Andy Biggs,1449
+Navajo,MOGOLLON,Governor,,DEM,Katie Hobbs,504
+Navajo,MOGOLLON,Governor,,GRN,Risa Lombardo,19
+Navajo,MOGOLLON,Governor,,NOL,Teri Ann Hourihan,26
+Navajo,MOGOLLON,Governor,,,Write-in,0
+Navajo,MOGOLLON,Governor,,,Over Votes,1
+Navajo,MOGOLLON,Governor,,,Under Votes,5
+Navajo,BISON,Governor,,REP,Andy Biggs,5061
+Navajo,BISON,Governor,,DEM,Katie Hobbs,2046
+Navajo,BISON,Governor,,GRN,Risa Lombardo,84
+Navajo,BISON,Governor,,NOL,Teri Ann Hourihan,98
+Navajo,BISON,Governor,,,Write-in,2
+Navajo,BISON,Governor,,,Over Votes,6
+Navajo,BISON,Governor,,,Under Votes,9
+Navajo,SITGREAVES,Governor,,REP,Andy Biggs,616
+Navajo,SITGREAVES,Governor,,DEM,Katie Hobbs,294
+Navajo,SITGREAVES,Governor,,GRN,Risa Lombardo,7
+Navajo,SITGREAVES,Governor,,NOL,Teri Ann Hourihan,12
+Navajo,SITGREAVES,Governor,,,Write-in,1
+Navajo,SITGREAVES,Governor,,,Over Votes,1
+Navajo,SITGREAVES,Governor,,,Under Votes,10
+Navajo,SUNRISE,Governor,,REP,Andy Biggs,213
+Navajo,SUNRISE,Governor,,DEM,Katie Hobbs,1995
+Navajo,SUNRISE,Governor,,GRN,Risa Lombardo,18
+Navajo,SUNRISE,Governor,,NOL,Teri Ann Hourihan,18
+Navajo,SUNRISE,Governor,,,Write-in,3
+Navajo,SUNRISE,Governor,,,Over Votes,7
+Navajo,SUNRISE,Governor,,,Under Votes,26
+Navajo,CANYON BUTTE,Governor,,REP,Andy Biggs,0
+Navajo,CANYON BUTTE,Governor,,DEM,Katie Hobbs,0
+Navajo,CANYON BUTTE,Governor,,GRN,Risa Lombardo,0
+Navajo,CANYON BUTTE,Governor,,NOL,Teri Ann Hourihan,0
+Navajo,CANYON BUTTE,Governor,,,Write-in,0
+Navajo,CANYON BUTTE,Governor,,,Over Votes,0
+Navajo,CANYON BUTTE,Governor,,,Under Votes,0
+Navajo,ELK,Governor,,REP,Andy Biggs,48
+Navajo,ELK,Governor,,DEM,Katie Hobbs,21
+Navajo,ELK,Governor,,GRN,Risa Lombardo,0
+Navajo,ELK,Governor,,NOL,Teri Ann Hourihan,1
+Navajo,ELK,Governor,,,Write-in,0
+Navajo,ELK,Governor,,,Over Votes,0
+Navajo,ELK,Governor,,,Under Votes,0
+Navajo,WOODLAND,Governor,,REP,Andy Biggs,2979
+Navajo,WOODLAND,Governor,,DEM,Katie Hobbs,1696
+Navajo,WOODLAND,Governor,,GRN,Risa Lombardo,37
+Navajo,WOODLAND,Governor,,NOL,Teri Ann Hourihan,42
+Navajo,WOODLAND,Governor,,,Write-in,3
+Navajo,WOODLAND,Governor,,,Over Votes,9
+Navajo,WOODLAND,Governor,,,Under Votes,48
+Navajo,RED BUTTE,State Senate,6,DEM,Jamescita Peshlakai,4183
+Navajo,RED BUTTE,State Senate,6,REP,Lloyd Johnson,575
+Navajo,RED BUTTE,State Senate,6,,Write-in,21
+Navajo,RED BUTTE,State Senate,6,,Over Votes,3
+Navajo,RED BUTTE,State Senate,6,,Under Votes,77
+Navajo,STONE BUTTE,State Senate,6,DEM,Jamescita Peshlakai,1118
+Navajo,STONE BUTTE,State Senate,6,REP,Lloyd Johnson,91
+Navajo,STONE BUTTE,State Senate,6,,Write-in,9
+Navajo,STONE BUTTE,State Senate,6,,Over Votes,2
+Navajo,STONE BUTTE,State Senate,6,,Under Votes,27
+Navajo,BLACK BUTTES,State Senate,6,DEM,Jamescita Peshlakai,2134
+Navajo,BLACK BUTTES,State Senate,6,REP,Lloyd Johnson,332
+Navajo,BLACK BUTTES,State Senate,6,,Write-in,26
+Navajo,BLACK BUTTES,State Senate,6,,Over Votes,2
+Navajo,BLACK BUTTES,State Senate,6,,Under Votes,32
+Navajo,HUBBELL,State Senate,6,DEM,Jamescita Peshlakai,1517
+Navajo,HUBBELL,State Senate,6,REP,Lloyd Johnson,853
+Navajo,HUBBELL,State Senate,6,,Write-in,4
+Navajo,HUBBELL,State Senate,6,,Over Votes,1
+Navajo,HUBBELL,State Senate,6,,Under Votes,59
+Navajo,CEDAR VALLEY,State Senate,6,DEM,Jamescita Peshlakai,2026
+Navajo,CEDAR VALLEY,State Senate,6,REP,Lloyd Johnson,837
+Navajo,CEDAR VALLEY,State Senate,6,,Write-in,7
+Navajo,CEDAR VALLEY,State Senate,6,,Over Votes,0
+Navajo,CEDAR VALLEY,State Senate,6,,Under Votes,41
+Navajo,PAINTED DESERT,State Senate,6,DEM,Jamescita Peshlakai,348
+Navajo,PAINTED DESERT,State Senate,6,REP,Lloyd Johnson,368
+Navajo,PAINTED DESERT,State Senate,6,,Write-in,1
+Navajo,PAINTED DESERT,State Senate,6,,Over Votes,0
+Navajo,PAINTED DESERT,State Senate,6,,Under Votes,17
+Navajo,PALOMINO,State Senate,6,DEM,Jamescita Peshlakai,0
+Navajo,PALOMINO,State Senate,6,REP,Lloyd Johnson,0
+Navajo,PALOMINO,State Senate,6,,Write-in,0
+Navajo,PALOMINO,State Senate,6,,Over Votes,0
+Navajo,PALOMINO,State Senate,6,,Under Votes,0
+Navajo,SUNRISE,State Senate,6,DEM,Jamescita Peshlakai,2003
+Navajo,SUNRISE,State Senate,6,REP,Lloyd Johnson,242
+Navajo,SUNRISE,State Senate,6,,Write-in,4
+Navajo,SUNRISE,State Senate,6,,Over Votes,1
+Navajo,SUNRISE,State Senate,6,,Under Votes,30
+Navajo,CANYON BUTTE,State Senate,6,DEM,Jamescita Peshlakai,0
+Navajo,CANYON BUTTE,State Senate,6,REP,Lloyd Johnson,0
+Navajo,CANYON BUTTE,State Senate,6,,Write-in,0
+Navajo,CANYON BUTTE,State Senate,6,,Over Votes,0
+Navajo,CANYON BUTTE,State Senate,6,,Under Votes,0
+Navajo,MAVERIK,State Senate,7,REP,Wendy Rogers,12
+Navajo,MAVERIK,State Senate,7,DEM,"Michiel ""Mike"" Montiel",3
+Navajo,MAVERIK,State Senate,7,,Write-in,0
+Navajo,MAVERIK,State Senate,7,,Over Votes,0
+Navajo,MAVERIK,State Senate,7,,Under Votes,1
+Navajo,WILD HORSE,State Senate,7,REP,Wendy Rogers,3
+Navajo,WILD HORSE,State Senate,7,DEM,"Michiel ""Mike"" Montiel",0
+Navajo,WILD HORSE,State Senate,7,,Write-in,0
+Navajo,WILD HORSE,State Senate,7,,Over Votes,0
+Navajo,WILD HORSE,State Senate,7,,Under Votes,0
+Navajo,PIONEER,State Senate,7,REP,Wendy Rogers,5186
+Navajo,PIONEER,State Senate,7,DEM,"Michiel ""Mike"" Montiel",1036
+Navajo,PIONEER,State Senate,7,,Write-in,13
+Navajo,PIONEER,State Senate,7,,Over Votes,0
+Navajo,PIONEER,State Senate,7,,Under Votes,123
+Navajo,ANTELOPE,State Senate,7,REP,Wendy Rogers,175
+Navajo,ANTELOPE,State Senate,7,DEM,"Michiel ""Mike"" Montiel",47
+Navajo,ANTELOPE,State Senate,7,,Write-in,0
+Navajo,ANTELOPE,State Senate,7,,Over Votes,0
+Navajo,ANTELOPE,State Senate,7,,Under Votes,7
+Navajo,JUNIPER,State Senate,7,REP,Wendy Rogers,1319
+Navajo,JUNIPER,State Senate,7,DEM,"Michiel ""Mike"" Montiel",348
+Navajo,JUNIPER,State Senate,7,,Write-in,2
+Navajo,JUNIPER,State Senate,7,,Over Votes,0
+Navajo,JUNIPER,State Senate,7,,Under Votes,24
+Navajo,MOGOLLON,State Senate,7,REP,Wendy Rogers,1508
+Navajo,MOGOLLON,State Senate,7,DEM,"Michiel ""Mike"" Montiel",479
+Navajo,MOGOLLON,State Senate,7,,Write-in,2
+Navajo,MOGOLLON,State Senate,7,,Over Votes,0
+Navajo,MOGOLLON,State Senate,7,,Under Votes,15
+Navajo,BISON,State Senate,7,REP,Wendy Rogers,5317
+Navajo,BISON,State Senate,7,DEM,"Michiel ""Mike"" Montiel",1896
+Navajo,BISON,State Senate,7,,Write-in,5
+Navajo,BISON,State Senate,7,,Over Votes,0
+Navajo,BISON,State Senate,7,,Under Votes,118
+Navajo,SITGREAVES,State Senate,7,REP,Wendy Rogers,639
+Navajo,SITGREAVES,State Senate,7,DEM,"Michiel ""Mike"" Montiel",286
+Navajo,SITGREAVES,State Senate,7,,Write-in,1
+Navajo,SITGREAVES,State Senate,7,,Over Votes,0
+Navajo,SITGREAVES,State Senate,7,,Under Votes,15
+Navajo,ELK,State Senate,7,REP,Wendy Rogers,51
+Navajo,ELK,State Senate,7,DEM,"Michiel ""Mike"" Montiel",19
+Navajo,ELK,State Senate,7,,Write-in,0
+Navajo,ELK,State Senate,7,,Over Votes,0
+Navajo,ELK,State Senate,7,,Under Votes,0
+Navajo,WOODLAND,State Senate,7,REP,Wendy Rogers,3125
+Navajo,WOODLAND,State Senate,7,DEM,"Michiel ""Mike"" Montiel",1597
+Navajo,WOODLAND,State Senate,7,,Write-in,7
+Navajo,WOODLAND,State Senate,7,,Over Votes,1
+Navajo,WOODLAND,State Senate,7,,Under Votes,84
+Navajo,RED BUTTE,State Representative,6,DEM,Mae Peshlakai,3315
+Navajo,RED BUTTE,State Representative,6,DEM,Ian Teller,2940
+Navajo,RED BUTTE,State Representative,6,GRN,Brendan Trachsel,328
+Navajo,RED BUTTE,State Representative,6,,Write-in,32
+Navajo,RED BUTTE,State Representative,6,,Over Votes,2
+Navajo,RED BUTTE,State Representative,6,,Under Votes,3101
+Navajo,STONE BUTTE,State Representative,6,DEM,Mae Peshlakai,907
+Navajo,STONE BUTTE,State Representative,6,DEM,Ian Teller,773
+Navajo,STONE BUTTE,State Representative,6,GRN,Brendan Trachsel,47
+Navajo,STONE BUTTE,State Representative,6,,Write-in,6
+Navajo,STONE BUTTE,State Representative,6,,Over Votes,0
+Navajo,STONE BUTTE,State Representative,6,,Under Votes,761
+Navajo,BLACK BUTTES,State Representative,6,DEM,Mae Peshlakai,1799
+Navajo,BLACK BUTTES,State Representative,6,DEM,Ian Teller,1458
+Navajo,BLACK BUTTES,State Representative,6,GRN,Brendan Trachsel,193
+Navajo,BLACK BUTTES,State Representative,6,,Write-in,17
+Navajo,BLACK BUTTES,State Representative,6,,Over Votes,2
+Navajo,BLACK BUTTES,State Representative,6,,Under Votes,1583
+Navajo,HUBBELL,State Representative,6,DEM,Mae Peshlakai,1447
+Navajo,HUBBELL,State Representative,6,DEM,Ian Teller,1266
+Navajo,HUBBELL,State Representative,6,GRN,Brendan Trachsel,375
+Navajo,HUBBELL,State Representative,6,,Write-in,84
+Navajo,HUBBELL,State Representative,6,,Over Votes,0
+Navajo,HUBBELL,State Representative,6,,Under Votes,1696
+Navajo,CEDAR VALLEY,State Representative,6,DEM,Mae Peshlakai,1763
+Navajo,CEDAR VALLEY,State Representative,6,DEM,Ian Teller,1437
+Navajo,CEDAR VALLEY,State Representative,6,GRN,Brendan Trachsel,308
+Navajo,CEDAR VALLEY,State Representative,6,,Write-in,92
+Navajo,CEDAR VALLEY,State Representative,6,,Over Votes,2
+Navajo,CEDAR VALLEY,State Representative,6,,Under Votes,2220
+Navajo,PAINTED DESERT,State Representative,6,DEM,Mae Peshlakai,327
+Navajo,PAINTED DESERT,State Representative,6,DEM,Ian Teller,304
+Navajo,PAINTED DESERT,State Representative,6,GRN,Brendan Trachsel,107
+Navajo,PAINTED DESERT,State Representative,6,,Write-in,71
+Navajo,PAINTED DESERT,State Representative,6,,Over Votes,0
+Navajo,PAINTED DESERT,State Representative,6,,Under Votes,659
+Navajo,PALOMINO,State Representative,6,DEM,Mae Peshlakai,0
+Navajo,PALOMINO,State Representative,6,DEM,Ian Teller,0
+Navajo,PALOMINO,State Representative,6,GRN,Brendan Trachsel,0
+Navajo,PALOMINO,State Representative,6,,Write-in,0
+Navajo,PALOMINO,State Representative,6,,Over Votes,0
+Navajo,PALOMINO,State Representative,6,,Under Votes,0
+Navajo,SUNRISE,State Representative,6,DEM,Mae Peshlakai,1775
+Navajo,SUNRISE,State Representative,6,DEM,Ian Teller,1598
+Navajo,SUNRISE,State Representative,6,GRN,Brendan Trachsel,125
+Navajo,SUNRISE,State Representative,6,,Write-in,13
+Navajo,SUNRISE,State Representative,6,,Over Votes,2
+Navajo,SUNRISE,State Representative,6,,Under Votes,1047
+Navajo,CANYON BUTTE,State Representative,6,DEM,Mae Peshlakai,0
+Navajo,CANYON BUTTE,State Representative,6,DEM,Ian Teller,0
+Navajo,CANYON BUTTE,State Representative,6,GRN,Brendan Trachsel,0
+Navajo,CANYON BUTTE,State Representative,6,,Write-in,0
+Navajo,CANYON BUTTE,State Representative,6,,Over Votes,0
+Navajo,CANYON BUTTE,State Representative,6,,Under Votes,0
+Navajo,MAVERIK,State Representative,7,REP,"Walter ""Walt"" Blackman",12
+Navajo,MAVERIK,State Representative,7,REP,David Cook Sr.,10
+Navajo,MAVERIK,State Representative,7,DEM,"Samuel ""Sam"" Martin",3
+Navajo,MAVERIK,State Representative,7,GRN,Richard Grayson,0
+Navajo,MAVERIK,State Representative,7,,Write-in,0
+Navajo,MAVERIK,State Representative,7,,Over Votes,0
+Navajo,MAVERIK,State Representative,7,,Under Votes,7
+Navajo,WILD HORSE,State Representative,7,REP,"Walter ""Walt"" Blackman",2
+Navajo,WILD HORSE,State Representative,7,REP,David Cook Sr.,2
+Navajo,WILD HORSE,State Representative,7,DEM,"Samuel ""Sam"" Martin",0
+Navajo,WILD HORSE,State Representative,7,GRN,Richard Grayson,0
+Navajo,WILD HORSE,State Representative,7,,Write-in,0
+Navajo,WILD HORSE,State Representative,7,,Over Votes,0
+Navajo,WILD HORSE,State Representative,7,,Under Votes,2
+Navajo,PIONEER,State Representative,7,REP,"Walter ""Walt"" Blackman",5125
+Navajo,PIONEER,State Representative,7,REP,David Cook Sr.,4658
+Navajo,PIONEER,State Representative,7,DEM,"Samuel ""Sam"" Martin",918
+Navajo,PIONEER,State Representative,7,GRN,Richard Grayson,427
+Navajo,PIONEER,State Representative,7,,Write-in,8
+Navajo,PIONEER,State Representative,7,,Over Votes,2
+Navajo,PIONEER,State Representative,7,,Under Votes,1578
+Navajo,ANTELOPE,State Representative,7,REP,"Walter ""Walt"" Blackman",181
+Navajo,ANTELOPE,State Representative,7,REP,David Cook Sr.,159
+Navajo,ANTELOPE,State Representative,7,DEM,"Samuel ""Sam"" Martin",41
+Navajo,ANTELOPE,State Representative,7,GRN,Richard Grayson,14
+Navajo,ANTELOPE,State Representative,7,,Write-in,0
+Navajo,ANTELOPE,State Representative,7,,Over Votes,0
+Navajo,ANTELOPE,State Representative,7,,Under Votes,63
+Navajo,JUNIPER,State Representative,7,REP,"Walter ""Walt"" Blackman",1214
+Navajo,JUNIPER,State Representative,7,REP,David Cook Sr.,1117
+Navajo,JUNIPER,State Representative,7,DEM,"Samuel ""Sam"" Martin",321
+Navajo,JUNIPER,State Representative,7,GRN,Richard Grayson,144
+Navajo,JUNIPER,State Representative,7,,Write-in,4
+Navajo,JUNIPER,State Representative,7,,Over Votes,0
+Navajo,JUNIPER,State Representative,7,,Under Votes,586
+Navajo,MOGOLLON,State Representative,7,REP,"Walter ""Walt"" Blackman",1433
+Navajo,MOGOLLON,State Representative,7,REP,David Cook Sr.,1353
+Navajo,MOGOLLON,State Representative,7,DEM,"Samuel ""Sam"" Martin",443
+Navajo,MOGOLLON,State Representative,7,GRN,Richard Grayson,189
+Navajo,MOGOLLON,State Representative,7,,Write-in,0
+Navajo,MOGOLLON,State Representative,7,,Over Votes,0
+Navajo,MOGOLLON,State Representative,7,,Under Votes,590
+Navajo,BISON,State Representative,7,REP,"Walter ""Walt"" Blackman",4913
+Navajo,BISON,State Representative,7,REP,David Cook Sr.,4893
+Navajo,BISON,State Representative,7,DEM,"Samuel ""Sam"" Martin",1754
+Navajo,BISON,State Representative,7,GRN,Richard Grayson,713
+Navajo,BISON,State Representative,7,,Write-in,7
+Navajo,BISON,State Representative,7,,Over Votes,2
+Navajo,BISON,State Representative,7,,Under Votes,2390
+Navajo,SITGREAVES,State Representative,7,REP,"Walter ""Walt"" Blackman",613
+Navajo,SITGREAVES,State Representative,7,REP,David Cook Sr.,542
+Navajo,SITGREAVES,State Representative,7,DEM,"Samuel ""Sam"" Martin",263
+Navajo,SITGREAVES,State Representative,7,GRN,Richard Grayson,107
+Navajo,SITGREAVES,State Representative,7,,Write-in,0
+Navajo,SITGREAVES,State Representative,7,,Over Votes,0
+Navajo,SITGREAVES,State Representative,7,,Under Votes,357
+Navajo,ELK,State Representative,7,REP,"Walter ""Walt"" Blackman",46
+Navajo,ELK,State Representative,7,REP,David Cook Sr.,42
+Navajo,ELK,State Representative,7,DEM,"Samuel ""Sam"" Martin",17
+Navajo,ELK,State Representative,7,GRN,Richard Grayson,5
+Navajo,ELK,State Representative,7,,Write-in,0
+Navajo,ELK,State Representative,7,,Over Votes,0
+Navajo,ELK,State Representative,7,,Under Votes,30
+Navajo,WOODLAND,State Representative,7,REP,"Walter ""Walt"" Blackman",2903
+Navajo,WOODLAND,State Representative,7,REP,David Cook Sr.,2891
+Navajo,WOODLAND,State Representative,7,DEM,"Samuel ""Sam"" Martin",1495
+Navajo,WOODLAND,State Representative,7,GRN,Richard Grayson,613
+Navajo,WOODLAND,State Representative,7,,Write-in,7
+Navajo,WOODLAND,State Representative,7,,Over Votes,2
+Navajo,WOODLAND,State Representative,7,,Under Votes,1717
+Navajo,RED BUTTE,Secretary of State,,REP,Alexander Kolodin,574
+Navajo,RED BUTTE,Secretary of State,,DEM,Adrian Fontes,3924
+Navajo,RED BUTTE,Secretary of State,,GRN,Duwayne Collier,186
+Navajo,RED BUTTE,Secretary of State,,,Write-in,11
+Navajo,RED BUTTE,Secretary of State,,,Over Votes,5
+Navajo,RED BUTTE,Secretary of State,,,Under Votes,159
+Navajo,STONE BUTTE,Secretary of State,,REP,Alexander Kolodin,84
+Navajo,STONE BUTTE,Secretary of State,,DEM,Adrian Fontes,1097
+Navajo,STONE BUTTE,Secretary of State,,GRN,Duwayne Collier,17
+Navajo,STONE BUTTE,Secretary of State,,,Write-in,2
+Navajo,STONE BUTTE,Secretary of State,,,Over Votes,1
+Navajo,STONE BUTTE,Secretary of State,,,Under Votes,46
+Navajo,BLACK BUTTES,Secretary of State,,REP,Alexander Kolodin,344
+Navajo,BLACK BUTTES,Secretary of State,,DEM,Adrian Fontes,2010
+Navajo,BLACK BUTTES,Secretary of State,,GRN,Duwayne Collier,101
+Navajo,BLACK BUTTES,Secretary of State,,,Write-in,3
+Navajo,BLACK BUTTES,Secretary of State,,,Over Votes,4
+Navajo,BLACK BUTTES,Secretary of State,,,Under Votes,64
+Navajo,HUBBELL,Secretary of State,,REP,Alexander Kolodin,809
+Navajo,HUBBELL,Secretary of State,,DEM,Adrian Fontes,1490
+Navajo,HUBBELL,Secretary of State,,GRN,Duwayne Collier,53
+Navajo,HUBBELL,Secretary of State,,,Write-in,2
+Navajo,HUBBELL,Secretary of State,,,Over Votes,2
+Navajo,HUBBELL,Secretary of State,,,Under Votes,78
+Navajo,CEDAR VALLEY,Secretary of State,,REP,Alexander Kolodin,785
+Navajo,CEDAR VALLEY,Secretary of State,,DEM,Adrian Fontes,1935
+Navajo,CEDAR VALLEY,Secretary of State,,GRN,Duwayne Collier,95
+Navajo,CEDAR VALLEY,Secretary of State,,,Write-in,7
+Navajo,CEDAR VALLEY,Secretary of State,,,Over Votes,7
+Navajo,CEDAR VALLEY,Secretary of State,,,Under Votes,82
+Navajo,PAINTED DESERT,Secretary of State,,REP,Alexander Kolodin,338
+Navajo,PAINTED DESERT,Secretary of State,,DEM,Adrian Fontes,315
+Navajo,PAINTED DESERT,Secretary of State,,GRN,Duwayne Collier,56
+Navajo,PAINTED DESERT,Secretary of State,,,Write-in,0
+Navajo,PAINTED DESERT,Secretary of State,,,Over Votes,0
+Navajo,PAINTED DESERT,Secretary of State,,,Under Votes,25
+Navajo,PALOMINO,Secretary of State,,REP,Alexander Kolodin,0
+Navajo,PALOMINO,Secretary of State,,DEM,Adrian Fontes,0
+Navajo,PALOMINO,Secretary of State,,GRN,Duwayne Collier,0
+Navajo,PALOMINO,Secretary of State,,,Write-in,0
+Navajo,PALOMINO,Secretary of State,,,Over Votes,0
+Navajo,PALOMINO,Secretary of State,,,Under Votes,0
+Navajo,MAVERIK,Secretary of State,,REP,Alexander Kolodin,12
+Navajo,MAVERIK,Secretary of State,,DEM,Adrian Fontes,3
+Navajo,MAVERIK,Secretary of State,,GRN,Duwayne Collier,0
+Navajo,MAVERIK,Secretary of State,,,Write-in,0
+Navajo,MAVERIK,Secretary of State,,,Over Votes,0
+Navajo,MAVERIK,Secretary of State,,,Under Votes,1
+Navajo,WILD HORSE,Secretary of State,,REP,Alexander Kolodin,3
+Navajo,WILD HORSE,Secretary of State,,DEM,Adrian Fontes,0
+Navajo,WILD HORSE,Secretary of State,,GRN,Duwayne Collier,0
+Navajo,WILD HORSE,Secretary of State,,,Write-in,0
+Navajo,WILD HORSE,Secretary of State,,,Over Votes,0
+Navajo,WILD HORSE,Secretary of State,,,Under Votes,0
+Navajo,PIONEER,Secretary of State,,REP,Alexander Kolodin,5004
+Navajo,PIONEER,Secretary of State,,DEM,Adrian Fontes,1090
+Navajo,PIONEER,Secretary of State,,GRN,Duwayne Collier,98
+Navajo,PIONEER,Secretary of State,,,Write-in,8
+Navajo,PIONEER,Secretary of State,,,Over Votes,1
+Navajo,PIONEER,Secretary of State,,,Under Votes,157
+Navajo,ANTELOPE,Secretary of State,,REP,Alexander Kolodin,175
+Navajo,ANTELOPE,Secretary of State,,DEM,Adrian Fontes,46
+Navajo,ANTELOPE,Secretary of State,,GRN,Duwayne Collier,2
+Navajo,ANTELOPE,Secretary of State,,,Write-in,0
+Navajo,ANTELOPE,Secretary of State,,,Over Votes,0
+Navajo,ANTELOPE,Secretary of State,,,Under Votes,6
+Navajo,JUNIPER,Secretary of State,,REP,Alexander Kolodin,1281
+Navajo,JUNIPER,Secretary of State,,DEM,Adrian Fontes,333
+Navajo,JUNIPER,Secretary of State,,GRN,Duwayne Collier,39
+Navajo,JUNIPER,Secretary of State,,,Write-in,2
+Navajo,JUNIPER,Secretary of State,,,Over Votes,0
+Navajo,JUNIPER,Secretary of State,,,Under Votes,38
+Navajo,MOGOLLON,Secretary of State,,REP,Alexander Kolodin,1443
+Navajo,MOGOLLON,Secretary of State,,DEM,Adrian Fontes,498
+Navajo,MOGOLLON,Secretary of State,,GRN,Duwayne Collier,29
+Navajo,MOGOLLON,Secretary of State,,,Write-in,0
+Navajo,MOGOLLON,Secretary of State,,,Over Votes,0
+Navajo,MOGOLLON,Secretary of State,,,Under Votes,34
+Navajo,BISON,Secretary of State,,REP,Alexander Kolodin,5108
+Navajo,BISON,Secretary of State,,DEM,Adrian Fontes,1918
+Navajo,BISON,Secretary of State,,GRN,Duwayne Collier,121
+Navajo,BISON,Secretary of State,,,Write-in,3
+Navajo,BISON,Secretary of State,,,Over Votes,0
+Navajo,BISON,Secretary of State,,,Under Votes,186
+Navajo,SITGREAVES,Secretary of State,,REP,Alexander Kolodin,627
+Navajo,SITGREAVES,Secretary of State,,DEM,Adrian Fontes,278
+Navajo,SITGREAVES,Secretary of State,,GRN,Duwayne Collier,14
+Navajo,SITGREAVES,Secretary of State,,,Write-in,1
+Navajo,SITGREAVES,Secretary of State,,,Over Votes,0
+Navajo,SITGREAVES,Secretary of State,,,Under Votes,21
+Navajo,SUNRISE,Secretary of State,,REP,Alexander Kolodin,213
+Navajo,SUNRISE,Secretary of State,,DEM,Adrian Fontes,1971
+Navajo,SUNRISE,Secretary of State,,GRN,Duwayne Collier,41
+Navajo,SUNRISE,Secretary of State,,,Write-in,3
+Navajo,SUNRISE,Secretary of State,,,Over Votes,4
+Navajo,SUNRISE,Secretary of State,,,Under Votes,48
+Navajo,CANYON BUTTE,Secretary of State,,REP,Alexander Kolodin,0
+Navajo,CANYON BUTTE,Secretary of State,,DEM,Adrian Fontes,0
+Navajo,CANYON BUTTE,Secretary of State,,GRN,Duwayne Collier,0
+Navajo,CANYON BUTTE,Secretary of State,,,Write-in,0
+Navajo,CANYON BUTTE,Secretary of State,,,Over Votes,0
+Navajo,CANYON BUTTE,Secretary of State,,,Under Votes,0
+Navajo,ELK,Secretary of State,,REP,Alexander Kolodin,52
+Navajo,ELK,Secretary of State,,DEM,Adrian Fontes,16
+Navajo,ELK,Secretary of State,,GRN,Duwayne Collier,1
+Navajo,ELK,Secretary of State,,,Write-in,0
+Navajo,ELK,Secretary of State,,,Over Votes,0
+Navajo,ELK,Secretary of State,,,Under Votes,1
+Navajo,WOODLAND,Secretary of State,,REP,Alexander Kolodin,3013
+Navajo,WOODLAND,Secretary of State,,DEM,Adrian Fontes,1624
+Navajo,WOODLAND,Secretary of State,,GRN,Duwayne Collier,53
+Navajo,WOODLAND,Secretary of State,,,Write-in,1
+Navajo,WOODLAND,Secretary of State,,,Over Votes,3
+Navajo,WOODLAND,Secretary of State,,,Under Votes,120
+Navajo,RED BUTTE,Attorney General,,REP,Warren Petersen,680
+Navajo,RED BUTTE,Attorney General,,DEM,Kris Mayes,4025
+Navajo,RED BUTTE,Attorney General,,,Write-in,14
+Navajo,RED BUTTE,Attorney General,,,Over Votes,2
+Navajo,RED BUTTE,Attorney General,,,Under Votes,138
+Navajo,STONE BUTTE,Attorney General,,REP,Warren Petersen,112
+Navajo,STONE BUTTE,Attorney General,,DEM,Kris Mayes,1081
+Navajo,STONE BUTTE,Attorney General,,,Write-in,3
+Navajo,STONE BUTTE,Attorney General,,,Over Votes,0
+Navajo,STONE BUTTE,Attorney General,,,Under Votes,51
+Navajo,BLACK BUTTES,Attorney General,,REP,Warren Petersen,401
+Navajo,BLACK BUTTES,Attorney General,,DEM,Kris Mayes,2066
+Navajo,BLACK BUTTES,Attorney General,,,Write-in,2
+Navajo,BLACK BUTTES,Attorney General,,,Over Votes,3
+Navajo,BLACK BUTTES,Attorney General,,,Under Votes,54
+Navajo,HUBBELL,Attorney General,,REP,Warren Petersen,855
+Navajo,HUBBELL,Attorney General,,DEM,Kris Mayes,1500
+Navajo,HUBBELL,Attorney General,,,Write-in,5
+Navajo,HUBBELL,Attorney General,,,Over Votes,2
+Navajo,HUBBELL,Attorney General,,,Under Votes,72
+Navajo,CEDAR VALLEY,Attorney General,,REP,Warren Petersen,855
+Navajo,CEDAR VALLEY,Attorney General,,DEM,Kris Mayes,1972
+Navajo,CEDAR VALLEY,Attorney General,,,Write-in,4
+Navajo,CEDAR VALLEY,Attorney General,,,Over Votes,1
+Navajo,CEDAR VALLEY,Attorney General,,,Under Votes,79
+Navajo,PAINTED DESERT,Attorney General,,REP,Warren Petersen,361
+Navajo,PAINTED DESERT,Attorney General,,DEM,Kris Mayes,355
+Navajo,PAINTED DESERT,Attorney General,,,Write-in,2
+Navajo,PAINTED DESERT,Attorney General,,,Over Votes,0
+Navajo,PAINTED DESERT,Attorney General,,,Under Votes,16
+Navajo,PALOMINO,Attorney General,,REP,Warren Petersen,0
+Navajo,PALOMINO,Attorney General,,DEM,Kris Mayes,0
+Navajo,PALOMINO,Attorney General,,,Write-in,0
+Navajo,PALOMINO,Attorney General,,,Over Votes,0
+Navajo,PALOMINO,Attorney General,,,Under Votes,0
+Navajo,MAVERIK,Attorney General,,REP,Warren Petersen,12
+Navajo,MAVERIK,Attorney General,,DEM,Kris Mayes,3
+Navajo,MAVERIK,Attorney General,,,Write-in,0
+Navajo,MAVERIK,Attorney General,,,Over Votes,0
+Navajo,MAVERIK,Attorney General,,,Under Votes,1
+Navajo,WILD HORSE,Attorney General,,REP,Warren Petersen,3
+Navajo,WILD HORSE,Attorney General,,DEM,Kris Mayes,0
+Navajo,WILD HORSE,Attorney General,,,Write-in,0
+Navajo,WILD HORSE,Attorney General,,,Over Votes,0
+Navajo,WILD HORSE,Attorney General,,,Under Votes,0
+Navajo,PIONEER,Attorney General,,REP,Warren Petersen,5155
+Navajo,PIONEER,Attorney General,,DEM,Kris Mayes,1062
+Navajo,PIONEER,Attorney General,,,Write-in,5
+Navajo,PIONEER,Attorney General,,,Over Votes,2
+Navajo,PIONEER,Attorney General,,,Under Votes,134
+Navajo,ANTELOPE,Attorney General,,REP,Warren Petersen,178
+Navajo,ANTELOPE,Attorney General,,DEM,Kris Mayes,49
+Navajo,ANTELOPE,Attorney General,,,Write-in,0
+Navajo,ANTELOPE,Attorney General,,,Over Votes,0
+Navajo,ANTELOPE,Attorney General,,,Under Votes,2
+Navajo,JUNIPER,Attorney General,,REP,Warren Petersen,1312
+Navajo,JUNIPER,Attorney General,,DEM,Kris Mayes,345
+Navajo,JUNIPER,Attorney General,,,Write-in,3
+Navajo,JUNIPER,Attorney General,,,Over Votes,0
+Navajo,JUNIPER,Attorney General,,,Under Votes,33
+Navajo,MOGOLLON,Attorney General,,REP,Warren Petersen,1468
+Navajo,MOGOLLON,Attorney General,,DEM,Kris Mayes,502
+Navajo,MOGOLLON,Attorney General,,,Write-in,2
+Navajo,MOGOLLON,Attorney General,,,Over Votes,0
+Navajo,MOGOLLON,Attorney General,,,Under Votes,32
+Navajo,BISON,Attorney General,,REP,Warren Petersen,5190
+Navajo,BISON,Attorney General,,DEM,Kris Mayes,1968
+Navajo,BISON,Attorney General,,,Write-in,3
+Navajo,BISON,Attorney General,,,Over Votes,0
+Navajo,BISON,Attorney General,,,Under Votes,175
+Navajo,SITGREAVES,Attorney General,,REP,Warren Petersen,633
+Navajo,SITGREAVES,Attorney General,,DEM,Kris Mayes,290
+Navajo,SITGREAVES,Attorney General,,,Write-in,1
+Navajo,SITGREAVES,Attorney General,,,Over Votes,0
+Navajo,SITGREAVES,Attorney General,,,Under Votes,17
+Navajo,SUNRISE,Attorney General,,REP,Warren Petersen,255
+Navajo,SUNRISE,Attorney General,,DEM,Kris Mayes,1982
+Navajo,SUNRISE,Attorney General,,,Write-in,4
+Navajo,SUNRISE,Attorney General,,,Over Votes,0
+Navajo,SUNRISE,Attorney General,,,Under Votes,39
+Navajo,CANYON BUTTE,Attorney General,,REP,Warren Petersen,0
+Navajo,CANYON BUTTE,Attorney General,,DEM,Kris Mayes,0
+Navajo,CANYON BUTTE,Attorney General,,,Write-in,0
+Navajo,CANYON BUTTE,Attorney General,,,Over Votes,0
+Navajo,CANYON BUTTE,Attorney General,,,Under Votes,0
+Navajo,ELK,Attorney General,,REP,Warren Petersen,51
+Navajo,ELK,Attorney General,,DEM,Kris Mayes,18
+Navajo,ELK,Attorney General,,,Write-in,0
+Navajo,ELK,Attorney General,,,Over Votes,0
+Navajo,ELK,Attorney General,,,Under Votes,1
+Navajo,WOODLAND,Attorney General,,REP,Warren Petersen,3068
+Navajo,WOODLAND,Attorney General,,DEM,Kris Mayes,1631
+Navajo,WOODLAND,Attorney General,,,Write-in,4
+Navajo,WOODLAND,Attorney General,,,Over Votes,0
+Navajo,WOODLAND,Attorney General,,,Under Votes,111
+Navajo,RED BUTTE,State Treasurer,,REP,Elijah Norton,732
+Navajo,RED BUTTE,State Treasurer,,DEM,Nick Mansour,3931
+Navajo,RED BUTTE,State Treasurer,,,Write-in,16
+Navajo,RED BUTTE,State Treasurer,,,Over Votes,0
+Navajo,RED BUTTE,State Treasurer,,,Under Votes,180
+Navajo,STONE BUTTE,State Treasurer,,REP,Elijah Norton,130
+Navajo,STONE BUTTE,State Treasurer,,DEM,Nick Mansour,1063
+Navajo,STONE BUTTE,State Treasurer,,,Write-in,3
+Navajo,STONE BUTTE,State Treasurer,,,Over Votes,0
+Navajo,STONE BUTTE,State Treasurer,,,Under Votes,11
+Navajo,BLACK BUTTES,State Treasurer,,REP,Elijah Norton,410
+Navajo,BLACK BUTTES,State Treasurer,,DEM,Nick Mansour,2029
+Navajo,BLACK BUTTES,State Treasurer,,,Write-in,13
+Navajo,BLACK BUTTES,State Treasurer,,,Over Votes,1
+Navajo,BLACK BUTTES,State Treasurer,,,Under Votes,73
+Navajo,HUBBELL,State Treasurer,,REP,Elijah Norton,875
+Navajo,HUBBELL,State Treasurer,,DEM,Nick Mansour,1452
+Navajo,HUBBELL,State Treasurer,,,Write-in,10
+Navajo,HUBBELL,State Treasurer,,,Over Votes,0
+Navajo,HUBBELL,State Treasurer,,,Under Votes,97
+Navajo,CEDAR VALLEY,State Treasurer,,REP,Elijah Norton,883
+Navajo,CEDAR VALLEY,State Treasurer,,DEM,Nick Mansour,1922
+Navajo,CEDAR VALLEY,State Treasurer,,,Write-in,10
+Navajo,CEDAR VALLEY,State Treasurer,,,Over Votes,1
+Navajo,CEDAR VALLEY,State Treasurer,,,Under Votes,95
+Navajo,PAINTED DESERT,State Treasurer,,REP,Elijah Norton,374
+Navajo,PAINTED DESERT,State Treasurer,,DEM,Nick Mansour,332
+Navajo,PAINTED DESERT,State Treasurer,,,Write-in,1
+Navajo,PAINTED DESERT,State Treasurer,,,Over Votes,0
+Navajo,PAINTED DESERT,State Treasurer,,,Under Votes,27
+Navajo,PALOMINO,State Treasurer,,REP,Elijah Norton,0
+Navajo,PALOMINO,State Treasurer,,DEM,Nick Mansour,0
+Navajo,PALOMINO,State Treasurer,,,Write-in,0
+Navajo,PALOMINO,State Treasurer,,,Over Votes,0
+Navajo,PALOMINO,State Treasurer,,,Under Votes,0
+Navajo,MAVERIK,State Treasurer,,REP,Elijah Norton,12
+Navajo,MAVERIK,State Treasurer,,DEM,Nick Mansour,3
+Navajo,MAVERIK,State Treasurer,,,Write-in,0
+Navajo,MAVERIK,State Treasurer,,,Over Votes,0
+Navajo,MAVERIK,State Treasurer,,,Under Votes,1
+Navajo,WILD HORSE,State Treasurer,,REP,Elijah Norton,3
+Navajo,WILD HORSE,State Treasurer,,DEM,Nick Mansour,0
+Navajo,WILD HORSE,State Treasurer,,,Write-in,0
+Navajo,WILD HORSE,State Treasurer,,,Over Votes,0
+Navajo,WILD HORSE,State Treasurer,,,Under Votes,0
+Navajo,PIONEER,State Treasurer,,REP,Elijah Norton,5196
+Navajo,PIONEER,State Treasurer,,DEM,Nick Mansour,979
+Navajo,PIONEER,State Treasurer,,,Write-in,5
+Navajo,PIONEER,State Treasurer,,,Over Votes,0
+Navajo,PIONEER,State Treasurer,,,Under Votes,178
+Navajo,ANTELOPE,State Treasurer,,REP,Elijah Norton,183
+Navajo,ANTELOPE,State Treasurer,,DEM,Nick Mansour,40
+Navajo,ANTELOPE,State Treasurer,,,Write-in,0
+Navajo,ANTELOPE,State Treasurer,,,Over Votes,0
+Navajo,ANTELOPE,State Treasurer,,,Under Votes,6
+Navajo,JUNIPER,State Treasurer,,REP,Elijah Norton,1320
+Navajo,JUNIPER,State Treasurer,,DEM,Nick Mansour,327
+Navajo,JUNIPER,State Treasurer,,,Write-in,1
+Navajo,JUNIPER,State Treasurer,,,Over Votes,0
+Navajo,JUNIPER,State Treasurer,,,Under Votes,45
+Navajo,MOGOLLON,State Treasurer,,REP,Elijah Norton,1489
+Navajo,MOGOLLON,State Treasurer,,DEM,Nick Mansour,466
+Navajo,MOGOLLON,State Treasurer,,,Write-in,3
+Navajo,MOGOLLON,State Treasurer,,,Over Votes,0
+Navajo,MOGOLLON,State Treasurer,,,Under Votes,46
+Navajo,BISON,State Treasurer,,REP,Elijah Norton,5303
+Navajo,BISON,State Treasurer,,DEM,Nick Mansour,1795
+Navajo,BISON,State Treasurer,,,Write-in,5
+Navajo,BISON,State Treasurer,,,Over Votes,0
+Navajo,BISON,State Treasurer,,,Under Votes,233
+Navajo,SITGREAVES,State Treasurer,,REP,Elijah Norton,645
+Navajo,SITGREAVES,State Treasurer,,DEM,Nick Mansour,270
+Navajo,SITGREAVES,State Treasurer,,,Write-in,1
+Navajo,SITGREAVES,State Treasurer,,,Over Votes,0
+Navajo,SITGREAVES,State Treasurer,,,Under Votes,25
+Navajo,SUNRISE,State Treasurer,,REP,Elijah Norton,254
+Navajo,SUNRISE,State Treasurer,,DEM,Nick Mansour,1963
+Navajo,SUNRISE,State Treasurer,,,Write-in,6
+Navajo,SUNRISE,State Treasurer,,,Over Votes,1
+Navajo,SUNRISE,State Treasurer,,,Under Votes,56
+Navajo,CANYON BUTTE,State Treasurer,,REP,Elijah Norton,0
+Navajo,CANYON BUTTE,State Treasurer,,DEM,Nick Mansour,0
+Navajo,CANYON BUTTE,State Treasurer,,,Write-in,0
+Navajo,CANYON BUTTE,State Treasurer,,,Over Votes,0
+Navajo,CANYON BUTTE,State Treasurer,,,Under Votes,0
+Navajo,ELK,State Treasurer,,REP,Elijah Norton,52
+Navajo,ELK,State Treasurer,,DEM,Nick Mansour,17
+Navajo,ELK,State Treasurer,,,Write-in,0
+Navajo,ELK,State Treasurer,,,Over Votes,0
+Navajo,ELK,State Treasurer,,,Under Votes,1
+Navajo,WOODLAND,State Treasurer,,REP,Elijah Norton,3130
+Navajo,WOODLAND,State Treasurer,,DEM,Nick Mansour,1524
+Navajo,WOODLAND,State Treasurer,,,Write-in,3
+Navajo,WOODLAND,State Treasurer,,,Over Votes,1
+Navajo,WOODLAND,State Treasurer,,,Under Votes,196
+Navajo,RED BUTTE,Superintendent of Public Instruction,,REP,Kimberly Yee,752
+Navajo,RED BUTTE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,3940
+Navajo,RED BUTTE,Superintendent of Public Instruction,,,Write-in,13
+Navajo,RED BUTTE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,RED BUTTE,Superintendent of Public Instruction,,,Under Votes,154
+Navajo,STONE BUTTE,Superintendent of Public Instruction,,REP,Kimberly Yee,131
+Navajo,STONE BUTTE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1056
+Navajo,STONE BUTTE,Superintendent of Public Instruction,,,Write-in,3
+Navajo,STONE BUTTE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,STONE BUTTE,Superintendent of Public Instruction,,,Under Votes,57
+Navajo,BLACK BUTTES,Superintendent of Public Instruction,,REP,Kimberly Yee,437
+Navajo,BLACK BUTTES,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,2019
+Navajo,BLACK BUTTES,Superintendent of Public Instruction,,,Write-in,7
+Navajo,BLACK BUTTES,Superintendent of Public Instruction,,,Over Votes,1
+Navajo,BLACK BUTTES,Superintendent of Public Instruction,,,Under Votes,62
+Navajo,HUBBELL,Superintendent of Public Instruction,,REP,Kimberly Yee,855
+Navajo,HUBBELL,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1487
+Navajo,HUBBELL,Superintendent of Public Instruction,,,Write-in,7
+Navajo,HUBBELL,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,HUBBELL,Superintendent of Public Instruction,,,Under Votes,85
+Navajo,CEDAR VALLEY,Superintendent of Public Instruction,,REP,Kimberly Yee,885
+Navajo,CEDAR VALLEY,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1934
+Navajo,CEDAR VALLEY,Superintendent of Public Instruction,,,Write-in,7
+Navajo,CEDAR VALLEY,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,CEDAR VALLEY,Superintendent of Public Instruction,,,Under Votes,85
+Navajo,PAINTED DESERT,Superintendent of Public Instruction,,REP,Kimberly Yee,371
+Navajo,PAINTED DESERT,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,339
+Navajo,PAINTED DESERT,Superintendent of Public Instruction,,,Write-in,3
+Navajo,PAINTED DESERT,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,PAINTED DESERT,Superintendent of Public Instruction,,,Under Votes,21
+Navajo,PALOMINO,Superintendent of Public Instruction,,REP,Kimberly Yee,0
+Navajo,PALOMINO,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,0
+Navajo,PALOMINO,Superintendent of Public Instruction,,,Write-in,0
+Navajo,PALOMINO,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,PALOMINO,Superintendent of Public Instruction,,,Under Votes,0
+Navajo,MAVERIK,Superintendent of Public Instruction,,REP,Kimberly Yee,12
+Navajo,MAVERIK,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,3
+Navajo,MAVERIK,Superintendent of Public Instruction,,,Write-in,0
+Navajo,MAVERIK,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,MAVERIK,Superintendent of Public Instruction,,,Under Votes,1
+Navajo,WILD HORSE,Superintendent of Public Instruction,,REP,Kimberly Yee,3
+Navajo,WILD HORSE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,0
+Navajo,WILD HORSE,Superintendent of Public Instruction,,,Write-in,0
+Navajo,WILD HORSE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,WILD HORSE,Superintendent of Public Instruction,,,Under Votes,0
+Navajo,PIONEER,Superintendent of Public Instruction,,REP,Kimberly Yee,5202
+Navajo,PIONEER,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,996
+Navajo,PIONEER,Superintendent of Public Instruction,,,Write-in,14
+Navajo,PIONEER,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,PIONEER,Superintendent of Public Instruction,,,Under Votes,146
+Navajo,ANTELOPE,Superintendent of Public Instruction,,REP,Kimberly Yee,181
+Navajo,ANTELOPE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,43
+Navajo,ANTELOPE,Superintendent of Public Instruction,,,Write-in,0
+Navajo,ANTELOPE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,ANTELOPE,Superintendent of Public Instruction,,,Under Votes,5
+Navajo,JUNIPER,Superintendent of Public Instruction,,REP,Kimberly Yee,1299
+Navajo,JUNIPER,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,337
+Navajo,JUNIPER,Superintendent of Public Instruction,,,Write-in,8
+Navajo,JUNIPER,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,JUNIPER,Superintendent of Public Instruction,,,Under Votes,49
+Navajo,MOGOLLON,Superintendent of Public Instruction,,REP,Kimberly Yee,1507
+Navajo,MOGOLLON,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,457
+Navajo,MOGOLLON,Superintendent of Public Instruction,,,Write-in,2
+Navajo,MOGOLLON,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,MOGOLLON,Superintendent of Public Instruction,,,Under Votes,38
+Navajo,BISON,Superintendent of Public Instruction,,REP,Kimberly Yee,5310
+Navajo,BISON,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1817
+Navajo,BISON,Superintendent of Public Instruction,,,Write-in,5
+Navajo,BISON,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,BISON,Superintendent of Public Instruction,,,Under Votes,204
+Navajo,SITGREAVES,Superintendent of Public Instruction,,REP,Kimberly Yee,647
+Navajo,SITGREAVES,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,272
+Navajo,SITGREAVES,Superintendent of Public Instruction,,,Write-in,2
+Navajo,SITGREAVES,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,SITGREAVES,Superintendent of Public Instruction,,,Under Votes,20
+Navajo,SUNRISE,Superintendent of Public Instruction,,REP,Kimberly Yee,251
+Navajo,SUNRISE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1976
+Navajo,SUNRISE,Superintendent of Public Instruction,,,Write-in,7
+Navajo,SUNRISE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,SUNRISE,Superintendent of Public Instruction,,,Under Votes,46
+Navajo,CANYON BUTTE,Superintendent of Public Instruction,,REP,Kimberly Yee,0
+Navajo,CANYON BUTTE,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,0
+Navajo,CANYON BUTTE,Superintendent of Public Instruction,,,Write-in,0
+Navajo,CANYON BUTTE,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,CANYON BUTTE,Superintendent of Public Instruction,,,Under Votes,0
+Navajo,ELK,Superintendent of Public Instruction,,REP,Kimberly Yee,51
+Navajo,ELK,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,18
+Navajo,ELK,Superintendent of Public Instruction,,,Write-in,0
+Navajo,ELK,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,ELK,Superintendent of Public Instruction,,,Under Votes,1
+Navajo,WOODLAND,Superintendent of Public Instruction,,REP,Kimberly Yee,3154
+Navajo,WOODLAND,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,1527
+Navajo,WOODLAND,Superintendent of Public Instruction,,,Write-in,3
+Navajo,WOODLAND,Superintendent of Public Instruction,,,Over Votes,0
+Navajo,WOODLAND,Superintendent of Public Instruction,,,Under Votes,130
+Navajo,RED BUTTE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",613
+Navajo,RED BUTTE,State Mine Inspector,,DEM,Brian Matlock,4053
+Navajo,RED BUTTE,State Mine Inspector,,,Write-in,22
+Navajo,RED BUTTE,State Mine Inspector,,,Over Votes,0
+Navajo,RED BUTTE,State Mine Inspector,,,Under Votes,171
+Navajo,STONE BUTTE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",114
+Navajo,STONE BUTTE,State Mine Inspector,,DEM,Brian Matlock,1071
+Navajo,STONE BUTTE,State Mine Inspector,,,Write-in,8
+Navajo,STONE BUTTE,State Mine Inspector,,,Over Votes,0
+Navajo,STONE BUTTE,State Mine Inspector,,,Under Votes,54
+Navajo,BLACK BUTTES,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",378
+Navajo,BLACK BUTTES,State Mine Inspector,,DEM,Brian Matlock,2058
+Navajo,BLACK BUTTES,State Mine Inspector,,,Write-in,7
+Navajo,BLACK BUTTES,State Mine Inspector,,,Over Votes,2
+Navajo,BLACK BUTTES,State Mine Inspector,,,Under Votes,81
+Navajo,HUBBELL,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",819
+Navajo,HUBBELL,State Mine Inspector,,DEM,Brian Matlock,1492
+Navajo,HUBBELL,State Mine Inspector,,,Write-in,4
+Navajo,HUBBELL,State Mine Inspector,,,Over Votes,0
+Navajo,HUBBELL,State Mine Inspector,,,Under Votes,119
+Navajo,CEDAR VALLEY,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",834
+Navajo,CEDAR VALLEY,State Mine Inspector,,DEM,Brian Matlock,1956
+Navajo,CEDAR VALLEY,State Mine Inspector,,,Write-in,13
+Navajo,CEDAR VALLEY,State Mine Inspector,,,Over Votes,1
+Navajo,CEDAR VALLEY,State Mine Inspector,,,Under Votes,107
+Navajo,PAINTED DESERT,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",354
+Navajo,PAINTED DESERT,State Mine Inspector,,DEM,Brian Matlock,344
+Navajo,PAINTED DESERT,State Mine Inspector,,,Write-in,3
+Navajo,PAINTED DESERT,State Mine Inspector,,,Over Votes,0
+Navajo,PAINTED DESERT,State Mine Inspector,,,Under Votes,33
+Navajo,PALOMINO,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",0
+Navajo,PALOMINO,State Mine Inspector,,DEM,Brian Matlock,0
+Navajo,PALOMINO,State Mine Inspector,,,Write-in,0
+Navajo,PALOMINO,State Mine Inspector,,,Over Votes,0
+Navajo,PALOMINO,State Mine Inspector,,,Under Votes,0
+Navajo,MAVERIK,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",12
+Navajo,MAVERIK,State Mine Inspector,,DEM,Brian Matlock,3
+Navajo,MAVERIK,State Mine Inspector,,,Write-in,0
+Navajo,MAVERIK,State Mine Inspector,,,Over Votes,0
+Navajo,MAVERIK,State Mine Inspector,,,Under Votes,1
+Navajo,WILD HORSE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",3
+Navajo,WILD HORSE,State Mine Inspector,,DEM,Brian Matlock,0
+Navajo,WILD HORSE,State Mine Inspector,,,Write-in,0
+Navajo,WILD HORSE,State Mine Inspector,,,Over Votes,0
+Navajo,WILD HORSE,State Mine Inspector,,,Under Votes,0
+Navajo,PIONEER,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",5176
+Navajo,PIONEER,State Mine Inspector,,DEM,Brian Matlock,967
+Navajo,PIONEER,State Mine Inspector,,,Write-in,8
+Navajo,PIONEER,State Mine Inspector,,,Over Votes,0
+Navajo,PIONEER,State Mine Inspector,,,Under Votes,207
+Navajo,ANTELOPE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",175
+Navajo,ANTELOPE,State Mine Inspector,,DEM,Brian Matlock,46
+Navajo,ANTELOPE,State Mine Inspector,,,Write-in,0
+Navajo,ANTELOPE,State Mine Inspector,,,Over Votes,0
+Navajo,ANTELOPE,State Mine Inspector,,,Under Votes,8
+Navajo,JUNIPER,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",1300
+Navajo,JUNIPER,State Mine Inspector,,DEM,Brian Matlock,333
+Navajo,JUNIPER,State Mine Inspector,,,Write-in,2
+Navajo,JUNIPER,State Mine Inspector,,,Over Votes,0
+Navajo,JUNIPER,State Mine Inspector,,,Under Votes,58
+Navajo,MOGOLLON,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",1500
+Navajo,MOGOLLON,State Mine Inspector,,DEM,Brian Matlock,449
+Navajo,MOGOLLON,State Mine Inspector,,,Write-in,2
+Navajo,MOGOLLON,State Mine Inspector,,,Over Votes,0
+Navajo,MOGOLLON,State Mine Inspector,,,Under Votes,53
+Navajo,BISON,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",5306
+Navajo,BISON,State Mine Inspector,,DEM,Brian Matlock,1738
+Navajo,BISON,State Mine Inspector,,,Write-in,11
+Navajo,BISON,State Mine Inspector,,,Over Votes,2
+Navajo,BISON,State Mine Inspector,,,Under Votes,279
+Navajo,SITGREAVES,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",647
+Navajo,SITGREAVES,State Mine Inspector,,DEM,Brian Matlock,264
+Navajo,SITGREAVES,State Mine Inspector,,,Write-in,2
+Navajo,SITGREAVES,State Mine Inspector,,,Over Votes,0
+Navajo,SITGREAVES,State Mine Inspector,,,Under Votes,28
+Navajo,SUNRISE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",223
+Navajo,SUNRISE,State Mine Inspector,,DEM,Brian Matlock,1987
+Navajo,SUNRISE,State Mine Inspector,,,Write-in,8
+Navajo,SUNRISE,State Mine Inspector,,,Over Votes,2
+Navajo,SUNRISE,State Mine Inspector,,,Under Votes,60
+Navajo,CANYON BUTTE,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",0
+Navajo,CANYON BUTTE,State Mine Inspector,,DEM,Brian Matlock,0
+Navajo,CANYON BUTTE,State Mine Inspector,,,Write-in,0
+Navajo,CANYON BUTTE,State Mine Inspector,,,Over Votes,0
+Navajo,CANYON BUTTE,State Mine Inspector,,,Under Votes,0
+Navajo,ELK,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",53
+Navajo,ELK,State Mine Inspector,,DEM,Brian Matlock,16
+Navajo,ELK,State Mine Inspector,,,Write-in,0
+Navajo,ELK,State Mine Inspector,,,Over Votes,0
+Navajo,ELK,State Mine Inspector,,,Under Votes,1
+Navajo,WOODLAND,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",3120
+Navajo,WOODLAND,State Mine Inspector,,DEM,Brian Matlock,1487
+Navajo,WOODLAND,State Mine Inspector,,,Write-in,3
+Navajo,WOODLAND,State Mine Inspector,,,Over Votes,0
+Navajo,WOODLAND,State Mine Inspector,,,Under Votes,204
+Navajo,RED BUTTE,Corporation Commissioner,,REP,Kevin Thompson,487
+Navajo,RED BUTTE,Corporation Commissioner,,REP,Ralph Heap,366
+Navajo,RED BUTTE,Corporation Commissioner,,DEM,Jonathon Hill,3208
+Navajo,RED BUTTE,Corporation Commissioner,,DEM,Clara Pratte,2985
+Navajo,RED BUTTE,Corporation Commissioner,,GRN,Mike Cease,184
+Navajo,RED BUTTE,Corporation Commissioner,,,Write-in,18
+Navajo,RED BUTTE,Corporation Commissioner,,,Over Votes,0
+Navajo,RED BUTTE,Corporation Commissioner,,,Under Votes,2470
+Navajo,STONE BUTTE,Corporation Commissioner,,REP,Kevin Thompson,90
+Navajo,STONE BUTTE,Corporation Commissioner,,REP,Ralph Heap,46
+Navajo,STONE BUTTE,Corporation Commissioner,,DEM,Jonathon Hill,882
+Navajo,STONE BUTTE,Corporation Commissioner,,DEM,Clara Pratte,804
+Navajo,STONE BUTTE,Corporation Commissioner,,GRN,Mike Cease,45
+Navajo,STONE BUTTE,Corporation Commissioner,,,Write-in,3
+Navajo,STONE BUTTE,Corporation Commissioner,,,Over Votes,0
+Navajo,STONE BUTTE,Corporation Commissioner,,,Under Votes,624
+Navajo,BLACK BUTTES,Corporation Commissioner,,REP,Kevin Thompson,315
+Navajo,BLACK BUTTES,Corporation Commissioner,,REP,Ralph Heap,265
+Navajo,BLACK BUTTES,Corporation Commissioner,,DEM,Jonathon Hill,1657
+Navajo,BLACK BUTTES,Corporation Commissioner,,DEM,Clara Pratte,1634
+Navajo,BLACK BUTTES,Corporation Commissioner,,GRN,Mike Cease,87
+Navajo,BLACK BUTTES,Corporation Commissioner,,,Write-in,7
+Navajo,BLACK BUTTES,Corporation Commissioner,,,Over Votes,4
+Navajo,BLACK BUTTES,Corporation Commissioner,,,Under Votes,1083
+Navajo,HUBBELL,Corporation Commissioner,,REP,Kevin Thompson,794
+Navajo,HUBBELL,Corporation Commissioner,,REP,Ralph Heap,703
+Navajo,HUBBELL,Corporation Commissioner,,DEM,Jonathon Hill,1302
+Navajo,HUBBELL,Corporation Commissioner,,DEM,Clara Pratte,1336
+Navajo,HUBBELL,Corporation Commissioner,,GRN,Mike Cease,106
+Navajo,HUBBELL,Corporation Commissioner,,,Write-in,3
+Navajo,HUBBELL,Corporation Commissioner,,,Over Votes,16
+Navajo,HUBBELL,Corporation Commissioner,,,Under Votes,608
+Navajo,CEDAR VALLEY,Corporation Commissioner,,REP,Kevin Thompson,748
+Navajo,CEDAR VALLEY,Corporation Commissioner,,REP,Ralph Heap,691
+Navajo,CEDAR VALLEY,Corporation Commissioner,,DEM,Jonathon Hill,1598
+Navajo,CEDAR VALLEY,Corporation Commissioner,,DEM,Clara Pratte,1446
+Navajo,CEDAR VALLEY,Corporation Commissioner,,GRN,Mike Cease,79
+Navajo,CEDAR VALLEY,Corporation Commissioner,,,Write-in,6
+Navajo,CEDAR VALLEY,Corporation Commissioner,,,Over Votes,0
+Navajo,CEDAR VALLEY,Corporation Commissioner,,,Under Votes,1254
+Navajo,PAINTED DESERT,Corporation Commissioner,,REP,Kevin Thompson,328
+Navajo,PAINTED DESERT,Corporation Commissioner,,REP,Ralph Heap,303
+Navajo,PAINTED DESERT,Corporation Commissioner,,DEM,Jonathon Hill,286
+Navajo,PAINTED DESERT,Corporation Commissioner,,DEM,Clara Pratte,306
+Navajo,PAINTED DESERT,Corporation Commissioner,,GRN,Mike Cease,30
+Navajo,PAINTED DESERT,Corporation Commissioner,,,Write-in,4
+Navajo,PAINTED DESERT,Corporation Commissioner,,,Over Votes,2
+Navajo,PAINTED DESERT,Corporation Commissioner,,,Under Votes,209
+Navajo,PALOMINO,Corporation Commissioner,,REP,Kevin Thompson,0
+Navajo,PALOMINO,Corporation Commissioner,,REP,Ralph Heap,0
+Navajo,PALOMINO,Corporation Commissioner,,DEM,Jonathon Hill,0
+Navajo,PALOMINO,Corporation Commissioner,,DEM,Clara Pratte,0
+Navajo,PALOMINO,Corporation Commissioner,,GRN,Mike Cease,0
+Navajo,PALOMINO,Corporation Commissioner,,,Write-in,0
+Navajo,PALOMINO,Corporation Commissioner,,,Over Votes,0
+Navajo,PALOMINO,Corporation Commissioner,,,Under Votes,0
+Navajo,MAVERIK,Corporation Commissioner,,REP,Kevin Thompson,10
+Navajo,MAVERIK,Corporation Commissioner,,REP,Ralph Heap,10
+Navajo,MAVERIK,Corporation Commissioner,,DEM,Jonathon Hill,3
+Navajo,MAVERIK,Corporation Commissioner,,DEM,Clara Pratte,3
+Navajo,MAVERIK,Corporation Commissioner,,GRN,Mike Cease,0
+Navajo,MAVERIK,Corporation Commissioner,,,Write-in,0
+Navajo,MAVERIK,Corporation Commissioner,,,Over Votes,0
+Navajo,MAVERIK,Corporation Commissioner,,,Under Votes,6
+Navajo,WILD HORSE,Corporation Commissioner,,REP,Kevin Thompson,3
+Navajo,WILD HORSE,Corporation Commissioner,,REP,Ralph Heap,1
+Navajo,WILD HORSE,Corporation Commissioner,,DEM,Jonathon Hill,0
+Navajo,WILD HORSE,Corporation Commissioner,,DEM,Clara Pratte,0
+Navajo,WILD HORSE,Corporation Commissioner,,GRN,Mike Cease,0
+Navajo,WILD HORSE,Corporation Commissioner,,,Write-in,0
+Navajo,WILD HORSE,Corporation Commissioner,,,Over Votes,0
+Navajo,WILD HORSE,Corporation Commissioner,,,Under Votes,2
+Navajo,PIONEER,Corporation Commissioner,,REP,Kevin Thompson,4875
+Navajo,PIONEER,Corporation Commissioner,,REP,Ralph Heap,4743
+Navajo,PIONEER,Corporation Commissioner,,DEM,Jonathon Hill,856
+Navajo,PIONEER,Corporation Commissioner,,DEM,Clara Pratte,926
+Navajo,PIONEER,Corporation Commissioner,,GRN,Mike Cease,146
+Navajo,PIONEER,Corporation Commissioner,,,Write-in,2
+Navajo,PIONEER,Corporation Commissioner,,,Over Votes,2
+Navajo,PIONEER,Corporation Commissioner,,,Under Votes,1166
+Navajo,ANTELOPE,Corporation Commissioner,,REP,Kevin Thompson,163
+Navajo,ANTELOPE,Corporation Commissioner,,REP,Ralph Heap,171
+Navajo,ANTELOPE,Corporation Commissioner,,DEM,Jonathon Hill,38
+Navajo,ANTELOPE,Corporation Commissioner,,DEM,Clara Pratte,37
+Navajo,ANTELOPE,Corporation Commissioner,,GRN,Mike Cease,5
+Navajo,ANTELOPE,Corporation Commissioner,,,Write-in,0
+Navajo,ANTELOPE,Corporation Commissioner,,,Over Votes,0
+Navajo,ANTELOPE,Corporation Commissioner,,,Under Votes,44
+Navajo,JUNIPER,Corporation Commissioner,,REP,Kevin Thompson,1213
+Navajo,JUNIPER,Corporation Commissioner,,REP,Ralph Heap,1127
+Navajo,JUNIPER,Corporation Commissioner,,DEM,Jonathon Hill,303
+Navajo,JUNIPER,Corporation Commissioner,,DEM,Clara Pratte,308
+Navajo,JUNIPER,Corporation Commissioner,,GRN,Mike Cease,47
+Navajo,JUNIPER,Corporation Commissioner,,,Write-in,1
+Navajo,JUNIPER,Corporation Commissioner,,,Over Votes,0
+Navajo,JUNIPER,Corporation Commissioner,,,Under Votes,387
+Navajo,MOGOLLON,Corporation Commissioner,,REP,Kevin Thompson,1361
+Navajo,MOGOLLON,Corporation Commissioner,,REP,Ralph Heap,1336
+Navajo,MOGOLLON,Corporation Commissioner,,DEM,Jonathon Hill,413
+Navajo,MOGOLLON,Corporation Commissioner,,DEM,Clara Pratte,432
+Navajo,MOGOLLON,Corporation Commissioner,,GRN,Mike Cease,53
+Navajo,MOGOLLON,Corporation Commissioner,,,Write-in,0
+Navajo,MOGOLLON,Corporation Commissioner,,,Over Votes,2
+Navajo,MOGOLLON,Corporation Commissioner,,,Under Votes,411
+Navajo,BISON,Corporation Commissioner,,REP,Kevin Thompson,4977
+Navajo,BISON,Corporation Commissioner,,REP,Ralph Heap,4737
+Navajo,BISON,Corporation Commissioner,,DEM,Jonathon Hill,1612
+Navajo,BISON,Corporation Commissioner,,DEM,Clara Pratte,1670
+Navajo,BISON,Corporation Commissioner,,GRN,Mike Cease,183
+Navajo,BISON,Corporation Commissioner,,,Write-in,3
+Navajo,BISON,Corporation Commissioner,,,Over Votes,6
+Navajo,BISON,Corporation Commissioner,,,Under Votes,1484
+Navajo,SITGREAVES,Corporation Commissioner,,REP,Kevin Thompson,587
+Navajo,SITGREAVES,Corporation Commissioner,,REP,Ralph Heap,564
+Navajo,SITGREAVES,Corporation Commissioner,,DEM,Jonathon Hill,240
+Navajo,SITGREAVES,Corporation Commissioner,,DEM,Clara Pratte,244
+Navajo,SITGREAVES,Corporation Commissioner,,GRN,Mike Cease,22
+Navajo,SITGREAVES,Corporation Commissioner,,,Write-in,1
+Navajo,SITGREAVES,Corporation Commissioner,,,Over Votes,2
+Navajo,SITGREAVES,Corporation Commissioner,,,Under Votes,222
+Navajo,SUNRISE,Corporation Commissioner,,REP,Kevin Thompson,222
+Navajo,SUNRISE,Corporation Commissioner,,REP,Ralph Heap,170
+Navajo,SUNRISE,Corporation Commissioner,,DEM,Jonathon Hill,1784
+Navajo,SUNRISE,Corporation Commissioner,,DEM,Clara Pratte,1718
+Navajo,SUNRISE,Corporation Commissioner,,GRN,Mike Cease,60
+Navajo,SUNRISE,Corporation Commissioner,,,Write-in,3
+Navajo,SUNRISE,Corporation Commissioner,,,Over Votes,0
+Navajo,SUNRISE,Corporation Commissioner,,,Under Votes,603
+Navajo,CANYON BUTTE,Corporation Commissioner,,REP,Kevin Thompson,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,REP,Ralph Heap,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,DEM,Jonathon Hill,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,DEM,Clara Pratte,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,GRN,Mike Cease,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,,Write-in,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,,Over Votes,0
+Navajo,CANYON BUTTE,Corporation Commissioner,,,Under Votes,0
+Navajo,ELK,Corporation Commissioner,,REP,Kevin Thompson,46
+Navajo,ELK,Corporation Commissioner,,REP,Ralph Heap,44
+Navajo,ELK,Corporation Commissioner,,DEM,Jonathon Hill,19
+Navajo,ELK,Corporation Commissioner,,DEM,Clara Pratte,16
+Navajo,ELK,Corporation Commissioner,,GRN,Mike Cease,0
+Navajo,ELK,Corporation Commissioner,,,Write-in,0
+Navajo,ELK,Corporation Commissioner,,,Over Votes,0
+Navajo,ELK,Corporation Commissioner,,,Under Votes,15
+Navajo,WOODLAND,Corporation Commissioner,,REP,Kevin Thompson,2908
+Navajo,WOODLAND,Corporation Commissioner,,REP,Ralph Heap,2771
+Navajo,WOODLAND,Corporation Commissioner,,DEM,Jonathon Hill,1401
+Navajo,WOODLAND,Corporation Commissioner,,DEM,Clara Pratte,1422
+Navajo,WOODLAND,Corporation Commissioner,,GRN,Mike Cease,142
+Navajo,WOODLAND,Corporation Commissioner,,,Write-in,0
+Navajo,WOODLAND,Corporation Commissioner,,,Over Votes,6
+Navajo,WOODLAND,Corporation Commissioner,,,Under Votes,978
+Navajo,RED BUTTE,Clerk of the Superior Court,,REP,Michael Sample,2703
+Navajo,RED BUTTE,Clerk of the Superior Court,,,Write-in,230
+Navajo,RED BUTTE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,RED BUTTE,Clerk of the Superior Court,,,Under Votes,1926
+Navajo,STONE BUTTE,Clerk of the Superior Court,,REP,Michael Sample,630
+Navajo,STONE BUTTE,Clerk of the Superior Court,,,Write-in,43
+Navajo,STONE BUTTE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,STONE BUTTE,Clerk of the Superior Court,,,Under Votes,574
+Navajo,BLACK BUTTES,Clerk of the Superior Court,,REP,Michael Sample,1468
+Navajo,BLACK BUTTES,Clerk of the Superior Court,,,Write-in,110
+Navajo,BLACK BUTTES,Clerk of the Superior Court,,,Over Votes,0
+Navajo,BLACK BUTTES,Clerk of the Superior Court,,,Under Votes,948
+Navajo,HUBBELL,Clerk of the Superior Court,,REP,Michael Sample,1643
+Navajo,HUBBELL,Clerk of the Superior Court,,,Write-in,81
+Navajo,HUBBELL,Clerk of the Superior Court,,,Over Votes,1
+Navajo,HUBBELL,Clerk of the Superior Court,,,Under Votes,709
+Navajo,CEDAR VALLEY,Clerk of the Superior Court,,REP,Michael Sample,1919
+Navajo,CEDAR VALLEY,Clerk of the Superior Court,,,Write-in,100
+Navajo,CEDAR VALLEY,Clerk of the Superior Court,,,Over Votes,1
+Navajo,CEDAR VALLEY,Clerk of the Superior Court,,,Under Votes,891
+Navajo,PAINTED DESERT,Clerk of the Superior Court,,REP,Michael Sample,599
+Navajo,PAINTED DESERT,Clerk of the Superior Court,,,Write-in,10
+Navajo,PAINTED DESERT,Clerk of the Superior Court,,,Over Votes,0
+Navajo,PAINTED DESERT,Clerk of the Superior Court,,,Under Votes,125
+Navajo,PALOMINO,Clerk of the Superior Court,,REP,Michael Sample,0
+Navajo,PALOMINO,Clerk of the Superior Court,,,Write-in,0
+Navajo,PALOMINO,Clerk of the Superior Court,,,Over Votes,0
+Navajo,PALOMINO,Clerk of the Superior Court,,,Under Votes,0
+Navajo,MAVERIK,Clerk of the Superior Court,,REP,Michael Sample,13
+Navajo,MAVERIK,Clerk of the Superior Court,,,Write-in,0
+Navajo,MAVERIK,Clerk of the Superior Court,,,Over Votes,0
+Navajo,MAVERIK,Clerk of the Superior Court,,,Under Votes,3
+Navajo,WILD HORSE,Clerk of the Superior Court,,REP,Michael Sample,3
+Navajo,WILD HORSE,Clerk of the Superior Court,,,Write-in,0
+Navajo,WILD HORSE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,WILD HORSE,Clerk of the Superior Court,,,Under Votes,0
+Navajo,PIONEER,Clerk of the Superior Court,,REP,Michael Sample,5506
+Navajo,PIONEER,Clerk of the Superior Court,,,Write-in,42
+Navajo,PIONEER,Clerk of the Superior Court,,,Over Votes,1
+Navajo,PIONEER,Clerk of the Superior Court,,,Under Votes,809
+Navajo,ANTELOPE,Clerk of the Superior Court,,REP,Michael Sample,253
+Navajo,ANTELOPE,Clerk of the Superior Court,,,Write-in,2
+Navajo,ANTELOPE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,ANTELOPE,Clerk of the Superior Court,,,Under Votes,24
+Navajo,JUNIPER,Clerk of the Superior Court,,REP,Michael Sample,1404
+Navajo,JUNIPER,Clerk of the Superior Court,,,Write-in,21
+Navajo,JUNIPER,Clerk of the Superior Court,,,Over Votes,1
+Navajo,JUNIPER,Clerk of the Superior Court,,,Under Votes,267
+Navajo,MOGOLLON,Clerk of the Superior Court,,REP,Michael Sample,1630
+Navajo,MOGOLLON,Clerk of the Superior Court,,,Write-in,23
+Navajo,MOGOLLON,Clerk of the Superior Court,,,Over Votes,0
+Navajo,MOGOLLON,Clerk of the Superior Court,,,Under Votes,351
+Navajo,BISON,Clerk of the Superior Court,,REP,Michael Sample,5877
+Navajo,BISON,Clerk of the Superior Court,,,Write-in,86
+Navajo,BISON,Clerk of the Superior Court,,,Over Votes,0
+Navajo,BISON,Clerk of the Superior Court,,,Under Votes,1373
+Navajo,SITGREAVES,Clerk of the Superior Court,,REP,Michael Sample,726
+Navajo,SITGREAVES,Clerk of the Superior Court,,,Write-in,14
+Navajo,SITGREAVES,Clerk of the Superior Court,,,Over Votes,0
+Navajo,SITGREAVES,Clerk of the Superior Court,,,Under Votes,201
+Navajo,SUNRISE,Clerk of the Superior Court,,REP,Michael Sample,1026
+Navajo,SUNRISE,Clerk of the Superior Court,,,Write-in,133
+Navajo,SUNRISE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,SUNRISE,Clerk of the Superior Court,,,Under Votes,1121
+Navajo,CANYON BUTTE,Clerk of the Superior Court,,REP,Michael Sample,0
+Navajo,CANYON BUTTE,Clerk of the Superior Court,,,Write-in,0
+Navajo,CANYON BUTTE,Clerk of the Superior Court,,,Over Votes,0
+Navajo,CANYON BUTTE,Clerk of the Superior Court,,,Under Votes,0
+Navajo,ELK,Clerk of the Superior Court,,REP,Michael Sample,7
+Navajo,ELK,Clerk of the Superior Court,,,Write-in,0
+Navajo,ELK,Clerk of the Superior Court,,,Over Votes,0
+Navajo,ELK,Clerk of the Superior Court,,,Under Votes,13
+Navajo,WOODLAND,Clerk of the Superior Court,,REP,Michael Sample,3608
+Navajo,WOODLAND,Clerk of the Superior Court,,,Write-in,67
+Navajo,WOODLAND,Clerk of the Superior Court,,,Over Votes,0
+Navajo,WOODLAND,Clerk of the Superior Court,,,Under Votes,1139
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 1,DEM,Krista R. Wilkinson,0
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 1,,Write-in,0
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 1,,Over Votes,0
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 1,,Under Votes,0
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 1,DEM,Krista R. Wilkinson,2405
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 1,,Write-in,71
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 1,,Over Votes,1
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 1,,Under Votes,434
+Navajo,PAINTED DESERT,Justice of the Peace,Justice Prec. 1,DEM,Krista R. Wilkinson,536
+Navajo,PAINTED DESERT,Justice of the Peace,Justice Prec. 1,,Write-in,25
+Navajo,PAINTED DESERT,Justice of the Peace,Justice Prec. 1,,Over Votes,0
+Navajo,PAINTED DESERT,Justice of the Peace,Justice Prec. 1,,Under Votes,173
+Navajo,ANTELOPE,Justice of the Peace,Justice Prec. 1,DEM,Krista R. Wilkinson,141
+Navajo,ANTELOPE,Justice of the Peace,Justice Prec. 1,,Write-in,11
+Navajo,ANTELOPE,Justice of the Peace,Justice Prec. 1,,Over Votes,0
+Navajo,ANTELOPE,Justice of the Peace,Justice Prec. 1,,Under Votes,77
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,2310
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 2,,Write-in,15
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,BLACK BUTTES,Justice of the Peace,Justice Prec. 2,,Under Votes,201
+Navajo,HUBBELL,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,2022
+Navajo,HUBBELL,Justice of the Peace,Justice Prec. 2,,Write-in,70
+Navajo,HUBBELL,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,HUBBELL,Justice of the Peace,Justice Prec. 2,,Under Votes,342
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,0
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 2,,Write-in,0
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,CEDAR VALLEY,Justice of the Peace,Justice Prec. 2,,Under Votes,0
+Navajo,PALOMINO,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,0
+Navajo,PALOMINO,Justice of the Peace,Justice Prec. 2,,Write-in,0
+Navajo,PALOMINO,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,PALOMINO,Justice of the Peace,Justice Prec. 2,,Under Votes,0
+Navajo,MAVERIK,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,7
+Navajo,MAVERIK,Justice of the Peace,Justice Prec. 2,,Write-in,0
+Navajo,MAVERIK,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,MAVERIK,Justice of the Peace,Justice Prec. 2,,Under Votes,9
+Navajo,WILD HORSE,Justice of the Peace,Justice Prec. 2,DEM,B.J. Little,2
+Navajo,WILD HORSE,Justice of the Peace,Justice Prec. 2,,Write-in,0
+Navajo,WILD HORSE,Justice of the Peace,Justice Prec. 2,,Over Votes,0
+Navajo,WILD HORSE,Justice of the Peace,Justice Prec. 2,,Under Votes,1
+Navajo,PIONEER,Justice of the Peace,Justice Prec. 3,REP,Hunter T. Lewis,5386
+Navajo,PIONEER,Justice of the Peace,Justice Prec. 3,,Write-in,68
+Navajo,PIONEER,Justice of the Peace,Justice Prec. 3,,Over Votes,0
+Navajo,PIONEER,Justice of the Peace,Justice Prec. 3,,Under Votes,904
+Navajo,MOGOLLON,Justice of the Peace,Justice Prec. 3,REP,Hunter T. Lewis,1597
+Navajo,MOGOLLON,Justice of the Peace,Justice Prec. 3,,Write-in,26
+Navajo,MOGOLLON,Justice of the Peace,Justice Prec. 3,,Over Votes,0
+Navajo,MOGOLLON,Justice of the Peace,Justice Prec. 3,,Under Votes,381
+Navajo,RED BUTTE,Justice of the Peace,Justice Prec. 4,DEM,Susie Nelson,4434
+Navajo,RED BUTTE,Justice of the Peace,Justice Prec. 4,,Write-in,46
+Navajo,RED BUTTE,Justice of the Peace,Justice Prec. 4,,Over Votes,0
+Navajo,RED BUTTE,Justice of the Peace,Justice Prec. 4,,Under Votes,379
+Navajo,STONE BUTTE,Justice of the Peace,Justice Prec. 4,DEM,Susie Nelson,1135
+Navajo,STONE BUTTE,Justice of the Peace,Justice Prec. 4,,Write-in,9
+Navajo,STONE BUTTE,Justice of the Peace,Justice Prec. 4,,Over Votes,0
+Navajo,STONE BUTTE,Justice of the Peace,Justice Prec. 4,,Under Votes,103
+Navajo,JUNIPER,Justice of the Peace,Justice Prec. 5,REP,Scott Tipton,1378
+Navajo,JUNIPER,Justice of the Peace,Justice Prec. 5,,Write-in,23
+Navajo,JUNIPER,Justice of the Peace,Justice Prec. 5,,Over Votes,1
+Navajo,JUNIPER,Justice of the Peace,Justice Prec. 5,,Under Votes,291
+Navajo,BISON,Justice of the Peace,Justice Prec. 5,REP,Scott Tipton,5783
+Navajo,BISON,Justice of the Peace,Justice Prec. 5,,Write-in,128
+Navajo,BISON,Justice of the Peace,Justice Prec. 5,,Over Votes,0
+Navajo,BISON,Justice of the Peace,Justice Prec. 5,,Under Votes,1425
+Navajo,CANYON BUTTE,Justice of the Peace,Justice Prec. 5,REP,Scott Tipton,0
+Navajo,CANYON BUTTE,Justice of the Peace,Justice Prec. 5,,Write-in,0
+Navajo,CANYON BUTTE,Justice of the Peace,Justice Prec. 5,,Over Votes,0
+Navajo,CANYON BUTTE,Justice of the Peace,Justice Prec. 5,,Under Votes,0
+Navajo,ELK,Justice of the Peace,Justice Prec. 5,REP,Scott Tipton,55
+Navajo,ELK,Justice of the Peace,Justice Prec. 5,,Write-in,0
+Navajo,ELK,Justice of the Peace,Justice Prec. 5,,Over Votes,0
+Navajo,ELK,Justice of the Peace,Justice Prec. 5,,Under Votes,15
+Navajo,SITGREAVES,Justice of the Peace,Justice Prec. 6,DEM,Michael J. Caruth,304
+Navajo,SITGREAVES,Justice of the Peace,Justice Prec. 6,REP,"Robert ""Scott"" Waddle",591
+Navajo,SITGREAVES,Justice of the Peace,Justice Prec. 6,,Write-in,1
+Navajo,SITGREAVES,Justice of the Peace,Justice Prec. 6,,Over Votes,0
+Navajo,SITGREAVES,Justice of the Peace,Justice Prec. 6,,Under Votes,45
+Navajo,SUNRISE,Justice of the Peace,Justice Prec. 6,DEM,Michael J. Caruth,1941
+Navajo,SUNRISE,Justice of the Peace,Justice Prec. 6,REP,"Robert ""Scott"" Waddle",236
+Navajo,SUNRISE,Justice of the Peace,Justice Prec. 6,,Write-in,6
+Navajo,SUNRISE,Justice of the Peace,Justice Prec. 6,,Over Votes,2
+Navajo,SUNRISE,Justice of the Peace,Justice Prec. 6,,Under Votes,95
+Navajo,WOODLAND,Justice of the Peace,Justice Prec. 6,DEM,Michael J. Caruth,1676
+Navajo,WOODLAND,Justice of the Peace,Justice Prec. 6,REP,"Robert ""Scott"" Waddle",2904
+Navajo,WOODLAND,Justice of the Peace,Justice Prec. 6,,Write-in,3
+Navajo,WOODLAND,Justice of the Peace,Justice Prec. 6,,Over Votes,0
+Navajo,WOODLAND,Justice of the Peace,Justice Prec. 6,,Under Votes,231
+Navajo,BLACK BUTTES,Constable,Justice Prec. 1,DEM,Phyllis Romo,0
+Navajo,BLACK BUTTES,Constable,Justice Prec. 1,,Write-in,0
+Navajo,BLACK BUTTES,Constable,Justice Prec. 1,,Over Votes,0
+Navajo,BLACK BUTTES,Constable,Justice Prec. 1,,Under Votes,0
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 1,DEM,Phyllis Romo,2402
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 1,,Write-in,63
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 1,,Over Votes,1
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 1,,Under Votes,445
+Navajo,PAINTED DESERT,Constable,Justice Prec. 1,DEM,Phyllis Romo,500
+Navajo,PAINTED DESERT,Constable,Justice Prec. 1,,Write-in,27
+Navajo,PAINTED DESERT,Constable,Justice Prec. 1,,Over Votes,0
+Navajo,PAINTED DESERT,Constable,Justice Prec. 1,,Under Votes,207
+Navajo,ANTELOPE,Constable,Justice Prec. 1,DEM,Phyllis Romo,138
+Navajo,ANTELOPE,Constable,Justice Prec. 1,,Write-in,7
+Navajo,ANTELOPE,Constable,Justice Prec. 1,,Over Votes,0
+Navajo,ANTELOPE,Constable,Justice Prec. 1,,Under Votes,84
+Navajo,BLACK BUTTES,Constable,Justice Prec. 2,DEM,Suzanne Smith,2224
+Navajo,BLACK BUTTES,Constable,Justice Prec. 2,,Write-in,16
+Navajo,BLACK BUTTES,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,BLACK BUTTES,Constable,Justice Prec. 2,,Under Votes,286
+Navajo,HUBBELL,Constable,Justice Prec. 2,DEM,Suzanne Smith,1868
+Navajo,HUBBELL,Constable,Justice Prec. 2,,Write-in,62
+Navajo,HUBBELL,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,HUBBELL,Constable,Justice Prec. 2,,Under Votes,504
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 2,DEM,Suzanne Smith,0
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 2,,Write-in,0
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,CEDAR VALLEY,Constable,Justice Prec. 2,,Under Votes,0
+Navajo,PALOMINO,Constable,Justice Prec. 2,DEM,Suzanne Smith,0
+Navajo,PALOMINO,Constable,Justice Prec. 2,,Write-in,0
+Navajo,PALOMINO,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,PALOMINO,Constable,Justice Prec. 2,,Under Votes,0
+Navajo,MAVERIK,Constable,Justice Prec. 2,DEM,Suzanne Smith,7
+Navajo,MAVERIK,Constable,Justice Prec. 2,,Write-in,0
+Navajo,MAVERIK,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,MAVERIK,Constable,Justice Prec. 2,,Under Votes,9
+Navajo,WILD HORSE,Constable,Justice Prec. 2,DEM,Suzanne Smith,2
+Navajo,WILD HORSE,Constable,Justice Prec. 2,,Write-in,0
+Navajo,WILD HORSE,Constable,Justice Prec. 2,,Over Votes,0
+Navajo,WILD HORSE,Constable,Justice Prec. 2,,Under Votes,1
+Navajo,PIONEER,Constable,Justice Prec. 3,REP,Michelle Hunt,5428
+Navajo,PIONEER,Constable,Justice Prec. 3,,Write-in,76
+Navajo,PIONEER,Constable,Justice Prec. 3,,Over Votes,1
+Navajo,PIONEER,Constable,Justice Prec. 3,,Under Votes,853
+Navajo,MOGOLLON,Constable,Justice Prec. 3,REP,Michelle Hunt,1598
+Navajo,MOGOLLON,Constable,Justice Prec. 3,,Write-in,23
+Navajo,MOGOLLON,Constable,Justice Prec. 3,,Over Votes,0
+Navajo,MOGOLLON,Constable,Justice Prec. 3,,Under Votes,383
+Navajo,RED BUTTE,Constable,Justice Prec. 4,DEM,Robert Black Jr.,4317
+Navajo,RED BUTTE,Constable,Justice Prec. 4,,Write-in,69
+Navajo,RED BUTTE,Constable,Justice Prec. 4,,Over Votes,0
+Navajo,RED BUTTE,Constable,Justice Prec. 4,,Under Votes,473
+Navajo,STONE BUTTE,Constable,Justice Prec. 4,DEM,Robert Black Jr.,1126
+Navajo,STONE BUTTE,Constable,Justice Prec. 4,,Write-in,11
+Navajo,STONE BUTTE,Constable,Justice Prec. 4,,Over Votes,0
+Navajo,STONE BUTTE,Constable,Justice Prec. 4,,Under Votes,110
+Navajo,JUNIPER,Constable,Justice Prec. 5,REP,John Roy,1393
+Navajo,JUNIPER,Constable,Justice Prec. 5,,Write-in,19
+Navajo,JUNIPER,Constable,Justice Prec. 5,,Over Votes,0
+Navajo,JUNIPER,Constable,Justice Prec. 5,,Under Votes,281
+Navajo,BISON,Constable,Justice Prec. 5,REP,John Roy,5775
+Navajo,BISON,Constable,Justice Prec. 5,,Write-in,110
+Navajo,BISON,Constable,Justice Prec. 5,,Over Votes,0
+Navajo,BISON,Constable,Justice Prec. 5,,Under Votes,1451
+Navajo,CANYON BUTTE,Constable,Justice Prec. 5,REP,John Roy,0
+Navajo,CANYON BUTTE,Constable,Justice Prec. 5,,Write-in,0
+Navajo,CANYON BUTTE,Constable,Justice Prec. 5,,Over Votes,0
+Navajo,CANYON BUTTE,Constable,Justice Prec. 5,,Under Votes,0
+Navajo,ELK,Constable,Justice Prec. 5,REP,John Roy,56
+Navajo,ELK,Constable,Justice Prec. 5,,Write-in,0
+Navajo,ELK,Constable,Justice Prec. 5,,Over Votes,0
+Navajo,ELK,Constable,Justice Prec. 5,,Under Votes,14
+Navajo,SITGREAVES,Constable,Justice Prec. 6,REP,Robert Railey,707
+Navajo,SITGREAVES,Constable,Justice Prec. 6,,Write-in,18
+Navajo,SITGREAVES,Constable,Justice Prec. 6,,Over Votes,0
+Navajo,SITGREAVES,Constable,Justice Prec. 6,,Under Votes,216
+Navajo,SUNRISE,Constable,Justice Prec. 6,REP,Robert Railey,998
+Navajo,SUNRISE,Constable,Justice Prec. 6,,Write-in,196
+Navajo,SUNRISE,Constable,Justice Prec. 6,,Over Votes,0
+Navajo,SUNRISE,Constable,Justice Prec. 6,,Under Votes,1086
+Navajo,WOODLAND,Constable,Justice Prec. 6,REP,Robert Railey,3516
+Navajo,WOODLAND,Constable,Justice Prec. 6,,Write-in,86
+Navajo,WOODLAND,Constable,Justice Prec. 6,,Over Votes,0
+Navajo,WOODLAND,Constable,Justice Prec. 6,,Under Votes,1212
+Navajo,RED BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,2513
+Navajo,RED BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,No,1695
+Navajo,RED BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,1
+Navajo,RED BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,650
+Navajo,STONE BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,640
+Navajo,STONE BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,No,445
+Navajo,STONE BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,STONE BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,162
+Navajo,BLACK BUTTES,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1381
+Navajo,BLACK BUTTES,Judicial Retention,Supreme Court - John Lopez IV,,No,828
+Navajo,BLACK BUTTES,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,BLACK BUTTES,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,317
+Navajo,HUBBELL,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1414
+Navajo,HUBBELL,Judicial Retention,Supreme Court - John Lopez IV,,No,613
+Navajo,HUBBELL,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,1
+Navajo,HUBBELL,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,406
+Navajo,CEDAR VALLEY,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1623
+Navajo,CEDAR VALLEY,Judicial Retention,Supreme Court - John Lopez IV,,No,823
+Navajo,CEDAR VALLEY,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,2
+Navajo,CEDAR VALLEY,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,463
+Navajo,PAINTED DESERT,Judicial Retention,Supreme Court - John Lopez IV,,Yes,427
+Navajo,PAINTED DESERT,Judicial Retention,Supreme Court - John Lopez IV,,No,158
+Navajo,PAINTED DESERT,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,PAINTED DESERT,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,149
+Navajo,PALOMINO,Judicial Retention,Supreme Court - John Lopez IV,,Yes,0
+Navajo,PALOMINO,Judicial Retention,Supreme Court - John Lopez IV,,No,0
+Navajo,PALOMINO,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,PALOMINO,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,0
+Navajo,MAVERIK,Judicial Retention,Supreme Court - John Lopez IV,,Yes,11
+Navajo,MAVERIK,Judicial Retention,Supreme Court - John Lopez IV,,No,2
+Navajo,MAVERIK,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,MAVERIK,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,3
+Navajo,WILD HORSE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,3
+Navajo,WILD HORSE,Judicial Retention,Supreme Court - John Lopez IV,,No,0
+Navajo,WILD HORSE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,WILD HORSE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,0
+Navajo,PIONEER,Judicial Retention,Supreme Court - John Lopez IV,,Yes,4193
+Navajo,PIONEER,Judicial Retention,Supreme Court - John Lopez IV,,No,960
+Navajo,PIONEER,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,PIONEER,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,1205
+Navajo,ANTELOPE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,143
+Navajo,ANTELOPE,Judicial Retention,Supreme Court - John Lopez IV,,No,40
+Navajo,ANTELOPE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,ANTELOPE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,46
+Navajo,JUNIPER,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1025
+Navajo,JUNIPER,Judicial Retention,Supreme Court - John Lopez IV,,No,320
+Navajo,JUNIPER,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,JUNIPER,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,348
+Navajo,MOGOLLON,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1262
+Navajo,MOGOLLON,Judicial Retention,Supreme Court - John Lopez IV,,No,365
+Navajo,MOGOLLON,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,MOGOLLON,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,377
+Navajo,BISON,Judicial Retention,Supreme Court - John Lopez IV,,Yes,4346
+Navajo,BISON,Judicial Retention,Supreme Court - John Lopez IV,,No,1356
+Navajo,BISON,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,BISON,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,1634
+Navajo,SITGREAVES,Judicial Retention,Supreme Court - John Lopez IV,,Yes,553
+Navajo,SITGREAVES,Judicial Retention,Supreme Court - John Lopez IV,,No,183
+Navajo,SITGREAVES,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,SITGREAVES,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,205
+Navajo,SUNRISE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,1061
+Navajo,SUNRISE,Judicial Retention,Supreme Court - John Lopez IV,,No,914
+Navajo,SUNRISE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,1
+Navajo,SUNRISE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,304
+Navajo,CANYON BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Yes,0
+Navajo,CANYON BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,No,0
+Navajo,CANYON BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,CANYON BUTTE,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,0
+Navajo,ELK,Judicial Retention,Supreme Court - John Lopez IV,,Yes,47
+Navajo,ELK,Judicial Retention,Supreme Court - John Lopez IV,,No,12
+Navajo,ELK,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,ELK,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,11
+Navajo,WOODLAND,Judicial Retention,Supreme Court - John Lopez IV,,Yes,2865
+Navajo,WOODLAND,Judicial Retention,Supreme Court - John Lopez IV,,No,963
+Navajo,WOODLAND,Judicial Retention,Supreme Court - John Lopez IV,,Over Votes,0
+Navajo,WOODLAND,Judicial Retention,Supreme Court - John Lopez IV,,Under Votes,986
+Navajo,RED BUTTE,Judge of the Superior Court,1,,Joseph S. Clark,3693
+Navajo,RED BUTTE,Judge of the Superior Court,1,,Write-in,92
+Navajo,RED BUTTE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,RED BUTTE,Judge of the Superior Court,1,,Under Votes,1074
+Navajo,STONE BUTTE,Judge of the Superior Court,1,,Joseph S. Clark,927
+Navajo,STONE BUTTE,Judge of the Superior Court,1,,Write-in,14
+Navajo,STONE BUTTE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,STONE BUTTE,Judge of the Superior Court,1,,Under Votes,306
+Navajo,BLACK BUTTES,Judge of the Superior Court,1,,Joseph S. Clark,1974
+Navajo,BLACK BUTTES,Judge of the Superior Court,1,,Write-in,39
+Navajo,BLACK BUTTES,Judge of the Superior Court,1,,Over Votes,0
+Navajo,BLACK BUTTES,Judge of the Superior Court,1,,Under Votes,513
+Navajo,HUBBELL,Judge of the Superior Court,1,,Joseph S. Clark,1736
+Navajo,HUBBELL,Judge of the Superior Court,1,,Write-in,46
+Navajo,HUBBELL,Judge of the Superior Court,1,,Over Votes,0
+Navajo,HUBBELL,Judge of the Superior Court,1,,Under Votes,652
+Navajo,CEDAR VALLEY,Judge of the Superior Court,1,,Joseph S. Clark,2163
+Navajo,CEDAR VALLEY,Judge of the Superior Court,1,,Write-in,60
+Navajo,CEDAR VALLEY,Judge of the Superior Court,1,,Over Votes,0
+Navajo,CEDAR VALLEY,Judge of the Superior Court,1,,Under Votes,688
+Navajo,PAINTED DESERT,Judge of the Superior Court,1,,Joseph S. Clark,526
+Navajo,PAINTED DESERT,Judge of the Superior Court,1,,Write-in,14
+Navajo,PAINTED DESERT,Judge of the Superior Court,1,,Over Votes,0
+Navajo,PAINTED DESERT,Judge of the Superior Court,1,,Under Votes,194
+Navajo,PALOMINO,Judge of the Superior Court,1,,Joseph S. Clark,0
+Navajo,PALOMINO,Judge of the Superior Court,1,,Write-in,0
+Navajo,PALOMINO,Judge of the Superior Court,1,,Over Votes,0
+Navajo,PALOMINO,Judge of the Superior Court,1,,Under Votes,0
+Navajo,MAVERIK,Judge of the Superior Court,1,,Joseph S. Clark,9
+Navajo,MAVERIK,Judge of the Superior Court,1,,Write-in,0
+Navajo,MAVERIK,Judge of the Superior Court,1,,Over Votes,0
+Navajo,MAVERIK,Judge of the Superior Court,1,,Under Votes,7
+Navajo,WILD HORSE,Judge of the Superior Court,1,,Joseph S. Clark,3
+Navajo,WILD HORSE,Judge of the Superior Court,1,,Write-in,0
+Navajo,WILD HORSE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,WILD HORSE,Judge of the Superior Court,1,,Under Votes,0
+Navajo,PIONEER,Judge of the Superior Court,1,,Joseph S. Clark,4675
+Navajo,PIONEER,Judge of the Superior Court,1,,Write-in,49
+Navajo,PIONEER,Judge of the Superior Court,1,,Over Votes,0
+Navajo,PIONEER,Judge of the Superior Court,1,,Under Votes,1634
+Navajo,ANTELOPE,Judge of the Superior Court,1,,Joseph S. Clark,161
+Navajo,ANTELOPE,Judge of the Superior Court,1,,Write-in,2
+Navajo,ANTELOPE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,ANTELOPE,Judge of the Superior Court,1,,Under Votes,66
+Navajo,JUNIPER,Judge of the Superior Court,1,,Joseph S. Clark,1162
+Navajo,JUNIPER,Judge of the Superior Court,1,,Write-in,17
+Navajo,JUNIPER,Judge of the Superior Court,1,,Over Votes,0
+Navajo,JUNIPER,Judge of the Superior Court,1,,Under Votes,514
+Navajo,MOGOLLON,Judge of the Superior Court,1,,Joseph S. Clark,1411
+Navajo,MOGOLLON,Judge of the Superior Court,1,,Write-in,16
+Navajo,MOGOLLON,Judge of the Superior Court,1,,Over Votes,1
+Navajo,MOGOLLON,Judge of the Superior Court,1,,Under Votes,576
+Navajo,BISON,Judge of the Superior Court,1,,Joseph S. Clark,4982
+Navajo,BISON,Judge of the Superior Court,1,,Write-in,67
+Navajo,BISON,Judge of the Superior Court,1,,Over Votes,0
+Navajo,BISON,Judge of the Superior Court,1,,Under Votes,2287
+Navajo,SITGREAVES,Judge of the Superior Court,1,,Joseph S. Clark,625
+Navajo,SITGREAVES,Judge of the Superior Court,1,,Write-in,12
+Navajo,SITGREAVES,Judge of the Superior Court,1,,Over Votes,0
+Navajo,SITGREAVES,Judge of the Superior Court,1,,Under Votes,304
+Navajo,SUNRISE,Judge of the Superior Court,1,,Joseph S. Clark,1423
+Navajo,SUNRISE,Judge of the Superior Court,1,,Write-in,69
+Navajo,SUNRISE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,SUNRISE,Judge of the Superior Court,1,,Under Votes,788
+Navajo,CANYON BUTTE,Judge of the Superior Court,1,,Joseph S. Clark,0
+Navajo,CANYON BUTTE,Judge of the Superior Court,1,,Write-in,0
+Navajo,CANYON BUTTE,Judge of the Superior Court,1,,Over Votes,0
+Navajo,CANYON BUTTE,Judge of the Superior Court,1,,Under Votes,0
+Navajo,ELK,Judge of the Superior Court,1,,Joseph S. Clark,47
+Navajo,ELK,Judge of the Superior Court,1,,Write-in,0
+Navajo,ELK,Judge of the Superior Court,1,,Over Votes,0
+Navajo,ELK,Judge of the Superior Court,1,,Under Votes,23
+Navajo,WOODLAND,Judge of the Superior Court,1,,Joseph S. Clark,3166
+Navajo,WOODLAND,Judge of the Superior Court,1,,Write-in,54
+Navajo,WOODLAND,Judge of the Superior Court,1,,Over Votes,1
+Navajo,WOODLAND,Judge of the Superior Court,1,,Under Votes,1593
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,261
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,201
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,214
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,147
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Write-in,4
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,BLACK BUTTES,Board Member,Winslow Unified School District #1,,Under Votes,263
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,1104
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,1166
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,849
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,793
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Write-in,20
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Over Votes,52
+Navajo,HUBBELL,Board Member,Winslow Unified School District #1,,Under Votes,866
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,CEDAR VALLEY,Board Member,Winslow Unified School District #1,,Under Votes,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,1
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,PAINTED DESERT,Board Member,Winslow Unified School District #1,,Under Votes,3
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,PALOMINO,Board Member,Winslow Unified School District #1,,Under Votes,0
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,5
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,3
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,7
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,6
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,MAVERIK,Board Member,Winslow Unified School District #1,,Under Votes,11
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,1
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,3
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,0
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,1
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,WILD HORSE,Board Member,Winslow Unified School District #1,,Under Votes,1
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,18
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,12
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,23
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,16
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,PIONEER,Board Member,Winslow Unified School District #1,,Under Votes,39
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Audrey J. Leonard,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Sharon M. Vasquez,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Todd Dean Wilcox,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Josephine Dodie Montoya,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Write-in,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Over Votes,0
+Navajo,ANTELOPE,Board Member,Winslow Unified School District #1,,Under Votes,0
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Annette Gonnie,402
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Bessie S. Allen,345
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Linda King,444
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Sheree G. Yazzie,389
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Gloria Johns,388
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Edith Denny,240
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Write-in,5
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Over Votes,12
+Navajo,RED BUTTE,Board Member,Pinon Unified School District #4,,Under Votes,587
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Annette Gonnie,360
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Bessie S. Allen,384
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Linda King,269
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Sheree G. Yazzie,304
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Gloria Johns,211
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Edith Denny,298
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Write-in,11
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Over Votes,20
+Navajo,STONE BUTTE,Board Member,Pinon Unified School District #4,,Under Votes,589
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Annette Gonnie,1
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Bessie S. Allen,0
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Linda King,0
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Sheree G. Yazzie,0
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Gloria Johns,1
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Edith Denny,1
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Write-in,0
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Over Votes,0
+Navajo,BLACK BUTTES,Board Member,Pinon Unified School District #4,,Under Votes,1
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Annette Gonnie,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Bessie S. Allen,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Linda King,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Sheree G. Yazzie,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Gloria Johns,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Edith Denny,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Write-in,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Over Votes,0
+Navajo,CEDAR VALLEY,Board Member,Pinon Unified School District #4,,Under Votes,0
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,"Carole ""Nellie"" Owens",2477
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Carol S. Palmer,2196
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Michael Lynn Johnson,2108
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Travis Kay,1873
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Write-in,30
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Over Votes,8
+Navajo,PIONEER,Board Member,Snowflake Unified School District #5,,Under Votes,2590
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,"Carole ""Nellie"" Owens",0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Carol S. Palmer,0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Michael Lynn Johnson,0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Travis Kay,0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Write-in,0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Over Votes,0
+Navajo,ANTELOPE,Board Member,Snowflake Unified School District #5,,Under Votes,0
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,"Carole ""Nellie"" Owens",23
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Carol S. Palmer,22
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Michael Lynn Johnson,8
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Travis Kay,12
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Write-in,0
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Over Votes,0
+Navajo,JUNIPER,Board Member,Snowflake Unified School District #5,,Under Votes,31
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,2
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,William Paul Wyatt,1
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Casey D. Williams,1
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Lamista Schultz,2
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Write-in,0
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Over Votes,0
+Navajo,PIONEER,Board Member,Show Low Unified School District #10,,Under Votes,0
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,424
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,William Paul Wyatt,525
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Casey D. Williams,580
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Lamista Schultz,378
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Write-in,12
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Over Votes,0
+Navajo,JUNIPER,Board Member,Show Low Unified School District #10,,Under Votes,1369
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,William Paul Wyatt,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Casey D. Williams,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Lamista Schultz,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Write-in,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Over Votes,0
+Navajo,MOGOLLON,Board Member,Show Low Unified School District #10,,Under Votes,2
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,2703
+Navajo,BISON,Board Member,Show Low Unified School District #10,,William Paul Wyatt,2346
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Casey D. Williams,2129
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Lamista Schultz,1298
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Write-in,43
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Over Votes,6
+Navajo,BISON,Board Member,Show Low Unified School District #10,,Under Votes,4883
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,1
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,William Paul Wyatt,0
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Casey D. Williams,0
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Lamista Schultz,0
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Write-in,0
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Over Votes,0
+Navajo,SITGREAVES,Board Member,Show Low Unified School District #10,,Under Votes,1
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Lynsi Macgregor,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,William Paul Wyatt,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Casey D. Williams,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Lamista Schultz,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Write-in,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Over Votes,0
+Navajo,ELK,Board Member,Show Low Unified School District #10,,Under Votes,0
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Dennison G. Young,1452
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Patricia A. Parrish,1451
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Royd R. Lee,1098
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Joan Gray,992
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Write-in,20
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Over Votes,2
+Navajo,RED BUTTE,Board Member,Kayenta Unified School District #27,,Under Votes,1891
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Dennison G. Young,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Patricia A. Parrish,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Royd R. Lee,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Joan Gray,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Write-in,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Over Votes,0
+Navajo,STONE BUTTE,Board Member,Kayenta Unified School District #27,,Under Votes,0
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Robert Quackenbush,109
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Sue Hileman,67
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Matt Lunati,62
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Write-in,1
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Over Votes,0
+Navajo,JUNIPER,Board Member,Clay Springs-Pinedale Fire District,,Under Votes,139
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Robert Quackenbush,249
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Sue Hileman,234
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Matt Lunati,154
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Write-in,2
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Over Votes,0
+Navajo,BISON,Board Member,Clay Springs-Pinedale Fire District,,Under Votes,291
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Robert Quackenbush,0
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Sue Hileman,0
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Matt Lunati,0
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Write-in,0
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Over Votes,0
+Navajo,SUNRISE,Board Member,Clay Springs-Pinedale Fire District,,Under Votes,0
+Navajo,BLACK BUTTES,Mayor,City of Winslow,,"Roberta ""Birdie"" Cano",0
+Navajo,BLACK BUTTES,Mayor,City of Winslow,,Write-in,0
+Navajo,BLACK BUTTES,Mayor,City of Winslow,,Over Votes,0
+Navajo,BLACK BUTTES,Mayor,City of Winslow,,Under Votes,0
+Navajo,HUBBELL,Mayor,City of Winslow,,"Roberta ""Birdie"" Cano",1579
+Navajo,HUBBELL,Mayor,City of Winslow,,Write-in,146
+Navajo,HUBBELL,Mayor,City of Winslow,,Over Votes,0
+Navajo,HUBBELL,Mayor,City of Winslow,,Under Votes,459
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Shelley Caraway,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Darcey McKee,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,David Morales,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Heather Pruett,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Write-in,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Over Votes,0
+Navajo,BLACK BUTTES,Councilmember,City of Winslow,,Under Votes,0
+Navajo,HUBBELL,Councilmember,City of Winslow,,Shelley Caraway,1318
+Navajo,HUBBELL,Councilmember,City of Winslow,,Darcey McKee,1242
+Navajo,HUBBELL,Councilmember,City of Winslow,,David Morales,1220
+Navajo,HUBBELL,Councilmember,City of Winslow,,Heather Pruett,970
+Navajo,HUBBELL,Councilmember,City of Winslow,,Write-in,44
+Navajo,HUBBELL,Councilmember,City of Winslow,,Over Votes,3
+Navajo,HUBBELL,Councilmember,City of Winslow,,Under Votes,1755
+Navajo,RED BUTTE,Proposition 141,,,Yes,1447
+Navajo,RED BUTTE,Proposition 141,,,No,3103
+Navajo,RED BUTTE,Proposition 141,,,Over Votes,0
+Navajo,RED BUTTE,Proposition 141,,,Under Votes,269
+Navajo,STONE BUTTE,Proposition 141,,,Yes,386
+Navajo,STONE BUTTE,Proposition 141,,,No,811
+Navajo,STONE BUTTE,Proposition 141,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 141,,,Under Votes,90
+Navajo,BLACK BUTTES,Proposition 141,,,Yes,874
+Navajo,BLACK BUTTES,Proposition 141,,,No,1538
+Navajo,BLACK BUTTES,Proposition 141,,,Over Votes,1
+Navajo,BLACK BUTTES,Proposition 141,,,Under Votes,113
+Navajo,HUBBELL,Proposition 141,,,Yes,1023
+Navajo,HUBBELL,Proposition 141,,,No,1297
+Navajo,HUBBELL,Proposition 141,,,Over Votes,0
+Navajo,HUBBELL,Proposition 141,,,Under Votes,114
+Navajo,CEDAR VALLEY,Proposition 141,,,Yes,1135
+Navajo,CEDAR VALLEY,Proposition 141,,,No,1644
+Navajo,CEDAR VALLEY,Proposition 141,,,Over Votes,0
+Navajo,CEDAR VALLEY,Proposition 141,,,Under Votes,132
+Navajo,PAINTED DESERT,Proposition 141,,,Yes,352
+Navajo,PAINTED DESERT,Proposition 141,,,No,360
+Navajo,PAINTED DESERT,Proposition 141,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 141,,,Under Votes,22
+Navajo,PALOMINO,Proposition 141,,,Yes,0
+Navajo,PALOMINO,Proposition 141,,,No,0
+Navajo,PALOMINO,Proposition 141,,,Over Votes,0
+Navajo,PALOMINO,Proposition 141,,,Under Votes,0
+Navajo,MAVERIK,Proposition 141,,,Yes,10
+Navajo,MAVERIK,Proposition 141,,,No,6
+Navajo,MAVERIK,Proposition 141,,,Over Votes,0
+Navajo,MAVERIK,Proposition 141,,,Under Votes,0
+Navajo,WILD HORSE,Proposition 141,,,Yes,2
+Navajo,WILD HORSE,Proposition 141,,,No,1
+Navajo,WILD HORSE,Proposition 141,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 141,,,Under Votes,0
+Navajo,PIONEER,Proposition 141,,,Yes,4438
+Navajo,PIONEER,Proposition 141,,,No,1767
+Navajo,PIONEER,Proposition 141,,,Over Votes,1
+Navajo,PIONEER,Proposition 141,,,Under Votes,152
+Navajo,ANTELOPE,Proposition 141,,,Yes,154
+Navajo,ANTELOPE,Proposition 141,,,No,69
+Navajo,ANTELOPE,Proposition 141,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 141,,,Under Votes,6
+Navajo,JUNIPER,Proposition 141,,,Yes,1065
+Navajo,JUNIPER,Proposition 141,,,No,550
+Navajo,JUNIPER,Proposition 141,,,Over Votes,1
+Navajo,JUNIPER,Proposition 141,,,Under Votes,77
+Navajo,MOGOLLON,Proposition 141,,,Yes,1275
+Navajo,MOGOLLON,Proposition 141,,,No,681
+Navajo,MOGOLLON,Proposition 141,,,Over Votes,1
+Navajo,MOGOLLON,Proposition 141,,,Under Votes,47
+Navajo,BISON,Proposition 141,,,Yes,4496
+Navajo,BISON,Proposition 141,,,No,2571
+Navajo,BISON,Proposition 141,,,Over Votes,6
+Navajo,BISON,Proposition 141,,,Under Votes,263
+Navajo,SITGREAVES,Proposition 141,,,Yes,557
+Navajo,SITGREAVES,Proposition 141,,,No,358
+Navajo,SITGREAVES,Proposition 141,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 141,,,Under Votes,26
+Navajo,SUNRISE,Proposition 141,,,Yes,478
+Navajo,SUNRISE,Proposition 141,,,No,1706
+Navajo,SUNRISE,Proposition 141,,,Over Votes,1
+Navajo,SUNRISE,Proposition 141,,,Under Votes,95
+Navajo,CANYON BUTTE,Proposition 141,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 141,,,No,0
+Navajo,CANYON BUTTE,Proposition 141,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 141,,,Under Votes,0
+Navajo,ELK,Proposition 141,,,Yes,37
+Navajo,ELK,Proposition 141,,,No,31
+Navajo,ELK,Proposition 141,,,Over Votes,0
+Navajo,ELK,Proposition 141,,,Under Votes,2
+Navajo,WOODLAND,Proposition 141,,,Yes,2663
+Navajo,WOODLAND,Proposition 141,,,No,1991
+Navajo,WOODLAND,Proposition 141,,,Over Votes,2
+Navajo,WOODLAND,Proposition 141,,,Under Votes,158
+Navajo,RED BUTTE,Proposition 142,,,No,3030
+Navajo,RED BUTTE,Proposition 142,,,Yes,1578
+Navajo,RED BUTTE,Proposition 142,,,Over Votes,1
+Navajo,RED BUTTE,Proposition 142,,,Under Votes,250
+Navajo,STONE BUTTE,Proposition 142,,,No,782
+Navajo,STONE BUTTE,Proposition 142,,,Yes,368
+Navajo,STONE BUTTE,Proposition 142,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 142,,,Under Votes,97
+Navajo,BLACK BUTTES,Proposition 142,,,No,1649
+Navajo,BLACK BUTTES,Proposition 142,,,Yes,766
+Navajo,BLACK BUTTES,Proposition 142,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 142,,,Under Votes,111
+Navajo,HUBBELL,Proposition 142,,,No,1437
+Navajo,HUBBELL,Proposition 142,,,Yes,872
+Navajo,HUBBELL,Proposition 142,,,Over Votes,0
+Navajo,HUBBELL,Proposition 142,,,Under Votes,125
+Navajo,CEDAR VALLEY,Proposition 142,,,No,1665
+Navajo,CEDAR VALLEY,Proposition 142,,,Yes,1084
+Navajo,CEDAR VALLEY,Proposition 142,,,Over Votes,0
+Navajo,CEDAR VALLEY,Proposition 142,,,Under Votes,162
+Navajo,PAINTED DESERT,Proposition 142,,,No,417
+Navajo,PAINTED DESERT,Proposition 142,,,Yes,294
+Navajo,PAINTED DESERT,Proposition 142,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 142,,,Under Votes,23
+Navajo,PALOMINO,Proposition 142,,,No,0
+Navajo,PALOMINO,Proposition 142,,,Yes,0
+Navajo,PALOMINO,Proposition 142,,,Over Votes,0
+Navajo,PALOMINO,Proposition 142,,,Under Votes,0
+Navajo,MAVERIK,Proposition 142,,,No,7
+Navajo,MAVERIK,Proposition 142,,,Yes,9
+Navajo,MAVERIK,Proposition 142,,,Over Votes,0
+Navajo,MAVERIK,Proposition 142,,,Under Votes,0
+Navajo,WILD HORSE,Proposition 142,,,No,1
+Navajo,WILD HORSE,Proposition 142,,,Yes,2
+Navajo,WILD HORSE,Proposition 142,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 142,,,Under Votes,0
+Navajo,PIONEER,Proposition 142,,,No,2222
+Navajo,PIONEER,Proposition 142,,,Yes,3932
+Navajo,PIONEER,Proposition 142,,,Over Votes,1
+Navajo,PIONEER,Proposition 142,,,Under Votes,203
+Navajo,ANTELOPE,Proposition 142,,,No,93
+Navajo,ANTELOPE,Proposition 142,,,Yes,132
+Navajo,ANTELOPE,Proposition 142,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 142,,,Under Votes,4
+Navajo,JUNIPER,Proposition 142,,,No,766
+Navajo,JUNIPER,Proposition 142,,,Yes,838
+Navajo,JUNIPER,Proposition 142,,,Over Votes,1
+Navajo,JUNIPER,Proposition 142,,,Under Votes,88
+Navajo,MOGOLLON,Proposition 142,,,No,888
+Navajo,MOGOLLON,Proposition 142,,,Yes,1051
+Navajo,MOGOLLON,Proposition 142,,,Over Votes,1
+Navajo,MOGOLLON,Proposition 142,,,Under Votes,64
+Navajo,BISON,Proposition 142,,,No,3314
+Navajo,BISON,Proposition 142,,,Yes,3729
+Navajo,BISON,Proposition 142,,,Over Votes,2
+Navajo,BISON,Proposition 142,,,Under Votes,291
+Navajo,SITGREAVES,Proposition 142,,,No,461
+Navajo,SITGREAVES,Proposition 142,,,Yes,446
+Navajo,SITGREAVES,Proposition 142,,,Over Votes,1
+Navajo,SITGREAVES,Proposition 142,,,Under Votes,33
+Navajo,SUNRISE,Proposition 142,,,No,1708
+Navajo,SUNRISE,Proposition 142,,,Yes,480
+Navajo,SUNRISE,Proposition 142,,,Over Votes,1
+Navajo,SUNRISE,Proposition 142,,,Under Votes,91
+Navajo,CANYON BUTTE,Proposition 142,,,No,0
+Navajo,CANYON BUTTE,Proposition 142,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 142,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 142,,,Under Votes,0
+Navajo,ELK,Proposition 142,,,No,42
+Navajo,ELK,Proposition 142,,,Yes,26
+Navajo,ELK,Proposition 142,,,Over Votes,0
+Navajo,ELK,Proposition 142,,,Under Votes,2
+Navajo,WOODLAND,Proposition 142,,,No,2407
+Navajo,WOODLAND,Proposition 142,,,Yes,2206
+Navajo,WOODLAND,Proposition 142,,,Over Votes,1
+Navajo,WOODLAND,Proposition 142,,,Under Votes,200
+Navajo,RED BUTTE,Proposition 144,,,Yes,1649
+Navajo,RED BUTTE,Proposition 144,,,No,3008
+Navajo,RED BUTTE,Proposition 144,,,Over Votes,1
+Navajo,RED BUTTE,Proposition 144,,,Under Votes,201
+Navajo,STONE BUTTE,Proposition 144,,,Yes,403
+Navajo,STONE BUTTE,Proposition 144,,,No,760
+Navajo,STONE BUTTE,Proposition 144,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 144,,,Under Votes,84
+Navajo,BLACK BUTTES,Proposition 144,,,Yes,863
+Navajo,BLACK BUTTES,Proposition 144,,,No,1571
+Navajo,BLACK BUTTES,Proposition 144,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 144,,,Under Votes,92
+Navajo,HUBBELL,Proposition 144,,,Yes,1025
+Navajo,HUBBELL,Proposition 144,,,No,1319
+Navajo,HUBBELL,Proposition 144,,,Over Votes,0
+Navajo,HUBBELL,Proposition 144,,,Under Votes,90
+Navajo,CEDAR VALLEY,Proposition 144,,,Yes,1301
+Navajo,CEDAR VALLEY,Proposition 144,,,No,1492
+Navajo,CEDAR VALLEY,Proposition 144,,,Over Votes,0
+Navajo,CEDAR VALLEY,Proposition 144,,,Under Votes,118
+Navajo,PAINTED DESERT,Proposition 144,,,Yes,373
+Navajo,PAINTED DESERT,Proposition 144,,,No,346
+Navajo,PAINTED DESERT,Proposition 144,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 144,,,Under Votes,15
+Navajo,PALOMINO,Proposition 144,,,Yes,0
+Navajo,PALOMINO,Proposition 144,,,No,0
+Navajo,PALOMINO,Proposition 144,,,Over Votes,0
+Navajo,PALOMINO,Proposition 144,,,Under Votes,0
+Navajo,MAVERIK,Proposition 144,,,Yes,11
+Navajo,MAVERIK,Proposition 144,,,No,5
+Navajo,MAVERIK,Proposition 144,,,Over Votes,0
+Navajo,MAVERIK,Proposition 144,,,Under Votes,0
+Navajo,WILD HORSE,Proposition 144,,,Yes,2
+Navajo,WILD HORSE,Proposition 144,,,No,1
+Navajo,WILD HORSE,Proposition 144,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 144,,,Under Votes,0
+Navajo,PIONEER,Proposition 144,,,Yes,4873
+Navajo,PIONEER,Proposition 144,,,No,1372
+Navajo,PIONEER,Proposition 144,,,Over Votes,0
+Navajo,PIONEER,Proposition 144,,,Under Votes,113
+Navajo,ANTELOPE,Proposition 144,,,Yes,117
+Navajo,ANTELOPE,Proposition 144,,,No,7
+Navajo,ANTELOPE,Proposition 144,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 144,,,Under Votes,5
+Navajo,JUNIPER,Proposition 144,,,Yes,1196
+Navajo,JUNIPER,Proposition 144,,,No,447
+Navajo,JUNIPER,Proposition 144,,,Over Votes,0
+Navajo,JUNIPER,Proposition 144,,,Under Votes,50
+Navajo,MOGOLLON,Proposition 144,,,Yes,1421
+Navajo,MOGOLLON,Proposition 144,,,No,542
+Navajo,MOGOLLON,Proposition 144,,,Over Votes,0
+Navajo,MOGOLLON,Proposition 144,,,Under Votes,41
+Navajo,BISON,Proposition 144,,,Yes,5021
+Navajo,BISON,Proposition 144,,,No,2159
+Navajo,BISON,Proposition 144,,,Over Votes,1
+Navajo,BISON,Proposition 144,,,Under Votes,155
+Navajo,SITGREAVES,Proposition 144,,,Yes,624
+Navajo,SITGREAVES,Proposition 144,,,No,297
+Navajo,SITGREAVES,Proposition 144,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 144,,,Under Votes,20
+Navajo,SUNRISE,Proposition 144,,,Yes,554
+Navajo,SUNRISE,Proposition 144,,,No,1648
+Navajo,SUNRISE,Proposition 144,,,Over Votes,1
+Navajo,SUNRISE,Proposition 144,,,Under Votes,77
+Navajo,CANYON BUTTE,Proposition 144,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 144,,,No,0
+Navajo,CANYON BUTTE,Proposition 144,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 144,,,Under Votes,0
+Navajo,ELK,Proposition 144,,,Yes,91
+Navajo,ELK,Proposition 144,,,No,76
+Navajo,ELK,Proposition 144,,,Over Votes,0
+Navajo,ELK,Proposition 144,,,Under Votes,3
+Navajo,WOODLAND,Proposition 144,,,Yes,2986
+Navajo,WOODLAND,Proposition 144,,,No,1713
+Navajo,WOODLAND,Proposition 144,,,Over Votes,0
+Navajo,WOODLAND,Proposition 144,,,Under Votes,115
+Navajo,RED BUTTE,Proposition 316,,,Yes,1766
+Navajo,RED BUTTE,Proposition 316,,,No,2889
+Navajo,RED BUTTE,Proposition 316,,,Over Votes,1
+Navajo,RED BUTTE,Proposition 316,,,Under Votes,203
+Navajo,STONE BUTTE,Proposition 316,,,Yes,387
+Navajo,STONE BUTTE,Proposition 316,,,No,796
+Navajo,STONE BUTTE,Proposition 316,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 316,,,Under Votes,64
+Navajo,BLACK BUTTES,Proposition 316,,,Yes,1097
+Navajo,BLACK BUTTES,Proposition 316,,,No,1340
+Navajo,BLACK BUTTES,Proposition 316,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 316,,,Under Votes,89
+Navajo,HUBBELL,Proposition 316,,,Yes,1283
+Navajo,HUBBELL,Proposition 316,,,No,1070
+Navajo,HUBBELL,Proposition 316,,,Over Votes,0
+Navajo,HUBBELL,Proposition 316,,,Under Votes,81
+Navajo,CEDAR VALLEY,Proposition 316,,,Yes,1314
+Navajo,CEDAR VALLEY,Proposition 316,,,No,1489
+Navajo,CEDAR VALLEY,Proposition 316,,,Over Votes,0
+Navajo,CEDAR VALLEY,Proposition 316,,,Under Votes,108
+Navajo,PAINTED DESERT,Proposition 316,,,Yes,444
+Navajo,PAINTED DESERT,Proposition 316,,,No,273
+Navajo,PAINTED DESERT,Proposition 316,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 316,,,Under Votes,17
+Navajo,PALOMINO,Proposition 316,,,Yes,0
+Navajo,PALOMINO,Proposition 316,,,No,0
+Navajo,PALOMINO,Proposition 316,,,Over Votes,0
+Navajo,PALOMINO,Proposition 316,,,Under Votes,0
+Navajo,MAVERIK,Proposition 316,,,Yes,14
+Navajo,MAVERIK,Proposition 316,,,No,1
+Navajo,MAVERIK,Proposition 316,,,Over Votes,0
+Navajo,MAVERIK,Proposition 316,,,Under Votes,1
+Navajo,WILD HORSE,Proposition 316,,,Yes,1
+Navajo,WILD HORSE,Proposition 316,,,No,2
+Navajo,WILD HORSE,Proposition 316,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 316,,,Under Votes,0
+Navajo,PIONEER,Proposition 316,,,Yes,4754
+Navajo,PIONEER,Proposition 316,,,No,1458
+Navajo,PIONEER,Proposition 316,,,Over Votes,1
+Navajo,PIONEER,Proposition 316,,,Under Votes,145
+Navajo,ANTELOPE,Proposition 316,,,Yes,177
+Navajo,ANTELOPE,Proposition 316,,,No,47
+Navajo,ANTELOPE,Proposition 316,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 316,,,Under Votes,5
+Navajo,JUNIPER,Proposition 316,,,Yes,1260
+Navajo,JUNIPER,Proposition 316,,,No,373
+Navajo,JUNIPER,Proposition 316,,,Over Votes,0
+Navajo,JUNIPER,Proposition 316,,,Under Votes,60
+Navajo,MOGOLLON,Proposition 316,,,Yes,1479
+Navajo,MOGOLLON,Proposition 316,,,No,483
+Navajo,MOGOLLON,Proposition 316,,,Over Votes,1
+Navajo,MOGOLLON,Proposition 316,,,Under Votes,41
+Navajo,BISON,Proposition 316,,,Yes,5339
+Navajo,BISON,Proposition 316,,,No,1792
+Navajo,BISON,Proposition 316,,,Over Votes,1
+Navajo,BISON,Proposition 316,,,Under Votes,204
+Navajo,SITGREAVES,Proposition 316,,,Yes,681
+Navajo,SITGREAVES,Proposition 316,,,No,237
+Navajo,SITGREAVES,Proposition 316,,,Over Votes,1
+Navajo,SITGREAVES,Proposition 316,,,Under Votes,22
+Navajo,SUNRISE,Proposition 316,,,Yes,593
+Navajo,SUNRISE,Proposition 316,,,No,1638
+Navajo,SUNRISE,Proposition 316,,,Over Votes,1
+Navajo,SUNRISE,Proposition 316,,,Under Votes,48
+Navajo,CANYON BUTTE,Proposition 316,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 316,,,No,0
+Navajo,CANYON BUTTE,Proposition 316,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 316,,,Under Votes,0
+Navajo,ELK,Proposition 316,,,Yes,44
+Navajo,ELK,Proposition 316,,,No,25
+Navajo,ELK,Proposition 316,,,Over Votes,0
+Navajo,ELK,Proposition 316,,,Under Votes,1
+Navajo,WOODLAND,Proposition 316,,,Yes,3314
+Navajo,WOODLAND,Proposition 316,,,No,1380
+Navajo,WOODLAND,Proposition 316,,,Over Votes,0
+Navajo,WOODLAND,Proposition 316,,,Under Votes,120
+Navajo,RED BUTTE,Proposition 317,,,Yes,2145
+Navajo,RED BUTTE,Proposition 317,,,No,2512
+Navajo,RED BUTTE,Proposition 317,,,Over Votes,0
+Navajo,RED BUTTE,Proposition 317,,,Under Votes,202
+Navajo,STONE BUTTE,Proposition 317,,,Yes,504
+Navajo,STONE BUTTE,Proposition 317,,,No,675
+Navajo,STONE BUTTE,Proposition 317,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 317,,,Under Votes,68
+Navajo,BLACK BUTTES,Proposition 317,,,Yes,4218
+Navajo,BLACK BUTTES,Proposition 317,,,No,1215
+Navajo,BLACK BUTTES,Proposition 317,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 317,,,Under Votes,93
+Navajo,HUBBELL,Proposition 317,,,Yes,1331
+Navajo,HUBBELL,Proposition 317,,,No,1025
+Navajo,HUBBELL,Proposition 317,,,Over Votes,0
+Navajo,HUBBELL,Proposition 317,,,Under Votes,78
+Navajo,CEDAR VALLEY,Proposition 317,,,Yes,1524
+Navajo,CEDAR VALLEY,Proposition 317,,,No,1277
+Navajo,CEDAR VALLEY,Proposition 317,,,Over Votes,1
+Navajo,CEDAR VALLEY,Proposition 317,,,Under Votes,109
+Navajo,PAINTED DESERT,Proposition 317,,,Yes,470
+Navajo,PAINTED DESERT,Proposition 317,,,No,249
+Navajo,PAINTED DESERT,Proposition 317,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 317,,,Under Votes,15
+Navajo,PALOMINO,Proposition 317,,,Yes,0
+Navajo,PALOMINO,Proposition 317,,,No,0
+Navajo,PALOMINO,Proposition 317,,,Over Votes,0
+Navajo,PALOMINO,Proposition 317,,,Under Votes,0
+Navajo,MAVERIK,Proposition 317,,,Yes,14
+Navajo,MAVERIK,Proposition 317,,,No,2
+Navajo,MAVERIK,Proposition 317,,,Over Votes,0
+Navajo,MAVERIK,Proposition 317,,,Under Votes,0
+Navajo,WILD HORSE,Proposition 317,,,Yes,1
+Navajo,WILD HORSE,Proposition 317,,,No,2
+Navajo,WILD HORSE,Proposition 317,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 317,,,Under Votes,0
+Navajo,PIONEER,Proposition 317,,,Yes,2257
+Navajo,PIONEER,Proposition 317,,,No,971
+Navajo,PIONEER,Proposition 317,,,Over Votes,0
+Navajo,PIONEER,Proposition 317,,,Under Votes,130
+Navajo,ANTELOPE,Proposition 317,,,Yes,182
+Navajo,ANTELOPE,Proposition 317,,,No,40
+Navajo,ANTELOPE,Proposition 317,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 317,,,Under Votes,7
+Navajo,JUNIPER,Proposition 317,,,Yes,1328
+Navajo,JUNIPER,Proposition 317,,,No,314
+Navajo,JUNIPER,Proposition 317,,,Over Votes,1
+Navajo,JUNIPER,Proposition 317,,,Under Votes,50
+Navajo,MOGOLLON,Proposition 317,,,Yes,1590
+Navajo,MOGOLLON,Proposition 317,,,No,382
+Navajo,MOGOLLON,Proposition 317,,,Over Votes,0
+Navajo,MOGOLLON,Proposition 317,,,Under Votes,32
+Navajo,BISON,Proposition 317,,,Yes,5671
+Navajo,BISON,Proposition 317,,,No,1487
+Navajo,BISON,Proposition 317,,,Over Votes,3
+Navajo,BISON,Proposition 317,,,Under Votes,175
+Navajo,SITGREAVES,Proposition 317,,,Yes,714
+Navajo,SITGREAVES,Proposition 317,,,No,205
+Navajo,SITGREAVES,Proposition 317,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 317,,,Under Votes,22
+Navajo,SUNRISE,Proposition 317,,,Yes,754
+Navajo,SUNRISE,Proposition 317,,,No,1475
+Navajo,SUNRISE,Proposition 317,,,Over Votes,2
+Navajo,SUNRISE,Proposition 317,,,Under Votes,49
+Navajo,CANYON BUTTE,Proposition 317,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 317,,,No,0
+Navajo,CANYON BUTTE,Proposition 317,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 317,,,Under Votes,0
+Navajo,ELK,Proposition 317,,,Yes,52
+Navajo,ELK,Proposition 317,,,No,17
+Navajo,ELK,Proposition 317,,,Over Votes,0
+Navajo,ELK,Proposition 317,,,Under Votes,1
+Navajo,WOODLAND,Proposition 317,,,Yes,3484
+Navajo,WOODLAND,Proposition 317,,,No,1213
+Navajo,WOODLAND,Proposition 317,,,Over Votes,1
+Navajo,WOODLAND,Proposition 317,,,Under Votes,116
+Navajo,RED BUTTE,Proposition 318,,,Yes,2017
+Navajo,RED BUTTE,Proposition 318,,,No,2631
+Navajo,RED BUTTE,Proposition 318,,,Over Votes,0
+Navajo,RED BUTTE,Proposition 318,,,Under Votes,211
+Navajo,STONE BUTTE,Proposition 318,,,Yes,497
+Navajo,STONE BUTTE,Proposition 318,,,No,692
+Navajo,STONE BUTTE,Proposition 318,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 318,,,Under Votes,58
+Navajo,BLACK BUTTES,Proposition 318,,,Yes,1125
+Navajo,BLACK BUTTES,Proposition 318,,,No,1318
+Navajo,BLACK BUTTES,Proposition 318,,,Over Votes,1
+Navajo,BLACK BUTTES,Proposition 318,,,Under Votes,82
+Navajo,HUBBELL,Proposition 318,,,Yes,1358
+Navajo,HUBBELL,Proposition 318,,,No,990
+Navajo,HUBBELL,Proposition 318,,,Over Votes,0
+Navajo,HUBBELL,Proposition 318,,,Under Votes,86
+Navajo,CEDAR VALLEY,Proposition 318,,,Yes,1527
+Navajo,CEDAR VALLEY,Proposition 318,,,No,1271
+Navajo,CEDAR VALLEY,Proposition 318,,,Over Votes,0
+Navajo,CEDAR VALLEY,Proposition 318,,,Under Votes,113
+Navajo,PAINTED DESERT,Proposition 318,,,Yes,480
+Navajo,PAINTED DESERT,Proposition 318,,,No,238
+Navajo,PAINTED DESERT,Proposition 318,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 318,,,Under Votes,16
+Navajo,PALOMINO,Proposition 318,,,Yes,0
+Navajo,PALOMINO,Proposition 318,,,No,0
+Navajo,PALOMINO,Proposition 318,,,Over Votes,0
+Navajo,PALOMINO,Proposition 318,,,Under Votes,0
+Navajo,MAVERIK,Proposition 318,,,Yes,15
+Navajo,MAVERIK,Proposition 318,,,No,1
+Navajo,MAVERIK,Proposition 318,,,Over Votes,0
+Navajo,MAVERIK,Proposition 318,,,Under Votes,0
+Navajo,WILD HORSE,Proposition 318,,,Yes,1
+Navajo,WILD HORSE,Proposition 318,,,No,2
+Navajo,WILD HORSE,Proposition 318,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 318,,,Under Votes,0
+Navajo,PIONEER,Proposition 318,,,Yes,5380
+Navajo,PIONEER,Proposition 318,,,No,858
+Navajo,PIONEER,Proposition 318,,,Over Votes,0
+Navajo,PIONEER,Proposition 318,,,Under Votes,120
+Navajo,ANTELOPE,Proposition 318,,,Yes,181
+Navajo,ANTELOPE,Proposition 318,,,No,42
+Navajo,ANTELOPE,Proposition 318,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 318,,,Under Votes,6
+Navajo,JUNIPER,Proposition 318,,,Yes,1373
+Navajo,JUNIPER,Proposition 318,,,No,271
+Navajo,JUNIPER,Proposition 318,,,Over Votes,2
+Navajo,JUNIPER,Proposition 318,,,Under Votes,47
+Navajo,MOGOLLON,Proposition 318,,,Yes,1605
+Navajo,MOGOLLON,Proposition 318,,,No,360
+Navajo,MOGOLLON,Proposition 318,,,Over Votes,0
+Navajo,MOGOLLON,Proposition 318,,,Under Votes,39
+Navajo,BISON,Proposition 318,,,Yes,5807
+Navajo,BISON,Proposition 318,,,No,1369
+Navajo,BISON,Proposition 318,,,Over Votes,2
+Navajo,BISON,Proposition 318,,,Under Votes,158
+Navajo,SITGREAVES,Proposition 318,,,Yes,725
+Navajo,SITGREAVES,Proposition 318,,,No,194
+Navajo,SITGREAVES,Proposition 318,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 318,,,Under Votes,22
+Navajo,SUNRISE,Proposition 318,,,Yes,755
+Navajo,SUNRISE,Proposition 318,,,No,1476
+Navajo,SUNRISE,Proposition 318,,,Over Votes,1
+Navajo,SUNRISE,Proposition 318,,,Under Votes,48
+Navajo,CANYON BUTTE,Proposition 318,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 318,,,No,0
+Navajo,CANYON BUTTE,Proposition 318,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 318,,,Under Votes,0
+Navajo,ELK,Proposition 318,,,Yes,54
+Navajo,ELK,Proposition 318,,,No,14
+Navajo,ELK,Proposition 318,,,Over Votes,0
+Navajo,ELK,Proposition 318,,,Under Votes,2
+Navajo,WOODLAND,Proposition 318,,,Yes,3546
+Navajo,WOODLAND,Proposition 318,,,No,1145
+Navajo,WOODLAND,Proposition 318,,,Over Votes,0
+Navajo,WOODLAND,Proposition 318,,,Under Votes,123
+Navajo,RED BUTTE,Proposition 319,,,Yes,2001
+Navajo,RED BUTTE,Proposition 319,,,No,2651
+Navajo,RED BUTTE,Proposition 319,,,Over Votes,4
+Navajo,RED BUTTE,Proposition 319,,,Under Votes,203
+Navajo,STONE BUTTE,Proposition 319,,,Yes,454
+Navajo,STONE BUTTE,Proposition 319,,,No,728
+Navajo,STONE BUTTE,Proposition 319,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 319,,,Under Votes,65
+Navajo,BLACK BUTTES,Proposition 319,,,Yes,1226
+Navajo,BLACK BUTTES,Proposition 319,,,No,1215
+Navajo,BLACK BUTTES,Proposition 319,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 319,,,Under Votes,85
+Navajo,HUBBELL,Proposition 319,,,Yes,1301
+Navajo,HUBBELL,Proposition 319,,,No,1042
+Navajo,HUBBELL,Proposition 319,,,Over Votes,2
+Navajo,HUBBELL,Proposition 319,,,Under Votes,89
+Navajo,CEDAR VALLEY,Proposition 319,,,Yes,1376
+Navajo,CEDAR VALLEY,Proposition 319,,,No,1429
+Navajo,CEDAR VALLEY,Proposition 319,,,Over Votes,1
+Navajo,CEDAR VALLEY,Proposition 319,,,Under Votes,105
+Navajo,PAINTED DESERT,Proposition 319,,,Yes,409
+Navajo,PAINTED DESERT,Proposition 319,,,No,301
+Navajo,PAINTED DESERT,Proposition 319,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 319,,,Under Votes,24
+Navajo,PALOMINO,Proposition 319,,,Yes,0
+Navajo,PALOMINO,Proposition 319,,,No,0
+Navajo,PALOMINO,Proposition 319,,,Over Votes,0
+Navajo,PALOMINO,Proposition 319,,,Under Votes,0
+Navajo,MAVERIK,Proposition 319,,,Yes,3
+Navajo,MAVERIK,Proposition 319,,,No,2
+Navajo,MAVERIK,Proposition 319,,,Over Votes,0
+Navajo,MAVERIK,Proposition 319,,,Under Votes,1
+Navajo,WILD HORSE,Proposition 319,,,Yes,11
+Navajo,WILD HORSE,Proposition 319,,,No,2
+Navajo,WILD HORSE,Proposition 319,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 319,,,Under Votes,0
+Navajo,PIONEER,Proposition 319,,,Yes,4636
+Navajo,PIONEER,Proposition 319,,,No,1567
+Navajo,PIONEER,Proposition 319,,,Over Votes,0
+Navajo,PIONEER,Proposition 319,,,Under Votes,155
+Navajo,ANTELOPE,Proposition 319,,,Yes,153
+Navajo,ANTELOPE,Proposition 319,,,No,70
+Navajo,ANTELOPE,Proposition 319,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 319,,,Under Votes,6
+Navajo,JUNIPER,Proposition 319,,,Yes,1177
+Navajo,JUNIPER,Proposition 319,,,No,459
+Navajo,JUNIPER,Proposition 319,,,Over Votes,1
+Navajo,JUNIPER,Proposition 319,,,Under Votes,56
+Navajo,MOGOLLON,Proposition 319,,,Yes,1308
+Navajo,MOGOLLON,Proposition 319,,,No,640
+Navajo,MOGOLLON,Proposition 319,,,Over Votes,2
+Navajo,MOGOLLON,Proposition 319,,,Under Votes,54
+Navajo,BISON,Proposition 319,,,Yes,4891
+Navajo,BISON,Proposition 319,,,No,2235
+Navajo,BISON,Proposition 319,,,Over Votes,1
+Navajo,BISON,Proposition 319,,,Under Votes,209
+Navajo,SITGREAVES,Proposition 319,,,Yes,601
+Navajo,SITGREAVES,Proposition 319,,,No,316
+Navajo,SITGREAVES,Proposition 319,,,Over Votes,2
+Navajo,SITGREAVES,Proposition 319,,,Under Votes,22
+Navajo,SUNRISE,Proposition 319,,,Yes,664
+Navajo,SUNRISE,Proposition 319,,,No,1562
+Navajo,SUNRISE,Proposition 319,,,Over Votes,2
+Navajo,SUNRISE,Proposition 319,,,Under Votes,52
+Navajo,CANYON BUTTE,Proposition 319,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 319,,,No,0
+Navajo,CANYON BUTTE,Proposition 319,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 319,,,Under Votes,0
+Navajo,ELK,Proposition 319,,,Yes,41
+Navajo,ELK,Proposition 319,,,No,25
+Navajo,ELK,Proposition 319,,,Over Votes,0
+Navajo,ELK,Proposition 319,,,Under Votes,4
+Navajo,WOODLAND,Proposition 319,,,Yes,2904
+Navajo,WOODLAND,Proposition 319,,,No,1767
+Navajo,WOODLAND,Proposition 319,,,Over Votes,0
+Navajo,WOODLAND,Proposition 319,,,Under Votes,143
+Navajo,RED BUTTE,Proposition 320,,,Yes,1776
+Navajo,RED BUTTE,Proposition 320,,,No,2699
+Navajo,RED BUTTE,Proposition 320,,,Over Votes,0
+Navajo,RED BUTTE,Proposition 320,,,Under Votes,384
+Navajo,STONE BUTTE,Proposition 320,,,Yes,423
+Navajo,STONE BUTTE,Proposition 320,,,No,703
+Navajo,STONE BUTTE,Proposition 320,,,Over Votes,0
+Navajo,STONE BUTTE,Proposition 320,,,Under Votes,121
+Navajo,BLACK BUTTES,Proposition 320,,,Yes,966
+Navajo,BLACK BUTTES,Proposition 320,,,No,1384
+Navajo,BLACK BUTTES,Proposition 320,,,Over Votes,1
+Navajo,BLACK BUTTES,Proposition 320,,,Under Votes,175
+Navajo,HUBBELL,Proposition 320,,,Yes,1001
+Navajo,HUBBELL,Proposition 320,,,No,1304
+Navajo,HUBBELL,Proposition 320,,,Over Votes,0
+Navajo,HUBBELL,Proposition 320,,,Under Votes,179
+Navajo,CEDAR VALLEY,Proposition 320,,,Yes,1117
+Navajo,CEDAR VALLEY,Proposition 320,,,No,1563
+Navajo,CEDAR VALLEY,Proposition 320,,,Over Votes,1
+Navajo,CEDAR VALLEY,Proposition 320,,,Under Votes,230
+Navajo,PAINTED DESERT,Proposition 320,,,Yes,300
+Navajo,PAINTED DESERT,Proposition 320,,,No,397
+Navajo,PAINTED DESERT,Proposition 320,,,Over Votes,0
+Navajo,PAINTED DESERT,Proposition 320,,,Under Votes,7
+Navajo,PALOMINO,Proposition 320,,,Yes,0
+Navajo,PALOMINO,Proposition 320,,,No,0
+Navajo,PALOMINO,Proposition 320,,,Over Votes,0
+Navajo,PALOMINO,Proposition 320,,,Under Votes,0
+Navajo,MAVERIK,Proposition 320,,,Yes,15
+Navajo,MAVERIK,Proposition 320,,,No,0
+Navajo,MAVERIK,Proposition 320,,,Over Votes,0
+Navajo,MAVERIK,Proposition 320,,,Under Votes,1
+Navajo,WILD HORSE,Proposition 320,,,Yes,1
+Navajo,WILD HORSE,Proposition 320,,,No,2
+Navajo,WILD HORSE,Proposition 320,,,Over Votes,0
+Navajo,WILD HORSE,Proposition 320,,,Under Votes,0
+Navajo,PIONEER,Proposition 320,,,Yes,3780
+Navajo,PIONEER,Proposition 320,,,No,2176
+Navajo,PIONEER,Proposition 320,,,Over Votes,1
+Navajo,PIONEER,Proposition 320,,,Under Votes,401
+Navajo,ANTELOPE,Proposition 320,,,Yes,133
+Navajo,ANTELOPE,Proposition 320,,,No,79
+Navajo,ANTELOPE,Proposition 320,,,Over Votes,0
+Navajo,ANTELOPE,Proposition 320,,,Under Votes,17
+Navajo,JUNIPER,Proposition 320,,,Yes,1034
+Navajo,JUNIPER,Proposition 320,,,No,542
+Navajo,JUNIPER,Proposition 320,,,Over Votes,0
+Navajo,JUNIPER,Proposition 320,,,Under Votes,117
+Navajo,MOGOLLON,Proposition 320,,,Yes,1199
+Navajo,MOGOLLON,Proposition 320,,,No,648
+Navajo,MOGOLLON,Proposition 320,,,Over Votes,0
+Navajo,MOGOLLON,Proposition 320,,,Under Votes,157
+Navajo,BISON,Proposition 320,,,Yes,4360
+Navajo,BISON,Proposition 320,,,No,2576
+Navajo,BISON,Proposition 320,,,Over Votes,3
+Navajo,BISON,Proposition 320,,,Under Votes,397
+Navajo,SITGREAVES,Proposition 320,,,Yes,572
+Navajo,SITGREAVES,Proposition 320,,,No,335
+Navajo,SITGREAVES,Proposition 320,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 320,,,Under Votes,34
+Navajo,SUNRISE,Proposition 320,,,Yes,530
+Navajo,SUNRISE,Proposition 320,,,No,1628
+Navajo,SUNRISE,Proposition 320,,,Over Votes,2
+Navajo,SUNRISE,Proposition 320,,,Under Votes,120
+Navajo,CANYON BUTTE,Proposition 320,,,Yes,0
+Navajo,CANYON BUTTE,Proposition 320,,,No,0
+Navajo,CANYON BUTTE,Proposition 320,,,Over Votes,0
+Navajo,CANYON BUTTE,Proposition 320,,,Under Votes,0
+Navajo,ELK,Proposition 320,,,Yes,45
+Navajo,ELK,Proposition 320,,,No,2
+Navajo,ELK,Proposition 320,,,Over Votes,0
+Navajo,ELK,Proposition 320,,,Under Votes,3
+Navajo,WOODLAND,Proposition 320,,,Yes,2726
+Navajo,WOODLAND,Proposition 320,,,No,1906
+Navajo,WOODLAND,Proposition 320,,,Over Votes,1
+Navajo,WOODLAND,Proposition 320,,,Under Votes,181
+Navajo,BISON,Question 1,,,Yes,273
+Navajo,BISON,Question 1,,,No,317
+Navajo,BISON,Question 1,,,Over Votes,0
+Navajo,BISON,Question 1,,,Under Votes,41
+Navajo,SITGREAVES,Question 1,,,Yes,433
+Navajo,SITGREAVES,Question 1,,,No,483
+Navajo,SITGREAVES,Question 1,,,Over Votes,0
+Navajo,SITGREAVES,Question 1,,,Under Votes,24
+Navajo,SUNRISE,Question 1,,,Yes,4
+Navajo,SUNRISE,Question 1,,,No,6
+Navajo,SUNRISE,Question 1,,,Over Votes,0
+Navajo,SUNRISE,Question 1,,,Under Votes,0
+Navajo,ELK,Question 1,,,Yes,33
+Navajo,ELK,Question 1,,,No,34
+Navajo,ELK,Question 1,,,Over Votes,0
+Navajo,ELK,Question 1,,,Under Votes,3
+Navajo,WOODLAND,Question 1,,,Yes,2457
+Navajo,WOODLAND,Question 1,,,No,2205
+Navajo,WOODLAND,Question 1,,,Over Votes,0
+Navajo,WOODLAND,Question 1,,,Under Votes,152
+Navajo,BISON,Question 2,,,Yes,259
+Navajo,BISON,Question 2,,,No,324
+Navajo,BISON,Question 2,,,Over Votes,0
+Navajo,BISON,Question 2,,,Under Votes,48
+Navajo,SITGREAVES,Question 2,,,Yes,427
+Navajo,SITGREAVES,Question 2,,,No,487
+Navajo,SITGREAVES,Question 2,,,Over Votes,0
+Navajo,SITGREAVES,Question 2,,,Under Votes,26
+Navajo,SUNRISE,Question 2,,,Yes,2
+Navajo,SUNRISE,Question 2,,,No,8
+Navajo,SUNRISE,Question 2,,,Over Votes,0
+Navajo,SUNRISE,Question 2,,,Under Votes,0
+Navajo,ELK,Question 2,,,Yes,34
+Navajo,ELK,Question 2,,,No,32
+Navajo,ELK,Question 2,,,Over Votes,0
+Navajo,ELK,Question 2,,,Under Votes,4
+Navajo,WOODLAND,Question 2,,,Yes,2432
+Navajo,WOODLAND,Question 2,,,No,2200
+Navajo,WOODLAND,Question 2,,,Over Votes,0
+Navajo,WOODLAND,Question 2,,,Under Votes,182
+Navajo,BLACK BUTTES,Proposition 449,,,Yes,0
+Navajo,BLACK BUTTES,Proposition 449,,,No,0
+Navajo,BLACK BUTTES,Proposition 449,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 449,,,Under Votes,0
+Navajo,HUBBELL,Proposition 449,,,Yes,1278
+Navajo,HUBBELL,Proposition 449,,,No,840
+Navajo,HUBBELL,Proposition 449,,,Over Votes,0
+Navajo,HUBBELL,Proposition 449,,,Under Votes,66
+Navajo,BLACK BUTTES,Proposition 450,,,Yes,0
+Navajo,BLACK BUTTES,Proposition 450,,,No,0
+Navajo,BLACK BUTTES,Proposition 450,,,Over Votes,0
+Navajo,BLACK BUTTES,Proposition 450,,,Under Votes,0
+Navajo,HUBBELL,Proposition 450,,,Yes,1349
+Navajo,HUBBELL,Proposition 450,,,No,732
+Navajo,HUBBELL,Proposition 450,,,Over Votes,0
+Navajo,HUBBELL,Proposition 450,,,Under Votes,103
+Navajo,PIONEER,Proposition 455,,,Yes,62
+Navajo,PIONEER,Proposition 455,,,No,33
+Navajo,PIONEER,Proposition 455,,,Over Votes,0
+Navajo,PIONEER,Proposition 455,,,Under Votes,7
+Navajo,JUNIPER,Proposition 455,,,Yes,748
+Navajo,JUNIPER,Proposition 455,,,No,391
+Navajo,JUNIPER,Proposition 455,,,Over Votes,0
+Navajo,JUNIPER,Proposition 455,,,Under Votes,81
+Navajo,BISON,Proposition 455,,,Yes,4198
+Navajo,BISON,Proposition 455,,,No,2362
+Navajo,BISON,Proposition 455,,,Over Votes,3
+Navajo,BISON,Proposition 455,,,Under Votes,298
+Navajo,SITGREAVES,Proposition 455,,,Yes,498
+Navajo,SITGREAVES,Proposition 455,,,No,390
+Navajo,SITGREAVES,Proposition 455,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 455,,,Under Votes,23
+Navajo,SUNRISE,Proposition 455,,,Yes,0
+Navajo,SUNRISE,Proposition 455,,,No,0
+Navajo,SUNRISE,Proposition 455,,,Over Votes,0
+Navajo,SUNRISE,Proposition 455,,,Under Votes,0
+Navajo,ELK,Proposition 455,,,Yes,46
+Navajo,ELK,Proposition 455,,,No,20
+Navajo,ELK,Proposition 455,,,Over Votes,0
+Navajo,ELK,Proposition 455,,,Under Votes,4
+Navajo,WOODLAND,Proposition 455,,,Yes,1623
+Navajo,WOODLAND,Proposition 455,,,No,1011
+Navajo,WOODLAND,Proposition 455,,,Over Votes,0
+Navajo,WOODLAND,Proposition 455,,,Under Votes,86
+Navajo,BISON,Proposition 456,,,Yes,0
+Navajo,BISON,Proposition 456,,,No,0
+Navajo,BISON,Proposition 456,,,Over Votes,0
+Navajo,BISON,Proposition 456,,,Under Votes,0
+Navajo,SITGREAVES,Proposition 456,,,Yes,67
+Navajo,SITGREAVES,Proposition 456,,,No,54
+Navajo,SITGREAVES,Proposition 456,,,Over Votes,0
+Navajo,SITGREAVES,Proposition 456,,,Under Votes,6
+Navajo,SUNRISE,Proposition 456,,,Yes,3
+Navajo,SUNRISE,Proposition 456,,,No,6
+Navajo,SUNRISE,Proposition 456,,,Over Votes,0
+Navajo,SUNRISE,Proposition 456,,,Under Votes,0
+Navajo,WOODLAND,Proposition 456,,,Yes,1083
+Navajo,WOODLAND,Proposition 456,,,No,650
+Navajo,WOODLAND,Proposition 456,,,Over Votes,0
+Navajo,WOODLAND,Proposition 456,,,Under Votes,87
