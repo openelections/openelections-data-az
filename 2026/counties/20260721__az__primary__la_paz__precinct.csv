@@ -1,0 +1,1219 @@
+county,precinct,office,district,party,candidate,votes
+La Paz,051 Parker,Registered Voters,,,,3015
+La Paz,051 Parker,Ballots Cast,,,,584
+La Paz,051 Parker,Ballots Cast - Blank,,,,2
+La Paz,052 Poston,Registered Voters,,,,593
+La Paz,052 Poston,Ballots Cast,,,,77
+La Paz,052 Poston,Ballots Cast - Blank,,,,0
+La Paz,054 Upriver,Registered Voters,,,,2223
+La Paz,054 Upriver,Ballots Cast,,,,537
+La Paz,054 Upriver,Ballots Cast - Blank,,,,0
+La Paz,055 Bouse,Registered Voters,,,,663
+La Paz,055 Bouse,Ballots Cast,,,,216
+La Paz,055 Bouse,Ballots Cast - Blank,,,,1
+La Paz,056 Wenden,Registered Voters,,,,238
+La Paz,056 Wenden,Ballots Cast,,,,44
+La Paz,056 Wenden,Ballots Cast - Blank,,,,0
+La Paz,057 Salome,Registered Voters,,,,1187
+La Paz,057 Salome,Ballots Cast,,,,335
+La Paz,057 Salome,Ballots Cast - Blank,,,,1
+La Paz,058 Quartzsite Two,Registered Voters,,,,1462
+La Paz,058 Quartzsite Two,Ballots Cast,,,,445
+La Paz,058 Quartzsite Two,Ballots Cast - Blank,,,,1
+La Paz,059 Cibola,Registered Voters,,,,154
+La Paz,059 Cibola,Ballots Cast,,,,25
+La Paz,059 Cibola,Ballots Cast - Blank,,,,0
+La Paz,060 Ehrenberg,Registered Voters,,,,646
+La Paz,060 Ehrenberg,Ballots Cast,,,,116
+La Paz,060 Ehrenberg,Ballots Cast - Blank,,,,0
+La Paz,062 Vicksburg,Registered Voters,,,,273
+La Paz,062 Vicksburg,Ballots Cast,,,,72
+La Paz,062 Vicksburg,Ballots Cast - Blank,,,,0
+La Paz,064 Quartzsite Three,Registered Voters,,,,765
+La Paz,064 Quartzsite Three,Ballots Cast,,,,187
+La Paz,064 Quartzsite Three,Ballots Cast - Blank,,,,0
+La Paz,051 Parker,U.S. House,9,REP,Paul Gosar,334
+La Paz,051 Parker,U.S. House,9,REP,Write-in,6
+La Paz,052 Poston,U.S. House,9,REP,Paul Gosar,34
+La Paz,052 Poston,U.S. House,9,REP,Write-in,0
+La Paz,054 Upriver,U.S. House,9,REP,Paul Gosar,406
+La Paz,054 Upriver,U.S. House,9,REP,Write-in,2
+La Paz,055 Bouse,U.S. House,9,REP,Paul Gosar,164
+La Paz,055 Bouse,U.S. House,9,REP,Write-in,1
+La Paz,056 Wenden,U.S. House,9,REP,Paul Gosar,28
+La Paz,056 Wenden,U.S. House,9,REP,Write-in,1
+La Paz,057 Salome,U.S. House,9,REP,Paul Gosar,244
+La Paz,057 Salome,U.S. House,9,REP,Write-in,3
+La Paz,058 Quartzsite Two,U.S. House,9,REP,Paul Gosar,294
+La Paz,058 Quartzsite Two,U.S. House,9,REP,Write-in,3
+La Paz,059 Cibola,U.S. House,9,REP,Paul Gosar,22
+La Paz,059 Cibola,U.S. House,9,REP,Write-in,0
+La Paz,060 Ehrenberg,U.S. House,9,REP,Paul Gosar,84
+La Paz,060 Ehrenberg,U.S. House,9,REP,Write-in,0
+La Paz,062 Vicksburg,U.S. House,9,REP,Paul Gosar,54
+La Paz,062 Vicksburg,U.S. House,9,REP,Write-in,0
+La Paz,064 Quartzsite Three,U.S. House,9,REP,Paul Gosar,134
+La Paz,064 Quartzsite Three,U.S. House,9,REP,Write-in,0
+La Paz,051 Parker,Governor,,REP,Andy Biggs,250
+La Paz,051 Parker,Governor,,REP,Ken Miceli,22
+La Paz,051 Parker,Governor,,REP,Scott Neely,43
+La Paz,051 Parker,Governor,,REP,David Schweikert,33
+La Paz,051 Parker,Governor,,REP,Write-in,5
+La Paz,052 Poston,Governor,,REP,Andy Biggs,29
+La Paz,052 Poston,Governor,,REP,Ken Miceli,0
+La Paz,052 Poston,Governor,,REP,Scott Neely,2
+La Paz,052 Poston,Governor,,REP,David Schweikert,2
+La Paz,052 Poston,Governor,,REP,Write-in,2
+La Paz,054 Upriver,Governor,,REP,Andy Biggs,337
+La Paz,054 Upriver,Governor,,REP,Ken Miceli,13
+La Paz,054 Upriver,Governor,,REP,Scott Neely,52
+La Paz,054 Upriver,Governor,,REP,David Schweikert,33
+La Paz,054 Upriver,Governor,,REP,Write-in,1
+La Paz,055 Bouse,Governor,,REP,Andy Biggs,122
+La Paz,055 Bouse,Governor,,REP,Ken Miceli,7
+La Paz,055 Bouse,Governor,,REP,Scott Neely,28
+La Paz,055 Bouse,Governor,,REP,David Schweikert,14
+La Paz,055 Bouse,Governor,,REP,Write-in,2
+La Paz,056 Wenden,Governor,,REP,Andy Biggs,24
+La Paz,056 Wenden,Governor,,REP,Ken Miceli,0
+La Paz,056 Wenden,Governor,,REP,Scott Neely,5
+La Paz,056 Wenden,Governor,,REP,David Schweikert,4
+La Paz,056 Wenden,Governor,,REP,Write-in,0
+La Paz,057 Salome,Governor,,REP,Andy Biggs,194
+La Paz,057 Salome,Governor,,REP,Ken Miceli,16
+La Paz,057 Salome,Governor,,REP,Scott Neely,23
+La Paz,057 Salome,Governor,,REP,David Schweikert,26
+La Paz,057 Salome,Governor,,REP,Write-in,1
+La Paz,058 Quartzsite Two,Governor,,REP,Andy Biggs,196
+La Paz,058 Quartzsite Two,Governor,,REP,Ken Miceli,16
+La Paz,058 Quartzsite Two,Governor,,REP,Scott Neely,78
+La Paz,058 Quartzsite Two,Governor,,REP,David Schweikert,33
+La Paz,058 Quartzsite Two,Governor,,REP,Write-in,2
+La Paz,059 Cibola,Governor,,REP,Andy Biggs,17
+La Paz,059 Cibola,Governor,,REP,Ken Miceli,1
+La Paz,059 Cibola,Governor,,REP,Scott Neely,1
+La Paz,059 Cibola,Governor,,REP,David Schweikert,1
+La Paz,059 Cibola,Governor,,REP,Write-in,0
+La Paz,060 Ehrenberg,Governor,,REP,Andy Biggs,73
+La Paz,060 Ehrenberg,Governor,,REP,Ken Miceli,1
+La Paz,060 Ehrenberg,Governor,,REP,Scott Neely,13
+La Paz,060 Ehrenberg,Governor,,REP,David Schweikert,6
+La Paz,060 Ehrenberg,Governor,,REP,Write-in,0
+La Paz,062 Vicksburg,Governor,,REP,Andy Biggs,43
+La Paz,062 Vicksburg,Governor,,REP,Ken Miceli,2
+La Paz,062 Vicksburg,Governor,,REP,Scott Neely,7
+La Paz,062 Vicksburg,Governor,,REP,David Schweikert,8
+La Paz,062 Vicksburg,Governor,,REP,Write-in,2
+La Paz,064 Quartzsite Three,Governor,,REP,Andy Biggs,101
+La Paz,064 Quartzsite Three,Governor,,REP,Ken Miceli,9
+La Paz,064 Quartzsite Three,Governor,,REP,Scott Neely,22
+La Paz,064 Quartzsite Three,Governor,,REP,David Schweikert,10
+La Paz,064 Quartzsite Three,Governor,,REP,Write-in,2
+La Paz,051 Parker,State Senate,30,REP,Leo Biasiucci,322
+La Paz,051 Parker,State Senate,30,REP,Write-in,4
+La Paz,052 Poston,State Senate,30,REP,Leo Biasiucci,27
+La Paz,052 Poston,State Senate,30,REP,Write-in,0
+La Paz,054 Upriver,State Senate,30,REP,Leo Biasiucci,405
+La Paz,054 Upriver,State Senate,30,REP,Write-in,2
+La Paz,055 Bouse,State Senate,30,REP,Leo Biasiucci,160
+La Paz,055 Bouse,State Senate,30,REP,Write-in,3
+La Paz,056 Wenden,State Senate,30,REP,Leo Biasiucci,27
+La Paz,056 Wenden,State Senate,30,REP,Write-in,1
+La Paz,057 Salome,State Senate,30,REP,Leo Biasiucci,242
+La Paz,057 Salome,State Senate,30,REP,Write-in,0
+La Paz,058 Quartzsite Two,State Senate,30,REP,Leo Biasiucci,289
+La Paz,058 Quartzsite Two,State Senate,30,REP,Write-in,3
+La Paz,059 Cibola,State Senate,30,REP,Leo Biasiucci,22
+La Paz,059 Cibola,State Senate,30,REP,Write-in,0
+La Paz,060 Ehrenberg,State Senate,30,REP,Leo Biasiucci,90
+La Paz,060 Ehrenberg,State Senate,30,REP,Write-in,0
+La Paz,062 Vicksburg,State Senate,30,REP,Leo Biasiucci,54
+La Paz,062 Vicksburg,State Senate,30,REP,Write-in,0
+La Paz,064 Quartzsite Three,State Senate,30,REP,Leo Biasiucci,129
+La Paz,064 Quartzsite Three,State Senate,30,REP,Write-in,0
+La Paz,051 Parker,State Representative,30,REP,Mike Gannuscio,144
+La Paz,051 Parker,State Representative,30,REP,Grace Hecht,163
+La Paz,051 Parker,State Representative,30,REP,Catherine Lopez- Rajaniemi,60
+La Paz,051 Parker,State Representative,30,REP,David Rose,182
+La Paz,051 Parker,State Representative,30,REP,Caroline Strecker,39
+La Paz,051 Parker,State Representative,30,REP,Write-in,3
+La Paz,052 Poston,State Representative,30,REP,Mike Gannuscio,14
+La Paz,052 Poston,State Representative,30,REP,Grace Hecht,14
+La Paz,052 Poston,State Representative,30,REP,Catherine Lopez- Rajaniemi,5
+La Paz,052 Poston,State Representative,30,REP,David Rose,18
+La Paz,052 Poston,State Representative,30,REP,Caroline Strecker,4
+La Paz,052 Poston,State Representative,30,REP,Write-in,0
+La Paz,054 Upriver,State Representative,30,REP,Mike Gannuscio,196
+La Paz,054 Upriver,State Representative,30,REP,Grace Hecht,117
+La Paz,054 Upriver,State Representative,30,REP,Catherine Lopez- Rajaniemi,66
+La Paz,054 Upriver,State Representative,30,REP,David Rose,257
+La Paz,054 Upriver,State Representative,30,REP,Caroline Strecker,43
+La Paz,054 Upriver,State Representative,30,REP,Write-in,1
+La Paz,055 Bouse,State Representative,30,REP,Mike Gannuscio,84
+La Paz,055 Bouse,State Representative,30,REP,Grace Hecht,50
+La Paz,055 Bouse,State Representative,30,REP,Catherine Lopez- Rajaniemi,20
+La Paz,055 Bouse,State Representative,30,REP,David Rose,92
+La Paz,055 Bouse,State Representative,30,REP,Caroline Strecker,29
+La Paz,055 Bouse,State Representative,30,REP,Write-in,0
+La Paz,056 Wenden,State Representative,30,REP,Mike Gannuscio,17
+La Paz,056 Wenden,State Representative,30,REP,Grace Hecht,7
+La Paz,056 Wenden,State Representative,30,REP,Catherine Lopez- Rajaniemi,0
+La Paz,056 Wenden,State Representative,30,REP,David Rose,9
+La Paz,056 Wenden,State Representative,30,REP,Caroline Strecker,9
+La Paz,056 Wenden,State Representative,30,REP,Write-in,1
+La Paz,057 Salome,State Representative,30,REP,Mike Gannuscio,138
+La Paz,057 Salome,State Representative,30,REP,Grace Hecht,53
+La Paz,057 Salome,State Representative,30,REP,Catherine Lopez- Rajaniemi,32
+La Paz,057 Salome,State Representative,30,REP,David Rose,118
+La Paz,057 Salome,State Representative,30,REP,Caroline Strecker,25
+La Paz,057 Salome,State Representative,30,REP,Write-in,1
+La Paz,058 Quartzsite Two,State Representative,30,REP,Mike Gannuscio,120
+La Paz,058 Quartzsite Two,State Representative,30,REP,Grace Hecht,94
+La Paz,058 Quartzsite Two,State Representative,30,REP,Catherine Lopez- Rajaniemi,33
+La Paz,058 Quartzsite Two,State Representative,30,REP,David Rose,221
+La Paz,058 Quartzsite Two,State Representative,30,REP,Caroline Strecker,57
+La Paz,058 Quartzsite Two,State Representative,30,REP,Write-in,2
+La Paz,059 Cibola,State Representative,30,REP,Mike Gannuscio,8
+La Paz,059 Cibola,State Representative,30,REP,Grace Hecht,13
+La Paz,059 Cibola,State Representative,30,REP,Catherine Lopez- Rajaniemi,1
+La Paz,059 Cibola,State Representative,30,REP,David Rose,4
+La Paz,059 Cibola,State Representative,30,REP,Caroline Strecker,0
+La Paz,059 Cibola,State Representative,30,REP,Write-in,0
+La Paz,060 Ehrenberg,State Representative,30,REP,Mike Gannuscio,41
+La Paz,060 Ehrenberg,State Representative,30,REP,Grace Hecht,29
+La Paz,060 Ehrenberg,State Representative,30,REP,Catherine Lopez- Rajaniemi,10
+La Paz,060 Ehrenberg,State Representative,30,REP,David Rose,47
+La Paz,060 Ehrenberg,State Representative,30,REP,Caroline Strecker,16
+La Paz,060 Ehrenberg,State Representative,30,REP,Write-in,0
+La Paz,062 Vicksburg,State Representative,30,REP,Mike Gannuscio,32
+La Paz,062 Vicksburg,State Representative,30,REP,Grace Hecht,16
+La Paz,062 Vicksburg,State Representative,30,REP,Catherine Lopez- Rajaniemi,7
+La Paz,062 Vicksburg,State Representative,30,REP,David Rose,27
+La Paz,062 Vicksburg,State Representative,30,REP,Caroline Strecker,15
+La Paz,062 Vicksburg,State Representative,30,REP,Write-in,2
+La Paz,064 Quartzsite Three,State Representative,30,REP,Mike Gannuscio,81
+La Paz,064 Quartzsite Three,State Representative,30,REP,Grace Hecht,30
+La Paz,064 Quartzsite Three,State Representative,30,REP,Catherine Lopez- Rajaniemi,20
+La Paz,064 Quartzsite Three,State Representative,30,REP,David Rose,67
+La Paz,064 Quartzsite Three,State Representative,30,REP,Caroline Strecker,23
+La Paz,064 Quartzsite Three,State Representative,30,REP,Write-in,1
+La Paz,051 Parker,Secretary of State,,REP,Alexander Kolodin,197
+La Paz,051 Parker,Secretary of State,,REP,Gina Swoboda,139
+La Paz,051 Parker,Secretary of State,,REP,Write-in,1
+La Paz,052 Poston,Secretary of State,,REP,Alexander Kolodin,22
+La Paz,052 Poston,Secretary of State,,REP,Gina Swoboda,8
+La Paz,052 Poston,Secretary of State,,REP,Write-in,2
+La Paz,054 Upriver,Secretary of State,,REP,Alexander Kolodin,278
+La Paz,054 Upriver,Secretary of State,,REP,Gina Swoboda,142
+La Paz,054 Upriver,Secretary of State,,REP,Write-in,2
+La Paz,055 Bouse,Secretary of State,,REP,Alexander Kolodin,101
+La Paz,055 Bouse,Secretary of State,,REP,Gina Swoboda,68
+La Paz,055 Bouse,Secretary of State,,REP,Write-in,0
+La Paz,056 Wenden,Secretary of State,,REP,Alexander Kolodin,16
+La Paz,056 Wenden,Secretary of State,,REP,Gina Swoboda,15
+La Paz,056 Wenden,Secretary of State,,REP,Write-in,0
+La Paz,057 Salome,Secretary of State,,REP,Alexander Kolodin,154
+La Paz,057 Salome,Secretary of State,,REP,Gina Swoboda,106
+La Paz,057 Salome,Secretary of State,,REP,Write-in,0
+La Paz,058 Quartzsite Two,Secretary of State,,REP,Alexander Kolodin,178
+La Paz,058 Quartzsite Two,Secretary of State,,REP,Gina Swoboda,124
+La Paz,058 Quartzsite Two,Secretary of State,,REP,Write-in,2
+La Paz,059 Cibola,Secretary of State,,REP,Alexander Kolodin,12
+La Paz,059 Cibola,Secretary of State,,REP,Gina Swoboda,9
+La Paz,059 Cibola,Secretary of State,,REP,Write-in,0
+La Paz,060 Ehrenberg,Secretary of State,,REP,Alexander Kolodin,52
+La Paz,060 Ehrenberg,Secretary of State,,REP,Gina Swoboda,37
+La Paz,060 Ehrenberg,Secretary of State,,REP,Write-in,0
+La Paz,062 Vicksburg,Secretary of State,,REP,Alexander Kolodin,34
+La Paz,062 Vicksburg,Secretary of State,,REP,Gina Swoboda,24
+La Paz,062 Vicksburg,Secretary of State,,REP,Write-in,0
+La Paz,064 Quartzsite Three,Secretary of State,,REP,Alexander Kolodin,97
+La Paz,064 Quartzsite Three,Secretary of State,,REP,Gina Swoboda,42
+La Paz,064 Quartzsite Three,Secretary of State,,REP,Write-in,2
+La Paz,051 Parker,Attorney General,,REP,Rodney Glassman,170
+La Paz,051 Parker,Attorney General,,REP,Warren Petersen,166
+La Paz,051 Parker,Attorney General,,REP,Write-in,3
+La Paz,052 Poston,Attorney General,,REP,Rodney Glassman,11
+La Paz,052 Poston,Attorney General,,REP,Warren Petersen,20
+La Paz,052 Poston,Attorney General,,REP,Write-in,2
+La Paz,054 Upriver,Attorney General,,REP,Rodney Glassman,236
+La Paz,054 Upriver,Attorney General,,REP,Warren Petersen,192
+La Paz,054 Upriver,Attorney General,,REP,Write-in,0
+La Paz,055 Bouse,Attorney General,,REP,Rodney Glassman,85
+La Paz,055 Bouse,Attorney General,,REP,Warren Petersen,83
+La Paz,055 Bouse,Attorney General,,REP,Write-in,0
+La Paz,056 Wenden,Attorney General,,REP,Rodney Glassman,14
+La Paz,056 Wenden,Attorney General,,REP,Warren Petersen,16
+La Paz,056 Wenden,Attorney General,,REP,Write-in,0
+La Paz,057 Salome,Attorney General,,REP,Rodney Glassman,139
+La Paz,057 Salome,Attorney General,,REP,Warren Petersen,118
+La Paz,057 Salome,Attorney General,,REP,Write-in,0
+La Paz,058 Quartzsite Two,Attorney General,,REP,Rodney Glassman,145
+La Paz,058 Quartzsite Two,Attorney General,,REP,Warren Petersen,162
+La Paz,058 Quartzsite Two,Attorney General,,REP,Write-in,2
+La Paz,059 Cibola,Attorney General,,REP,Rodney Glassman,11
+La Paz,059 Cibola,Attorney General,,REP,Warren Petersen,10
+La Paz,059 Cibola,Attorney General,,REP,Write-in,0
+La Paz,060 Ehrenberg,Attorney General,,REP,Rodney Glassman,56
+La Paz,060 Ehrenberg,Attorney General,,REP,Warren Petersen,37
+La Paz,060 Ehrenberg,Attorney General,,REP,Write-in,0
+La Paz,062 Vicksburg,Attorney General,,REP,Rodney Glassman,22
+La Paz,062 Vicksburg,Attorney General,,REP,Warren Petersen,37
+La Paz,062 Vicksburg,Attorney General,,REP,Write-in,2
+La Paz,064 Quartzsite Three,Attorney General,,REP,Rodney Glassman,77
+La Paz,064 Quartzsite Three,Attorney General,,REP,Warren Petersen,63
+La Paz,064 Quartzsite Three,Attorney General,,REP,Write-in,2
+La Paz,051 Parker,State Treasurer,,REP,Katherine Haley,184
+La Paz,051 Parker,State Treasurer,,REP,Elijah Norton,148
+La Paz,051 Parker,State Treasurer,,REP,Write-in,2
+La Paz,052 Poston,State Treasurer,,REP,Katherine Haley,14
+La Paz,052 Poston,State Treasurer,,REP,Elijah Norton,17
+La Paz,052 Poston,State Treasurer,,REP,Write-in,1
+La Paz,054 Upriver,State Treasurer,,REP,Katherine Haley,218
+La Paz,054 Upriver,State Treasurer,,REP,Elijah Norton,207
+La Paz,054 Upriver,State Treasurer,,REP,Write-in,0
+La Paz,055 Bouse,State Treasurer,,REP,Katherine Haley,84
+La Paz,055 Bouse,State Treasurer,,REP,Elijah Norton,82
+La Paz,055 Bouse,State Treasurer,,REP,Write-in,0
+La Paz,056 Wenden,State Treasurer,,REP,Katherine Haley,15
+La Paz,056 Wenden,State Treasurer,,REP,Elijah Norton,15
+La Paz,056 Wenden,State Treasurer,,REP,Write-in,1
+La Paz,057 Salome,State Treasurer,,REP,Katherine Haley,140
+La Paz,057 Salome,State Treasurer,,REP,Elijah Norton,113
+La Paz,057 Salome,State Treasurer,,REP,Write-in,1
+La Paz,058 Quartzsite Two,State Treasurer,,REP,Katherine Haley,147
+La Paz,058 Quartzsite Two,State Treasurer,,REP,Elijah Norton,159
+La Paz,058 Quartzsite Two,State Treasurer,,REP,Write-in,3
+La Paz,059 Cibola,State Treasurer,,REP,Katherine Haley,12
+La Paz,059 Cibola,State Treasurer,,REP,Elijah Norton,9
+La Paz,059 Cibola,State Treasurer,,REP,Write-in,0
+La Paz,060 Ehrenberg,State Treasurer,,REP,Katherine Haley,55
+La Paz,060 Ehrenberg,State Treasurer,,REP,Elijah Norton,37
+La Paz,060 Ehrenberg,State Treasurer,,REP,Write-in,0
+La Paz,062 Vicksburg,State Treasurer,,REP,Katherine Haley,33
+La Paz,062 Vicksburg,State Treasurer,,REP,Elijah Norton,27
+La Paz,062 Vicksburg,State Treasurer,,REP,Write-in,0
+La Paz,064 Quartzsite Three,State Treasurer,,REP,Katherine Haley,64
+La Paz,064 Quartzsite Three,State Treasurer,,REP,Elijah Norton,71
+La Paz,064 Quartzsite Three,State Treasurer,,REP,Write-in,1
+La Paz,051 Parker,Superintendent of Public Instruction,,REP,Tom Horne,163
+La Paz,051 Parker,Superintendent of Public Instruction,,REP,Kimberly Yee,190
+La Paz,051 Parker,Superintendent of Public Instruction,,REP,Write-in,1
+La Paz,052 Poston,Superintendent of Public Instruction,,REP,Tom Horne,8
+La Paz,052 Poston,Superintendent of Public Instruction,,REP,Kimberly Yee,22
+La Paz,052 Poston,Superintendent of Public Instruction,,REP,Write-in,2
+La Paz,054 Upriver,Superintendent of Public Instruction,,REP,Tom Horne,239
+La Paz,054 Upriver,Superintendent of Public Instruction,,REP,Kimberly Yee,195
+La Paz,054 Upriver,Superintendent of Public Instruction,,REP,Write-in,1
+La Paz,055 Bouse,Superintendent of Public Instruction,,REP,Tom Horne,112
+La Paz,055 Bouse,Superintendent of Public Instruction,,REP,Kimberly Yee,62
+La Paz,055 Bouse,Superintendent of Public Instruction,,REP,Write-in,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,REP,Tom Horne,12
+La Paz,056 Wenden,Superintendent of Public Instruction,,REP,Kimberly Yee,19
+La Paz,056 Wenden,Superintendent of Public Instruction,,REP,Write-in,0
+La Paz,057 Salome,Superintendent of Public Instruction,,REP,Tom Horne,144
+La Paz,057 Salome,Superintendent of Public Instruction,,REP,Kimberly Yee,112
+La Paz,057 Salome,Superintendent of Public Instruction,,REP,Write-in,1
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,REP,Tom Horne,177
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,REP,Kimberly Yee,135
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,REP,Write-in,3
+La Paz,059 Cibola,Superintendent of Public Instruction,,REP,Tom Horne,15
+La Paz,059 Cibola,Superintendent of Public Instruction,,REP,Kimberly Yee,7
+La Paz,059 Cibola,Superintendent of Public Instruction,,REP,Write-in,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,REP,Tom Horne,55
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,REP,Kimberly Yee,39
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,REP,Write-in,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,REP,Tom Horne,31
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,REP,Kimberly Yee,29
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,REP,Write-in,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,REP,Tom Horne,73
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,REP,Kimberly Yee,60
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,REP,Write-in,1
+La Paz,051 Parker,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",312
+La Paz,051 Parker,State Mine Inspector,,REP,Write-in,0
+La Paz,052 Poston,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",26
+La Paz,052 Poston,State Mine Inspector,,REP,Write-in,1
+La Paz,054 Upriver,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",391
+La Paz,054 Upriver,State Mine Inspector,,REP,Write-in,1
+La Paz,055 Bouse,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",157
+La Paz,055 Bouse,State Mine Inspector,,REP,Write-in,0
+La Paz,056 Wenden,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",27
+La Paz,056 Wenden,State Mine Inspector,,REP,Write-in,2
+La Paz,057 Salome,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",242
+La Paz,057 Salome,State Mine Inspector,,REP,Write-in,1
+La Paz,058 Quartzsite Two,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",286
+La Paz,058 Quartzsite Two,State Mine Inspector,,REP,Write-in,3
+La Paz,059 Cibola,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",20
+La Paz,059 Cibola,State Mine Inspector,,REP,Write-in,0
+La Paz,060 Ehrenberg,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",84
+La Paz,060 Ehrenberg,State Mine Inspector,,REP,Write-in,1
+La Paz,062 Vicksburg,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",55
+La Paz,062 Vicksburg,State Mine Inspector,,REP,Write-in,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",131
+La Paz,064 Quartzsite Three,State Mine Inspector,,REP,Write-in,1
+La Paz,051 Parker,Corporation Commissioner,,REP,Ralph Heap,172
+La Paz,051 Parker,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",143
+La Paz,051 Parker,Corporation Commissioner,,REP,Kevin Thompson,178
+La Paz,051 Parker,Corporation Commissioner,,REP,Write-in,3
+La Paz,052 Poston,Corporation Commissioner,,REP,Ralph Heap,17
+La Paz,052 Poston,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",16
+La Paz,052 Poston,Corporation Commissioner,,REP,Kevin Thompson,14
+La Paz,052 Poston,Corporation Commissioner,,REP,Write-in,1
+La Paz,054 Upriver,Corporation Commissioner,,REP,Ralph Heap,173
+La Paz,054 Upriver,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",203
+La Paz,054 Upriver,Corporation Commissioner,,REP,Kevin Thompson,239
+La Paz,054 Upriver,Corporation Commissioner,,REP,Write-in,1
+La Paz,055 Bouse,Corporation Commissioner,,REP,Ralph Heap,88
+La Paz,055 Bouse,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",71
+La Paz,055 Bouse,Corporation Commissioner,,REP,Kevin Thompson,93
+La Paz,055 Bouse,Corporation Commissioner,,REP,Write-in,2
+La Paz,056 Wenden,Corporation Commissioner,,REP,Ralph Heap,10
+La Paz,056 Wenden,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",18
+La Paz,056 Wenden,Corporation Commissioner,,REP,Kevin Thompson,15
+La Paz,056 Wenden,Corporation Commissioner,,REP,Write-in,0
+La Paz,057 Salome,Corporation Commissioner,,REP,Ralph Heap,116
+La Paz,057 Salome,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",111
+La Paz,057 Salome,Corporation Commissioner,,REP,Kevin Thompson,137
+La Paz,057 Salome,Corporation Commissioner,,REP,Write-in,2
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,Ralph Heap,148
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",151
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,Kevin Thompson,151
+La Paz,058 Quartzsite Two,Corporation Commissioner,,REP,Write-in,4
+La Paz,059 Cibola,Corporation Commissioner,,REP,Ralph Heap,12
+La Paz,059 Cibola,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",7
+La Paz,059 Cibola,Corporation Commissioner,,REP,Kevin Thompson,10
+La Paz,059 Cibola,Corporation Commissioner,,REP,Write-in,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,Ralph Heap,32
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",44
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,Kevin Thompson,54
+La Paz,060 Ehrenberg,Corporation Commissioner,,REP,Write-in,1
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,Ralph Heap,18
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",30
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,Kevin Thompson,38
+La Paz,062 Vicksburg,Corporation Commissioner,,REP,Write-in,2
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,Ralph Heap,61
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",65
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,Kevin Thompson,71
+La Paz,064 Quartzsite Three,Corporation Commissioner,,REP,Write-in,4
+La Paz,051 Parker,County Assessor,,REP,Kari Ann Noeltner,329
+La Paz,051 Parker,County Assessor,,REP,Write-in,7
+La Paz,052 Poston,County Assessor,,REP,Kari Ann Noeltner,24
+La Paz,052 Poston,County Assessor,,REP,Write-in,0
+La Paz,054 Upriver,County Assessor,,REP,Kari Ann Noeltner,394
+La Paz,054 Upriver,County Assessor,,REP,Write-in,1
+La Paz,055 Bouse,County Assessor,,REP,Kari Ann Noeltner,159
+La Paz,055 Bouse,County Assessor,,REP,Write-in,1
+La Paz,056 Wenden,County Assessor,,REP,Kari Ann Noeltner,30
+La Paz,056 Wenden,County Assessor,,REP,Write-in,1
+La Paz,057 Salome,County Assessor,,REP,Kari Ann Noeltner,247
+La Paz,057 Salome,County Assessor,,REP,Write-in,0
+La Paz,058 Quartzsite Two,County Assessor,,REP,Kari Ann Noeltner,298
+La Paz,058 Quartzsite Two,County Assessor,,REP,Write-in,2
+La Paz,059 Cibola,County Assessor,,REP,Kari Ann Noeltner,21
+La Paz,059 Cibola,County Assessor,,REP,Write-in,0
+La Paz,060 Ehrenberg,County Assessor,,REP,Kari Ann Noeltner,81
+La Paz,060 Ehrenberg,County Assessor,,REP,Write-in,0
+La Paz,062 Vicksburg,County Assessor,,REP,Kari Ann Noeltner,58
+La Paz,062 Vicksburg,County Assessor,,REP,Write-in,0
+La Paz,064 Quartzsite Three,County Assessor,,REP,Kari Ann Noeltner,128
+La Paz,064 Quartzsite Three,County Assessor,,REP,Write-in,1
+La Paz,051 Parker,County School Superintendent,,REP,Lonnie Lewis,328
+La Paz,051 Parker,County School Superintendent,,REP,Write-in,4
+La Paz,052 Poston,County School Superintendent,,REP,Lonnie Lewis,27
+La Paz,052 Poston,County School Superintendent,,REP,Write-in,0
+La Paz,054 Upriver,County School Superintendent,,REP,Lonnie Lewis,388
+La Paz,054 Upriver,County School Superintendent,,REP,Write-in,4
+La Paz,055 Bouse,County School Superintendent,,REP,Lonnie Lewis,164
+La Paz,055 Bouse,County School Superintendent,,REP,Write-in,0
+La Paz,056 Wenden,County School Superintendent,,REP,Lonnie Lewis,29
+La Paz,056 Wenden,County School Superintendent,,REP,Write-in,1
+La Paz,057 Salome,County School Superintendent,,REP,Lonnie Lewis,242
+La Paz,057 Salome,County School Superintendent,,REP,Write-in,0
+La Paz,058 Quartzsite Two,County School Superintendent,,REP,Lonnie Lewis,279
+La Paz,058 Quartzsite Two,County School Superintendent,,REP,Write-in,2
+La Paz,059 Cibola,County School Superintendent,,REP,Lonnie Lewis,20
+La Paz,059 Cibola,County School Superintendent,,REP,Write-in,0
+La Paz,060 Ehrenberg,County School Superintendent,,REP,Lonnie Lewis,86
+La Paz,060 Ehrenberg,County School Superintendent,,REP,Write-in,0
+La Paz,062 Vicksburg,County School Superintendent,,REP,Lonnie Lewis,56
+La Paz,062 Vicksburg,County School Superintendent,,REP,Write-in,0
+La Paz,064 Quartzsite Three,County School Superintendent,,REP,Lonnie Lewis,123
+La Paz,064 Quartzsite Three,County School Superintendent,,REP,Write-in,0
+La Paz,051 Parker,Clerk of the Superior Court,,REP,Hollie Lucas,340
+La Paz,051 Parker,Clerk of the Superior Court,,REP,Write-in,1
+La Paz,052 Poston,Clerk of the Superior Court,,REP,Hollie Lucas,26
+La Paz,052 Poston,Clerk of the Superior Court,,REP,Write-in,0
+La Paz,054 Upriver,Clerk of the Superior Court,,REP,Hollie Lucas,398
+La Paz,054 Upriver,Clerk of the Superior Court,,REP,Write-in,3
+La Paz,055 Bouse,Clerk of the Superior Court,,REP,Hollie Lucas,161
+La Paz,055 Bouse,Clerk of the Superior Court,,REP,Write-in,0
+La Paz,056 Wenden,Clerk of the Superior Court,,REP,Hollie Lucas,28
+La Paz,056 Wenden,Clerk of the Superior Court,,REP,Write-in,1
+La Paz,057 Salome,Clerk of the Superior Court,,REP,Hollie Lucas,236
+La Paz,057 Salome,Clerk of the Superior Court,,REP,Write-in,0
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,REP,Hollie Lucas,265
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,REP,Write-in,2
+La Paz,059 Cibola,Clerk of the Superior Court,,REP,Hollie Lucas,20
+La Paz,059 Cibola,Clerk of the Superior Court,,REP,Write-in,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,REP,Hollie Lucas,82
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,REP,Write-in,2
+La Paz,062 Vicksburg,Clerk of the Superior Court,,REP,Hollie Lucas,55
+La Paz,062 Vicksburg,Clerk of the Superior Court,,REP,Write-in,0
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,REP,Hollie Lucas,119
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,REP,Write-in,2
+La Paz,051 Parker,Judge of the Superior Court,,REP,Anita Dale,176
+La Paz,051 Parker,Judge of the Superior Court,,REP,Thomas Dorsey,147
+La Paz,051 Parker,Judge of the Superior Court,,REP,Write-in,0
+La Paz,052 Poston,Judge of the Superior Court,,REP,Anita Dale,17
+La Paz,052 Poston,Judge of the Superior Court,,REP,Thomas Dorsey,12
+La Paz,052 Poston,Judge of the Superior Court,,REP,Write-in,0
+La Paz,054 Upriver,Judge of the Superior Court,,REP,Anita Dale,179
+La Paz,054 Upriver,Judge of the Superior Court,,REP,Thomas Dorsey,213
+La Paz,054 Upriver,Judge of the Superior Court,,REP,Write-in,2
+La Paz,055 Bouse,Judge of the Superior Court,,REP,Anita Dale,55
+La Paz,055 Bouse,Judge of the Superior Court,,REP,Thomas Dorsey,102
+La Paz,055 Bouse,Judge of the Superior Court,,REP,Write-in,1
+La Paz,056 Wenden,Judge of the Superior Court,,REP,Anita Dale,12
+La Paz,056 Wenden,Judge of the Superior Court,,REP,Thomas Dorsey,15
+La Paz,056 Wenden,Judge of the Superior Court,,REP,Write-in,1
+La Paz,057 Salome,Judge of the Superior Court,,REP,Anita Dale,75
+La Paz,057 Salome,Judge of the Superior Court,,REP,Thomas Dorsey,159
+La Paz,057 Salome,Judge of the Superior Court,,REP,Write-in,1
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,REP,Anita Dale,127
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,REP,Thomas Dorsey,143
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,REP,Write-in,2
+La Paz,059 Cibola,Judge of the Superior Court,,REP,Anita Dale,5
+La Paz,059 Cibola,Judge of the Superior Court,,REP,Thomas Dorsey,16
+La Paz,059 Cibola,Judge of the Superior Court,,REP,Write-in,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,REP,Anita Dale,50
+La Paz,060 Ehrenberg,Judge of the Superior Court,,REP,Thomas Dorsey,31
+La Paz,060 Ehrenberg,Judge of the Superior Court,,REP,Write-in,0
+La Paz,062 Vicksburg,Judge of the Superior Court,,REP,Anita Dale,13
+La Paz,062 Vicksburg,Judge of the Superior Court,,REP,Thomas Dorsey,39
+La Paz,062 Vicksburg,Judge of the Superior Court,,REP,Write-in,0
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,REP,Anita Dale,49
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,REP,Thomas Dorsey,66
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,REP,Write-in,0
+La Paz,051 Parker,Justice of the Peace,,REP,Tiffany Dyer,350
+La Paz,051 Parker,Justice of the Peace,,REP,Write-in,2
+La Paz,052 Poston,Justice of the Peace,,REP,Tiffany Dyer,29
+La Paz,052 Poston,Justice of the Peace,,REP,Write-in,0
+La Paz,054 Upriver,Justice of the Peace,,REP,Tiffany Dyer,398
+La Paz,054 Upriver,Justice of the Peace,,REP,Write-in,3
+La Paz,055 Bouse,Justice of the Peace,,REP,Tiffany Dyer,156
+La Paz,055 Bouse,Justice of the Peace,,REP,Write-in,0
+La Paz,056 Wenden,Justice of the Peace,,REP,Tiffany Dyer,28
+La Paz,056 Wenden,Justice of the Peace,,REP,Write-in,1
+La Paz,057 Salome,Justice of the Peace,,REP,Tiffany Dyer,223
+La Paz,057 Salome,Justice of the Peace,,REP,Write-in,0
+La Paz,058 Quartzsite Two,Justice of the Peace,,REP,Tiffany Dyer,267
+La Paz,058 Quartzsite Two,Justice of the Peace,,REP,Write-in,3
+La Paz,059 Cibola,Justice of the Peace,,REP,Tiffany Dyer,21
+La Paz,059 Cibola,Justice of the Peace,,REP,Write-in,0
+La Paz,060 Ehrenberg,Justice of the Peace,,REP,Tiffany Dyer,82
+La Paz,060 Ehrenberg,Justice of the Peace,,REP,Write-in,0
+La Paz,062 Vicksburg,Justice of the Peace,,REP,Tiffany Dyer,53
+La Paz,062 Vicksburg,Justice of the Peace,,REP,Write-in,0
+La Paz,064 Quartzsite Three,Justice of the Peace,,REP,Tiffany Dyer,118
+La Paz,064 Quartzsite Three,Justice of the Peace,,REP,Write-in,1
+La Paz,051 Parker,Constable,,REP,Write-in,25
+La Paz,052 Poston,Constable,,REP,Write-in,3
+La Paz,054 Upriver,Constable,,REP,Write-in,34
+La Paz,055 Bouse,Constable,,REP,Write-in,25
+La Paz,056 Wenden,Constable,,REP,Write-in,6
+La Paz,057 Salome,Constable,,REP,Write-in,24
+La Paz,058 Quartzsite Two,Constable,,REP,Write-in,33
+La Paz,059 Cibola,Constable,,REP,Write-in,1
+La Paz,060 Ehrenberg,Constable,,REP,Write-in,10
+La Paz,062 Vicksburg,Constable,,REP,Write-in,1
+La Paz,064 Quartzsite Three,Constable,,REP,Write-in,9
+La Paz,051 Parker,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",143
+La Paz,051 Parker,U.S. House,9,DEM,Write-in,1
+La Paz,052 Poston,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",28
+La Paz,052 Poston,U.S. House,9,DEM,Write-in,1
+La Paz,054 Upriver,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",67
+La Paz,054 Upriver,U.S. House,9,DEM,Write-in,0
+La Paz,055 Bouse,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",31
+La Paz,055 Bouse,U.S. House,9,DEM,Write-in,1
+La Paz,056 Wenden,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",7
+La Paz,056 Wenden,U.S. House,9,DEM,Write-in,0
+La Paz,057 Salome,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",53
+La Paz,057 Salome,U.S. House,9,DEM,Write-in,0
+La Paz,058 Quartzsite Two,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",75
+La Paz,058 Quartzsite Two,U.S. House,9,DEM,Write-in,1
+La Paz,059 Cibola,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",0
+La Paz,059 Cibola,U.S. House,9,DEM,Write-in,0
+La Paz,060 Ehrenberg,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",13
+La Paz,060 Ehrenberg,U.S. House,9,DEM,Write-in,0
+La Paz,062 Vicksburg,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",8
+La Paz,062 Vicksburg,U.S. House,9,DEM,Write-in,0
+La Paz,064 Quartzsite Three,U.S. House,9,DEM,"Danielle ""Dani"" Sterbinsky",31
+La Paz,064 Quartzsite Three,U.S. House,9,DEM,Write-in,0
+La Paz,051 Parker,Governor,,DEM,Katie Hobbs,168
+La Paz,051 Parker,Governor,,DEM,Write-in,1
+La Paz,052 Poston,Governor,,DEM,Katie Hobbs,37
+La Paz,052 Poston,Governor,,DEM,Write-in,0
+La Paz,054 Upriver,Governor,,DEM,Katie Hobbs,74
+La Paz,054 Upriver,Governor,,DEM,Write-in,3
+La Paz,055 Bouse,Governor,,DEM,Katie Hobbs,33
+La Paz,055 Bouse,Governor,,DEM,Write-in,1
+La Paz,056 Wenden,Governor,,DEM,Katie Hobbs,8
+La Paz,056 Wenden,Governor,,DEM,Write-in,0
+La Paz,057 Salome,Governor,,DEM,Katie Hobbs,61
+La Paz,057 Salome,Governor,,DEM,Write-in,1
+La Paz,058 Quartzsite Two,Governor,,DEM,Katie Hobbs,86
+La Paz,058 Quartzsite Two,Governor,,DEM,Write-in,4
+La Paz,059 Cibola,Governor,,DEM,Katie Hobbs,2
+La Paz,059 Cibola,Governor,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Governor,,DEM,Katie Hobbs,17
+La Paz,060 Ehrenberg,Governor,,DEM,Write-in,0
+La Paz,062 Vicksburg,Governor,,DEM,Katie Hobbs,8
+La Paz,062 Vicksburg,Governor,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,Governor,,DEM,Katie Hobbs,35
+La Paz,064 Quartzsite Three,Governor,,DEM,Write-in,0
+La Paz,051 Parker,State Senate,30,DEM,Write-in,14
+La Paz,052 Poston,State Senate,30,DEM,Write-in,2
+La Paz,054 Upriver,State Senate,30,DEM,Write-in,6
+La Paz,055 Bouse,State Senate,30,DEM,Write-in,5
+La Paz,056 Wenden,State Senate,30,DEM,Write-in,1
+La Paz,057 Salome,State Senate,30,DEM,Write-in,9
+La Paz,058 Quartzsite Two,State Senate,30,DEM,Write-in,10
+La Paz,059 Cibola,State Senate,30,DEM,Write-in,0
+La Paz,060 Ehrenberg,State Senate,30,DEM,Write-in,1
+La Paz,062 Vicksburg,State Senate,30,DEM,Write-in,0
+La Paz,064 Quartzsite Three,State Senate,30,DEM,Write-in,4
+La Paz,051 Parker,State Representative,30,DEM,Brian McMahan,151
+La Paz,051 Parker,State Representative,30,DEM,Write-in,2
+La Paz,052 Poston,State Representative,30,DEM,Brian McMahan,37
+La Paz,052 Poston,State Representative,30,DEM,Write-in,1
+La Paz,054 Upriver,State Representative,30,DEM,Brian McMahan,74
+La Paz,054 Upriver,State Representative,30,DEM,Write-in,2
+La Paz,055 Bouse,State Representative,30,DEM,Brian McMahan,32
+La Paz,055 Bouse,State Representative,30,DEM,Write-in,1
+La Paz,056 Wenden,State Representative,30,DEM,Brian McMahan,7
+La Paz,056 Wenden,State Representative,30,DEM,Write-in,0
+La Paz,057 Salome,State Representative,30,DEM,Brian McMahan,60
+La Paz,057 Salome,State Representative,30,DEM,Write-in,0
+La Paz,058 Quartzsite Two,State Representative,30,DEM,Brian McMahan,81
+La Paz,058 Quartzsite Two,State Representative,30,DEM,Write-in,3
+La Paz,059 Cibola,State Representative,30,DEM,Brian McMahan,0
+La Paz,059 Cibola,State Representative,30,DEM,Write-in,0
+La Paz,060 Ehrenberg,State Representative,30,DEM,Brian McMahan,15
+La Paz,060 Ehrenberg,State Representative,30,DEM,Write-in,0
+La Paz,062 Vicksburg,State Representative,30,DEM,Brian McMahan,8
+La Paz,062 Vicksburg,State Representative,30,DEM,Write-in,0
+La Paz,064 Quartzsite Three,State Representative,30,DEM,Brian McMahan,32
+La Paz,064 Quartzsite Three,State Representative,30,DEM,Write-in,1
+La Paz,051 Parker,Secretary of State,,DEM,Adrian Fontes,150
+La Paz,051 Parker,Secretary of State,,DEM,Write-in,1
+La Paz,052 Poston,Secretary of State,,DEM,Adrian Fontes,37
+La Paz,052 Poston,Secretary of State,,DEM,Write-in,0
+La Paz,054 Upriver,Secretary of State,,DEM,Adrian Fontes,70
+La Paz,054 Upriver,Secretary of State,,DEM,Write-in,1
+La Paz,055 Bouse,Secretary of State,,DEM,Adrian Fontes,32
+La Paz,055 Bouse,Secretary of State,,DEM,Write-in,1
+La Paz,056 Wenden,Secretary of State,,DEM,Adrian Fontes,7
+La Paz,056 Wenden,Secretary of State,,DEM,Write-in,1
+La Paz,057 Salome,Secretary of State,,DEM,Adrian Fontes,58
+La Paz,057 Salome,Secretary of State,,DEM,Write-in,2
+La Paz,058 Quartzsite Two,Secretary of State,,DEM,Adrian Fontes,83
+La Paz,058 Quartzsite Two,Secretary of State,,DEM,Write-in,3
+La Paz,059 Cibola,Secretary of State,,DEM,Adrian Fontes,0
+La Paz,059 Cibola,Secretary of State,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Secretary of State,,DEM,Adrian Fontes,16
+La Paz,060 Ehrenberg,Secretary of State,,DEM,Write-in,0
+La Paz,062 Vicksburg,Secretary of State,,DEM,Adrian Fontes,8
+La Paz,062 Vicksburg,Secretary of State,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,Secretary of State,,DEM,Adrian Fontes,34
+La Paz,064 Quartzsite Three,Secretary of State,,DEM,Write-in,1
+La Paz,051 Parker,Attorney General,,DEM,Kris Mayes,157
+La Paz,051 Parker,Attorney General,,DEM,Write-in,1
+La Paz,052 Poston,Attorney General,,DEM,Kris Mayes,37
+La Paz,052 Poston,Attorney General,,DEM,Write-in,0
+La Paz,054 Upriver,Attorney General,,DEM,Kris Mayes,75
+La Paz,054 Upriver,Attorney General,,DEM,Write-in,1
+La Paz,055 Bouse,Attorney General,,DEM,Kris Mayes,32
+La Paz,055 Bouse,Attorney General,,DEM,Write-in,1
+La Paz,056 Wenden,Attorney General,,DEM,Kris Mayes,8
+La Paz,056 Wenden,Attorney General,,DEM,Write-in,0
+La Paz,057 Salome,Attorney General,,DEM,Kris Mayes,59
+La Paz,057 Salome,Attorney General,,DEM,Write-in,2
+La Paz,058 Quartzsite Two,Attorney General,,DEM,Kris Mayes,85
+La Paz,058 Quartzsite Two,Attorney General,,DEM,Write-in,4
+La Paz,059 Cibola,Attorney General,,DEM,Kris Mayes,3
+La Paz,059 Cibola,Attorney General,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Attorney General,,DEM,Kris Mayes,17
+La Paz,060 Ehrenberg,Attorney General,,DEM,Write-in,0
+La Paz,062 Vicksburg,Attorney General,,DEM,Kris Mayes,8
+La Paz,062 Vicksburg,Attorney General,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,Attorney General,,DEM,Kris Mayes,35
+La Paz,064 Quartzsite Three,Attorney General,,DEM,Write-in,0
+La Paz,051 Parker,State Treasurer,,DEM,Nick Mansour,146
+La Paz,051 Parker,State Treasurer,,DEM,Write-in,2
+La Paz,052 Poston,State Treasurer,,DEM,Nick Mansour,37
+La Paz,052 Poston,State Treasurer,,DEM,Write-in,0
+La Paz,054 Upriver,State Treasurer,,DEM,Nick Mansour,73
+La Paz,054 Upriver,State Treasurer,,DEM,Write-in,1
+La Paz,055 Bouse,State Treasurer,,DEM,Nick Mansour,30
+La Paz,055 Bouse,State Treasurer,,DEM,Write-in,1
+La Paz,056 Wenden,State Treasurer,,DEM,Nick Mansour,8
+La Paz,056 Wenden,State Treasurer,,DEM,Write-in,0
+La Paz,057 Salome,State Treasurer,,DEM,Nick Mansour,59
+La Paz,057 Salome,State Treasurer,,DEM,Write-in,1
+La Paz,058 Quartzsite Two,State Treasurer,,DEM,Nick Mansour,81
+La Paz,058 Quartzsite Two,State Treasurer,,DEM,Write-in,2
+La Paz,059 Cibola,State Treasurer,,DEM,Nick Mansour,1
+La Paz,059 Cibola,State Treasurer,,DEM,Write-in,0
+La Paz,060 Ehrenberg,State Treasurer,,DEM,Nick Mansour,16
+La Paz,060 Ehrenberg,State Treasurer,,DEM,Write-in,0
+La Paz,062 Vicksburg,State Treasurer,,DEM,Nick Mansour,8
+La Paz,062 Vicksburg,State Treasurer,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,State Treasurer,,DEM,Nick Mansour,33
+La Paz,064 Quartzsite Three,State Treasurer,,DEM,Write-in,0
+La Paz,051 Parker,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,36
+La Paz,051 Parker,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,122
+La Paz,051 Parker,Superintendent of Public Instruction,,DEM,Write-in,2
+La Paz,052 Poston,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,2
+La Paz,052 Poston,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,35
+La Paz,052 Poston,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,15
+La Paz,054 Upriver,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,56
+La Paz,054 Upriver,Superintendent of Public Instruction,,DEM,Write-in,2
+La Paz,055 Bouse,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,7
+La Paz,055 Bouse,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,24
+La Paz,055 Bouse,Superintendent of Public Instruction,,DEM,Write-in,1
+La Paz,056 Wenden,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,2
+La Paz,056 Wenden,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,6
+La Paz,056 Wenden,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,057 Salome,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,15
+La Paz,057 Salome,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,44
+La Paz,057 Salome,Superintendent of Public Instruction,,DEM,Write-in,1
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,25
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,54
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,DEM,Write-in,2
+La Paz,059 Cibola,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,1
+La Paz,059 Cibola,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,3
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,14
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,2
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,6
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,9
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,26
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,DEM,Write-in,0
+La Paz,051 Parker,State Mine Inspector,,DEM,Brian Matlock,150
+La Paz,051 Parker,State Mine Inspector,,DEM,Write-in,1
+La Paz,052 Poston,State Mine Inspector,,DEM,Brian Matlock,37
+La Paz,052 Poston,State Mine Inspector,,DEM,Write-in,0
+La Paz,054 Upriver,State Mine Inspector,,DEM,Brian Matlock,73
+La Paz,054 Upriver,State Mine Inspector,,DEM,Write-in,1
+La Paz,055 Bouse,State Mine Inspector,,DEM,Brian Matlock,31
+La Paz,055 Bouse,State Mine Inspector,,DEM,Write-in,1
+La Paz,056 Wenden,State Mine Inspector,,DEM,Brian Matlock,8
+La Paz,056 Wenden,State Mine Inspector,,DEM,Write-in,0
+La Paz,057 Salome,State Mine Inspector,,DEM,Brian Matlock,58
+La Paz,057 Salome,State Mine Inspector,,DEM,Write-in,2
+La Paz,058 Quartzsite Two,State Mine Inspector,,DEM,Brian Matlock,83
+La Paz,058 Quartzsite Two,State Mine Inspector,,DEM,Write-in,1
+La Paz,059 Cibola,State Mine Inspector,,DEM,Brian Matlock,1
+La Paz,059 Cibola,State Mine Inspector,,DEM,Write-in,0
+La Paz,060 Ehrenberg,State Mine Inspector,,DEM,Brian Matlock,15
+La Paz,060 Ehrenberg,State Mine Inspector,,DEM,Write-in,0
+La Paz,062 Vicksburg,State Mine Inspector,,DEM,Brian Matlock,8
+La Paz,062 Vicksburg,State Mine Inspector,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,DEM,Brian Matlock,33
+La Paz,064 Quartzsite Three,State Mine Inspector,,DEM,Write-in,0
+La Paz,051 Parker,Corporation Commissioner,,DEM,Jonathon Hill,108
+La Paz,051 Parker,Corporation Commissioner,,DEM,Clara Pratte,127
+La Paz,051 Parker,Corporation Commissioner,,DEM,Write-in,1
+La Paz,052 Poston,Corporation Commissioner,,DEM,Jonathon Hill,24
+La Paz,052 Poston,Corporation Commissioner,,DEM,Clara Pratte,31
+La Paz,052 Poston,Corporation Commissioner,,DEM,Write-in,0
+La Paz,054 Upriver,Corporation Commissioner,,DEM,Jonathon Hill,36
+La Paz,054 Upriver,Corporation Commissioner,,DEM,Clara Pratte,59
+La Paz,054 Upriver,Corporation Commissioner,,DEM,Write-in,2
+La Paz,055 Bouse,Corporation Commissioner,,DEM,Jonathon Hill,17
+La Paz,055 Bouse,Corporation Commissioner,,DEM,Clara Pratte,24
+La Paz,055 Bouse,Corporation Commissioner,,DEM,Write-in,2
+La Paz,056 Wenden,Corporation Commissioner,,DEM,Jonathon Hill,6
+La Paz,056 Wenden,Corporation Commissioner,,DEM,Clara Pratte,5
+La Paz,056 Wenden,Corporation Commissioner,,DEM,Write-in,0
+La Paz,057 Salome,Corporation Commissioner,,DEM,Jonathon Hill,39
+La Paz,057 Salome,Corporation Commissioner,,DEM,Clara Pratte,48
+La Paz,057 Salome,Corporation Commissioner,,DEM,Write-in,1
+La Paz,058 Quartzsite Two,Corporation Commissioner,,DEM,Jonathon Hill,64
+La Paz,058 Quartzsite Two,Corporation Commissioner,,DEM,Clara Pratte,69
+La Paz,058 Quartzsite Two,Corporation Commissioner,,DEM,Write-in,3
+La Paz,059 Cibola,Corporation Commissioner,,DEM,Jonathon Hill,0
+La Paz,059 Cibola,Corporation Commissioner,,DEM,Clara Pratte,1
+La Paz,059 Cibola,Corporation Commissioner,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,DEM,Jonathon Hill,10
+La Paz,060 Ehrenberg,Corporation Commissioner,,DEM,Clara Pratte,13
+La Paz,060 Ehrenberg,Corporation Commissioner,,DEM,Write-in,0
+La Paz,062 Vicksburg,Corporation Commissioner,,DEM,Jonathon Hill,7
+La Paz,062 Vicksburg,Corporation Commissioner,,DEM,Clara Pratte,7
+La Paz,062 Vicksburg,Corporation Commissioner,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,DEM,Jonathon Hill,20
+La Paz,064 Quartzsite Three,Corporation Commissioner,,DEM,Clara Pratte,26
+La Paz,064 Quartzsite Three,Corporation Commissioner,,DEM,Write-in,0
+La Paz,051 Parker,County Assessor,,DEM,Write-in,11
+La Paz,052 Poston,County Assessor,,DEM,Write-in,2
+La Paz,054 Upriver,County Assessor,,DEM,Write-in,9
+La Paz,055 Bouse,County Assessor,,DEM,Write-in,5
+La Paz,056 Wenden,County Assessor,,DEM,Write-in,1
+La Paz,057 Salome,County Assessor,,DEM,Write-in,10
+La Paz,058 Quartzsite Two,County Assessor,,DEM,Write-in,12
+La Paz,059 Cibola,County Assessor,,DEM,Write-in,0
+La Paz,060 Ehrenberg,County Assessor,,DEM,Write-in,1
+La Paz,062 Vicksburg,County Assessor,,DEM,Write-in,0
+La Paz,064 Quartzsite Three,County Assessor,,DEM,Write-in,7
+La Paz,051 Parker,County School Superintendent,,DEM,Write-in,14
+La Paz,052 Poston,County School Superintendent,,DEM,Write-in,2
+La Paz,054 Upriver,County School Superintendent,,DEM,Write-in,9
+La Paz,055 Bouse,County School Superintendent,,DEM,Write-in,5
+La Paz,056 Wenden,County School Superintendent,,DEM,Write-in,1
+La Paz,057 Salome,County School Superintendent,,DEM,Write-in,7
+La Paz,058 Quartzsite Two,County School Superintendent,,DEM,Write-in,8
+La Paz,059 Cibola,County School Superintendent,,DEM,Write-in,0
+La Paz,060 Ehrenberg,County School Superintendent,,DEM,Write-in,1
+La Paz,062 Vicksburg,County School Superintendent,,DEM,Write-in,1
+La Paz,064 Quartzsite Three,County School Superintendent,,DEM,Write-in,4
+La Paz,051 Parker,Clerk of the Superior Court,,DEM,Write-in,11
+La Paz,052 Poston,Clerk of the Superior Court,,DEM,Write-in,2
+La Paz,054 Upriver,Clerk of the Superior Court,,DEM,Write-in,6
+La Paz,055 Bouse,Clerk of the Superior Court,,DEM,Write-in,5
+La Paz,056 Wenden,Clerk of the Superior Court,,DEM,Write-in,1
+La Paz,057 Salome,Clerk of the Superior Court,,DEM,Write-in,6
+La Paz,058 Quartzsite Two,Clerk of the Superior Court,,DEM,Write-in,7
+La Paz,059 Cibola,Clerk of the Superior Court,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Clerk of the Superior Court,,DEM,Write-in,1
+La Paz,062 Vicksburg,Clerk of the Superior Court,,DEM,Write-in,1
+La Paz,064 Quartzsite Three,Clerk of the Superior Court,,DEM,Write-in,4
+La Paz,051 Parker,Judge of the Superior Court,,DEM,Write-in,10
+La Paz,052 Poston,Judge of the Superior Court,,DEM,Write-in,2
+La Paz,054 Upriver,Judge of the Superior Court,,DEM,Write-in,7
+La Paz,055 Bouse,Judge of the Superior Court,,DEM,Write-in,2
+La Paz,056 Wenden,Judge of the Superior Court,,DEM,Write-in,1
+La Paz,057 Salome,Judge of the Superior Court,,DEM,Write-in,4
+La Paz,058 Quartzsite Two,Judge of the Superior Court,,DEM,Write-in,3
+La Paz,059 Cibola,Judge of the Superior Court,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Judge of the Superior Court,,DEM,Write-in,1
+La Paz,062 Vicksburg,Judge of the Superior Court,,DEM,Write-in,1
+La Paz,064 Quartzsite Three,Judge of the Superior Court,,DEM,Write-in,3
+La Paz,051 Parker,Justice of the Peace,,DEM,Write-in,9
+La Paz,052 Poston,Justice of the Peace,,DEM,Write-in,2
+La Paz,054 Upriver,Justice of the Peace,,DEM,Write-in,5
+La Paz,055 Bouse,Justice of the Peace,,DEM,Write-in,3
+La Paz,056 Wenden,Justice of the Peace,,DEM,Write-in,1
+La Paz,057 Salome,Justice of the Peace,,DEM,Write-in,5
+La Paz,058 Quartzsite Two,Justice of the Peace,,DEM,Write-in,2
+La Paz,059 Cibola,Justice of the Peace,,DEM,Write-in,0
+La Paz,060 Ehrenberg,Justice of the Peace,,DEM,Write-in,3
+La Paz,062 Vicksburg,Justice of the Peace,,DEM,Write-in,1
+La Paz,064 Quartzsite Three,Justice of the Peace,,DEM,Write-in,2
+La Paz,051 Parker,Constable,,DEM,Write-in,4
+La Paz,052 Poston,Constable,,DEM,Write-in,7
+La Paz,054 Upriver,Constable,,DEM,Write-in,7
+La Paz,055 Bouse,Constable,,DEM,Write-in,2
+La Paz,056 Wenden,Constable,,DEM,Write-in,2
+La Paz,057 Salome,Constable,,DEM,Write-in,4
+La Paz,058 Quartzsite Two,Constable,,DEM,Write-in,8
+La Paz,059 Cibola,Constable,,DEM,Write-in,1
+La Paz,060 Ehrenberg,Constable,,DEM,Write-in,3
+La Paz,062 Vicksburg,Constable,,DEM,Write-in,1
+La Paz,064 Quartzsite Three,Constable,,DEM,Write-in,4
+La Paz,051 Parker,U.S. House,9,GRN,Write-in,0
+La Paz,052 Poston,U.S. House,9,GRN,Write-in,0
+La Paz,054 Upriver,U.S. House,9,GRN,Write-in,0
+La Paz,055 Bouse,U.S. House,9,GRN,Write-in,0
+La Paz,056 Wenden,U.S. House,9,GRN,Write-in,0
+La Paz,057 Salome,U.S. House,9,GRN,Write-in,0
+La Paz,058 Quartzsite Two,U.S. House,9,GRN,Write-in,0
+La Paz,059 Cibola,U.S. House,9,GRN,Write-in,0
+La Paz,060 Ehrenberg,U.S. House,9,GRN,Write-in,0
+La Paz,062 Vicksburg,U.S. House,9,GRN,Write-in,0
+La Paz,064 Quartzsite Three,U.S. House,9,GRN,Write-in,0
+La Paz,051 Parker,Governor,,GRN,Risa Lombardo,0
+La Paz,051 Parker,Governor,,GRN,Write-in,1
+La Paz,052 Poston,Governor,,GRN,Risa Lombardo,0
+La Paz,052 Poston,Governor,,GRN,Write-in,0
+La Paz,054 Upriver,Governor,,GRN,Risa Lombardo,0
+La Paz,054 Upriver,Governor,,GRN,Write-in,0
+La Paz,055 Bouse,Governor,,GRN,Risa Lombardo,0
+La Paz,055 Bouse,Governor,,GRN,Write-in,0
+La Paz,056 Wenden,Governor,,GRN,Risa Lombardo,0
+La Paz,056 Wenden,Governor,,GRN,Write-in,0
+La Paz,057 Salome,Governor,,GRN,Risa Lombardo,0
+La Paz,057 Salome,Governor,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,Governor,,GRN,Risa Lombardo,0
+La Paz,058 Quartzsite Two,Governor,,GRN,Write-in,0
+La Paz,059 Cibola,Governor,,GRN,Risa Lombardo,0
+La Paz,059 Cibola,Governor,,GRN,Write-in,0
+La Paz,060 Ehrenberg,Governor,,GRN,Risa Lombardo,0
+La Paz,060 Ehrenberg,Governor,,GRN,Write-in,0
+La Paz,062 Vicksburg,Governor,,GRN,Risa Lombardo,0
+La Paz,062 Vicksburg,Governor,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,Governor,,GRN,Risa Lombardo,0
+La Paz,064 Quartzsite Three,Governor,,GRN,Write-in,0
+La Paz,051 Parker,State Senate,30,GRN,Write-in,1
+La Paz,052 Poston,State Senate,30,GRN,Write-in,0
+La Paz,054 Upriver,State Senate,30,GRN,Write-in,0
+La Paz,055 Bouse,State Senate,30,GRN,Write-in,0
+La Paz,056 Wenden,State Senate,30,GRN,Write-in,0
+La Paz,057 Salome,State Senate,30,GRN,Write-in,0
+La Paz,058 Quartzsite Two,State Senate,30,GRN,Write-in,0
+La Paz,059 Cibola,State Senate,30,GRN,Write-in,0
+La Paz,060 Ehrenberg,State Senate,30,GRN,Write-in,0
+La Paz,062 Vicksburg,State Senate,30,GRN,Write-in,0
+La Paz,064 Quartzsite Three,State Senate,30,GRN,Write-in,0
+La Paz,051 Parker,State Representative,30,GRN,Write-in,1
+La Paz,052 Poston,State Representative,30,GRN,Write-in,0
+La Paz,054 Upriver,State Representative,30,GRN,Write-in,0
+La Paz,055 Bouse,State Representative,30,GRN,Write-in,0
+La Paz,056 Wenden,State Representative,30,GRN,Write-in,0
+La Paz,057 Salome,State Representative,30,GRN,Write-in,0
+La Paz,058 Quartzsite Two,State Representative,30,GRN,Write-in,0
+La Paz,059 Cibola,State Representative,30,GRN,Write-in,0
+La Paz,060 Ehrenberg,State Representative,30,GRN,Write-in,0
+La Paz,062 Vicksburg,State Representative,30,GRN,Write-in,0
+La Paz,064 Quartzsite Three,State Representative,30,GRN,Write-in,0
+La Paz,051 Parker,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,051 Parker,Secretary of State,,GRN,Write-in,1
+La Paz,052 Poston,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,052 Poston,Secretary of State,,GRN,Write-in,0
+La Paz,054 Upriver,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,054 Upriver,Secretary of State,,GRN,Write-in,0
+La Paz,055 Bouse,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,055 Bouse,Secretary of State,,GRN,Write-in,0
+La Paz,056 Wenden,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,056 Wenden,Secretary of State,,GRN,Write-in,0
+La Paz,057 Salome,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,057 Salome,Secretary of State,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,058 Quartzsite Two,Secretary of State,,GRN,Write-in,0
+La Paz,059 Cibola,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,059 Cibola,Secretary of State,,GRN,Write-in,0
+La Paz,060 Ehrenberg,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,060 Ehrenberg,Secretary of State,,GRN,Write-in,0
+La Paz,062 Vicksburg,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,062 Vicksburg,Secretary of State,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,Secretary of State,,GRN,Duwayne Collier,0
+La Paz,064 Quartzsite Three,Secretary of State,,GRN,Write-in,0
+La Paz,051 Parker,Attorney General,,GRN,Write-in,1
+La Paz,052 Poston,Attorney General,,GRN,Write-in,0
+La Paz,054 Upriver,Attorney General,,GRN,Write-in,0
+La Paz,055 Bouse,Attorney General,,GRN,Write-in,0
+La Paz,056 Wenden,Attorney General,,GRN,Write-in,0
+La Paz,057 Salome,Attorney General,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,Attorney General,,GRN,Write-in,0
+La Paz,059 Cibola,Attorney General,,GRN,Write-in,0
+La Paz,060 Ehrenberg,Attorney General,,GRN,Write-in,0
+La Paz,062 Vicksburg,Attorney General,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,Attorney General,,GRN,Write-in,0
+La Paz,051 Parker,State Treasurer,,GRN,Write-in,1
+La Paz,052 Poston,State Treasurer,,GRN,Write-in,0
+La Paz,054 Upriver,State Treasurer,,GRN,Write-in,0
+La Paz,055 Bouse,State Treasurer,,GRN,Write-in,0
+La Paz,056 Wenden,State Treasurer,,GRN,Write-in,0
+La Paz,057 Salome,State Treasurer,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,State Treasurer,,GRN,Write-in,0
+La Paz,059 Cibola,State Treasurer,,GRN,Write-in,0
+La Paz,060 Ehrenberg,State Treasurer,,GRN,Write-in,0
+La Paz,062 Vicksburg,State Treasurer,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,State Treasurer,,GRN,Write-in,0
+La Paz,051 Parker,Superintendent of Public Instruction,,GRN,Write-in,1
+La Paz,052 Poston,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,055 Bouse,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,057 Salome,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,059 Cibola,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,GRN,Write-in,0
+La Paz,051 Parker,State Mine Inspector,,GRN,Write-in,1
+La Paz,052 Poston,State Mine Inspector,,GRN,Write-in,0
+La Paz,054 Upriver,State Mine Inspector,,GRN,Write-in,0
+La Paz,055 Bouse,State Mine Inspector,,GRN,Write-in,0
+La Paz,056 Wenden,State Mine Inspector,,GRN,Write-in,0
+La Paz,057 Salome,State Mine Inspector,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,State Mine Inspector,,GRN,Write-in,0
+La Paz,059 Cibola,State Mine Inspector,,GRN,Write-in,0
+La Paz,060 Ehrenberg,State Mine Inspector,,GRN,Write-in,0
+La Paz,062 Vicksburg,State Mine Inspector,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,GRN,Write-in,0
+La Paz,051 Parker,Corporation Commissioner,,GRN,Write-in,2
+La Paz,052 Poston,Corporation Commissioner,,GRN,Write-in,0
+La Paz,054 Upriver,Corporation Commissioner,,GRN,Write-in,0
+La Paz,055 Bouse,Corporation Commissioner,,GRN,Write-in,0
+La Paz,056 Wenden,Corporation Commissioner,,GRN,Write-in,0
+La Paz,057 Salome,Corporation Commissioner,,GRN,Write-in,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,GRN,Write-in,0
+La Paz,059 Cibola,Corporation Commissioner,,GRN,Write-in,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,GRN,Write-in,0
+La Paz,062 Vicksburg,Corporation Commissioner,,GRN,Write-in,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,GRN,Write-in,0
+La Paz,051 Parker,U.S. House,9,LBT,Write-in,1
+La Paz,052 Poston,U.S. House,9,LBT,Write-in,0
+La Paz,054 Upriver,U.S. House,9,LBT,Write-in,0
+La Paz,055 Bouse,U.S. House,9,LBT,Write-in,0
+La Paz,056 Wenden,U.S. House,9,LBT,Write-in,0
+La Paz,057 Salome,U.S. House,9,LBT,Write-in,0
+La Paz,058 Quartzsite Two,U.S. House,9,LBT,Write-in,1
+La Paz,059 Cibola,U.S. House,9,LBT,Write-in,0
+La Paz,060 Ehrenberg,U.S. House,9,LBT,Write-in,0
+La Paz,062 Vicksburg,U.S. House,9,LBT,Write-in,0
+La Paz,064 Quartzsite Three,U.S. House,9,LBT,Write-in,0
+La Paz,051 Parker,Governor,,LBT,Write-in,1
+La Paz,052 Poston,Governor,,LBT,Write-in,1
+La Paz,054 Upriver,Governor,,LBT,Write-in,1
+La Paz,055 Bouse,Governor,,LBT,Write-in,0
+La Paz,056 Wenden,Governor,,LBT,Write-in,0
+La Paz,057 Salome,Governor,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,Governor,,LBT,Write-in,1
+La Paz,059 Cibola,Governor,,LBT,Write-in,0
+La Paz,060 Ehrenberg,Governor,,LBT,Write-in,0
+La Paz,062 Vicksburg,Governor,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,Governor,,LBT,Write-in,0
+La Paz,051 Parker,State Senate,30,LBT,Write-in,1
+La Paz,052 Poston,State Senate,30,LBT,Write-in,0
+La Paz,054 Upriver,State Senate,30,LBT,Write-in,1
+La Paz,055 Bouse,State Senate,30,LBT,Write-in,0
+La Paz,056 Wenden,State Senate,30,LBT,Write-in,0
+La Paz,057 Salome,State Senate,30,LBT,Write-in,0
+La Paz,058 Quartzsite Two,State Senate,30,LBT,Write-in,1
+La Paz,059 Cibola,State Senate,30,LBT,Write-in,0
+La Paz,060 Ehrenberg,State Senate,30,LBT,Write-in,0
+La Paz,062 Vicksburg,State Senate,30,LBT,Write-in,0
+La Paz,064 Quartzsite Three,State Senate,30,LBT,Write-in,0
+La Paz,051 Parker,State Representative,30,LBT,Write-in,1
+La Paz,052 Poston,State Representative,30,LBT,Write-in,0
+La Paz,054 Upriver,State Representative,30,LBT,Write-in,2
+La Paz,055 Bouse,State Representative,30,LBT,Write-in,0
+La Paz,056 Wenden,State Representative,30,LBT,Write-in,0
+La Paz,057 Salome,State Representative,30,LBT,Write-in,0
+La Paz,058 Quartzsite Two,State Representative,30,LBT,Write-in,2
+La Paz,059 Cibola,State Representative,30,LBT,Write-in,0
+La Paz,060 Ehrenberg,State Representative,30,LBT,Write-in,0
+La Paz,062 Vicksburg,State Representative,30,LBT,Write-in,0
+La Paz,064 Quartzsite Three,State Representative,30,LBT,Write-in,0
+La Paz,051 Parker,Secretary of State,,LBT,Write-in,1
+La Paz,052 Poston,Secretary of State,,LBT,Write-in,1
+La Paz,054 Upriver,Secretary of State,,LBT,Write-in,1
+La Paz,055 Bouse,Secretary of State,,LBT,Write-in,0
+La Paz,056 Wenden,Secretary of State,,LBT,Write-in,0
+La Paz,057 Salome,Secretary of State,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,Secretary of State,,LBT,Write-in,1
+La Paz,059 Cibola,Secretary of State,,LBT,Write-in,0
+La Paz,060 Ehrenberg,Secretary of State,,LBT,Write-in,0
+La Paz,062 Vicksburg,Secretary of State,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,Secretary of State,,LBT,Write-in,0
+La Paz,051 Parker,Attorney General,,LBT,Write-in,1
+La Paz,052 Poston,Attorney General,,LBT,Write-in,0
+La Paz,054 Upriver,Attorney General,,LBT,Write-in,1
+La Paz,055 Bouse,Attorney General,,LBT,Write-in,0
+La Paz,056 Wenden,Attorney General,,LBT,Write-in,0
+La Paz,057 Salome,Attorney General,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,Attorney General,,LBT,Write-in,1
+La Paz,059 Cibola,Attorney General,,LBT,Write-in,0
+La Paz,060 Ehrenberg,Attorney General,,LBT,Write-in,0
+La Paz,062 Vicksburg,Attorney General,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,Attorney General,,LBT,Write-in,0
+La Paz,051 Parker,State Treasurer,,LBT,Write-in,1
+La Paz,052 Poston,State Treasurer,,LBT,Write-in,0
+La Paz,054 Upriver,State Treasurer,,LBT,Write-in,1
+La Paz,055 Bouse,State Treasurer,,LBT,Write-in,0
+La Paz,056 Wenden,State Treasurer,,LBT,Write-in,0
+La Paz,057 Salome,State Treasurer,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,State Treasurer,,LBT,Write-in,1
+La Paz,059 Cibola,State Treasurer,,LBT,Write-in,0
+La Paz,060 Ehrenberg,State Treasurer,,LBT,Write-in,0
+La Paz,062 Vicksburg,State Treasurer,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,State Treasurer,,LBT,Write-in,0
+La Paz,051 Parker,Superintendent of Public Instruction,,LBT,Write-in,1
+La Paz,052 Poston,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,054 Upriver,Superintendent of Public Instruction,,LBT,Write-in,1
+La Paz,055 Bouse,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,056 Wenden,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,057 Salome,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,LBT,Write-in,1
+La Paz,059 Cibola,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,LBT,Write-in,0
+La Paz,051 Parker,State Mine Inspector,,LBT,Write-in,1
+La Paz,052 Poston,State Mine Inspector,,LBT,Write-in,0
+La Paz,054 Upriver,State Mine Inspector,,LBT,Write-in,1
+La Paz,055 Bouse,State Mine Inspector,,LBT,Write-in,0
+La Paz,056 Wenden,State Mine Inspector,,LBT,Write-in,0
+La Paz,057 Salome,State Mine Inspector,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,State Mine Inspector,,LBT,Write-in,1
+La Paz,059 Cibola,State Mine Inspector,,LBT,Write-in,0
+La Paz,060 Ehrenberg,State Mine Inspector,,LBT,Write-in,0
+La Paz,062 Vicksburg,State Mine Inspector,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,State Mine Inspector,,LBT,Write-in,0
+La Paz,051 Parker,Corporation Commissioner,,LBT,Write-in,1
+La Paz,052 Poston,Corporation Commissioner,,LBT,Write-in,1
+La Paz,054 Upriver,Corporation Commissioner,,LBT,Write-in,2
+La Paz,055 Bouse,Corporation Commissioner,,LBT,Write-in,0
+La Paz,056 Wenden,Corporation Commissioner,,LBT,Write-in,0
+La Paz,057 Salome,Corporation Commissioner,,LBT,Write-in,0
+La Paz,058 Quartzsite Two,Corporation Commissioner,,LBT,Write-in,0
+La Paz,059 Cibola,Corporation Commissioner,,LBT,Write-in,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,LBT,Write-in,0
+La Paz,062 Vicksburg,Corporation Commissioner,,LBT,Write-in,0
+La Paz,064 Quartzsite Three,Corporation Commissioner,,LBT,Write-in,0
+La Paz,051 Parker,U.S. House,9,NOL,Write-in,6
+La Paz,052 Poston,U.S. House,9,NOL,Write-in,0
+La Paz,054 Upriver,U.S. House,9,NOL,Write-in,4
+La Paz,055 Bouse,U.S. House,9,NOL,Write-in,1
+La Paz,056 Wenden,U.S. House,9,NOL,Write-in,0
+La Paz,057 Salome,U.S. House,9,NOL,Write-in,4
+La Paz,058 Quartzsite Two,U.S. House,9,NOL,Write-in,1
+La Paz,059 Cibola,U.S. House,9,NOL,Write-in,0
+La Paz,060 Ehrenberg,U.S. House,9,NOL,Write-in,2
+La Paz,062 Vicksburg,U.S. House,9,NOL,Write-in,0
+La Paz,064 Quartzsite Three,U.S. House,9,NOL,Write-in,3
+La Paz,051 Parker,Governor,,NOL,Teri Ann Hourihan,7
+La Paz,051 Parker,Governor,,NOL,Hugh Lytle,4
+La Paz,051 Parker,Governor,,NOL,Write-in,4
+La Paz,052 Poston,Governor,,NOL,Teri Ann Hourihan,1
+La Paz,052 Poston,Governor,,NOL,Hugh Lytle,1
+La Paz,052 Poston,Governor,,NOL,Write-in,1
+La Paz,054 Upriver,Governor,,NOL,Teri Ann Hourihan,3
+La Paz,054 Upriver,Governor,,NOL,Hugh Lytle,1
+La Paz,054 Upriver,Governor,,NOL,Write-in,3
+La Paz,055 Bouse,Governor,,NOL,Teri Ann Hourihan,2
+La Paz,055 Bouse,Governor,,NOL,Hugh Lytle,0
+La Paz,055 Bouse,Governor,,NOL,Write-in,1
+La Paz,056 Wenden,Governor,,NOL,Teri Ann Hourihan,0
+La Paz,056 Wenden,Governor,,NOL,Hugh Lytle,2
+La Paz,056 Wenden,Governor,,NOL,Write-in,0
+La Paz,057 Salome,Governor,,NOL,Teri Ann Hourihan,4
+La Paz,057 Salome,Governor,,NOL,Hugh Lytle,2
+La Paz,057 Salome,Governor,,NOL,Write-in,4
+La Paz,058 Quartzsite Two,Governor,,NOL,Teri Ann Hourihan,3
+La Paz,058 Quartzsite Two,Governor,,NOL,Hugh Lytle,1
+La Paz,058 Quartzsite Two,Governor,,NOL,Write-in,4
+La Paz,059 Cibola,Governor,,NOL,Teri Ann Hourihan,0
+La Paz,059 Cibola,Governor,,NOL,Hugh Lytle,0
+La Paz,059 Cibola,Governor,,NOL,Write-in,0
+La Paz,060 Ehrenberg,Governor,,NOL,Teri Ann Hourihan,1
+La Paz,060 Ehrenberg,Governor,,NOL,Hugh Lytle,1
+La Paz,060 Ehrenberg,Governor,,NOL,Write-in,2
+La Paz,062 Vicksburg,Governor,,NOL,Teri Ann Hourihan,0
+La Paz,062 Vicksburg,Governor,,NOL,Hugh Lytle,0
+La Paz,062 Vicksburg,Governor,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,Governor,,NOL,Teri Ann Hourihan,1
+La Paz,064 Quartzsite Three,Governor,,NOL,Hugh Lytle,0
+La Paz,064 Quartzsite Three,Governor,,NOL,Write-in,5
+La Paz,051 Parker,State Senate,30,NOL,Write-in,6
+La Paz,052 Poston,State Senate,30,NOL,Write-in,0
+La Paz,054 Upriver,State Senate,30,NOL,Write-in,1
+La Paz,055 Bouse,State Senate,30,NOL,Write-in,1
+La Paz,056 Wenden,State Senate,30,NOL,Write-in,1
+La Paz,057 Salome,State Senate,30,NOL,Write-in,4
+La Paz,058 Quartzsite Two,State Senate,30,NOL,Write-in,2
+La Paz,059 Cibola,State Senate,30,NOL,Write-in,0
+La Paz,060 Ehrenberg,State Senate,30,NOL,Write-in,1
+La Paz,062 Vicksburg,State Senate,30,NOL,Write-in,1
+La Paz,064 Quartzsite Three,State Senate,30,NOL,Write-in,5
+La Paz,051 Parker,State Representative,30,NOL,Write-in,7
+La Paz,052 Poston,State Representative,30,NOL,Write-in,2
+La Paz,054 Upriver,State Representative,30,NOL,Write-in,5
+La Paz,055 Bouse,State Representative,30,NOL,Write-in,2
+La Paz,056 Wenden,State Representative,30,NOL,Write-in,2
+La Paz,057 Salome,State Representative,30,NOL,Write-in,8
+La Paz,058 Quartzsite Two,State Representative,30,NOL,Write-in,4
+La Paz,059 Cibola,State Representative,30,NOL,Write-in,0
+La Paz,060 Ehrenberg,State Representative,30,NOL,Write-in,2
+La Paz,062 Vicksburg,State Representative,30,NOL,Write-in,2
+La Paz,064 Quartzsite Three,State Representative,30,NOL,Write-in,7
+La Paz,051 Parker,Secretary of State,,NOL,Write-in,8
+La Paz,052 Poston,Secretary of State,,NOL,Write-in,2
+La Paz,054 Upriver,Secretary of State,,NOL,Write-in,3
+La Paz,055 Bouse,Secretary of State,,NOL,Write-in,2
+La Paz,056 Wenden,Secretary of State,,NOL,Write-in,1
+La Paz,057 Salome,Secretary of State,,NOL,Write-in,5
+La Paz,058 Quartzsite Two,Secretary of State,,NOL,Write-in,4
+La Paz,059 Cibola,Secretary of State,,NOL,Write-in,0
+La Paz,060 Ehrenberg,Secretary of State,,NOL,Write-in,2
+La Paz,062 Vicksburg,Secretary of State,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,Secretary of State,,NOL,Write-in,5
+La Paz,051 Parker,Attorney General,,NOL,Write-in,5
+La Paz,052 Poston,Attorney General,,NOL,Write-in,1
+La Paz,054 Upriver,Attorney General,,NOL,Write-in,4
+La Paz,055 Bouse,Attorney General,,NOL,Write-in,2
+La Paz,056 Wenden,Attorney General,,NOL,Write-in,1
+La Paz,057 Salome,Attorney General,,NOL,Write-in,7
+La Paz,058 Quartzsite Two,Attorney General,,NOL,Write-in,3
+La Paz,059 Cibola,Attorney General,,NOL,Write-in,0
+La Paz,060 Ehrenberg,Attorney General,,NOL,Write-in,2
+La Paz,062 Vicksburg,Attorney General,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,Attorney General,,NOL,Write-in,5
+La Paz,051 Parker,State Treasurer,,NOL,Write-in,7
+La Paz,052 Poston,State Treasurer,,NOL,Write-in,1
+La Paz,054 Upriver,State Treasurer,,NOL,Write-in,4
+La Paz,055 Bouse,State Treasurer,,NOL,Write-in,2
+La Paz,056 Wenden,State Treasurer,,NOL,Write-in,1
+La Paz,057 Salome,State Treasurer,,NOL,Write-in,5
+La Paz,058 Quartzsite Two,State Treasurer,,NOL,Write-in,4
+La Paz,059 Cibola,State Treasurer,,NOL,Write-in,0
+La Paz,060 Ehrenberg,State Treasurer,,NOL,Write-in,2
+La Paz,062 Vicksburg,State Treasurer,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,State Treasurer,,NOL,Write-in,5
+La Paz,051 Parker,Superintendent of Public Instruction,,NOL,Write-in,6
+La Paz,052 Poston,Superintendent of Public Instruction,,NOL,Write-in,1
+La Paz,054 Upriver,Superintendent of Public Instruction,,NOL,Write-in,4
+La Paz,055 Bouse,Superintendent of Public Instruction,,NOL,Write-in,2
+La Paz,056 Wenden,Superintendent of Public Instruction,,NOL,Write-in,1
+La Paz,057 Salome,Superintendent of Public Instruction,,NOL,Write-in,6
+La Paz,058 Quartzsite Two,Superintendent of Public Instruction,,NOL,Write-in,4
+La Paz,059 Cibola,Superintendent of Public Instruction,,NOL,Write-in,0
+La Paz,060 Ehrenberg,Superintendent of Public Instruction,,NOL,Write-in,2
+La Paz,062 Vicksburg,Superintendent of Public Instruction,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,Superintendent of Public Instruction,,NOL,Write-in,5
+La Paz,051 Parker,State Mine Inspector,,NOL,Write-in,6
+La Paz,052 Poston,State Mine Inspector,,NOL,Write-in,1
+La Paz,054 Upriver,State Mine Inspector,,NOL,Write-in,4
+La Paz,055 Bouse,State Mine Inspector,,NOL,Write-in,2
+La Paz,056 Wenden,State Mine Inspector,,NOL,Write-in,1
+La Paz,057 Salome,State Mine Inspector,,NOL,Write-in,5
+La Paz,058 Quartzsite Two,State Mine Inspector,,NOL,Write-in,4
+La Paz,059 Cibola,State Mine Inspector,,NOL,Write-in,0
+La Paz,060 Ehrenberg,State Mine Inspector,,NOL,Write-in,2
+La Paz,062 Vicksburg,State Mine Inspector,,NOL,Write-in,1
+La Paz,064 Quartzsite Three,State Mine Inspector,,NOL,Write-in,5
+La Paz,051 Parker,Corporation Commissioner,,NOL,Write-in,10
+La Paz,052 Poston,Corporation Commissioner,,NOL,Write-in,3
+La Paz,054 Upriver,Corporation Commissioner,,NOL,Write-in,5
+La Paz,055 Bouse,Corporation Commissioner,,NOL,Write-in,2
+La Paz,056 Wenden,Corporation Commissioner,,NOL,Write-in,2
+La Paz,057 Salome,Corporation Commissioner,,NOL,Write-in,7
+La Paz,058 Quartzsite Two,Corporation Commissioner,,NOL,Write-in,7
+La Paz,059 Cibola,Corporation Commissioner,,NOL,Write-in,0
+La Paz,060 Ehrenberg,Corporation Commissioner,,NOL,Write-in,4
+La Paz,062 Vicksburg,Corporation Commissioner,,NOL,Write-in,2
+La Paz,064 Quartzsite Three,Corporation Commissioner,,NOL,Write-in,7
+La Paz,051 Parker,Councilmember,Town of Parker,,Anna Bride,88
+La Paz,051 Parker,Councilmember,Town of Parker,,Erica Daniels,254
+La Paz,051 Parker,Councilmember,Town of Parker,,Cory Madoneczky,213
+La Paz,051 Parker,Councilmember,Town of Parker,,Allen May,136
+La Paz,051 Parker,Councilmember,Town of Parker,,"Marion ""Missi"" Shontz",224
+La Paz,051 Parker,Councilmember,Town of Parker,,Mesena of 1 Tunnell- Gilbert,164
+La Paz,051 Parker,Councilmember,Town of Parker,,Write-in,8
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Ray Barnett,233
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Leesa Bolden,265
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Melody Chatelier,203
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Gary Ensunsa,163
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Lynda Goldberg,163
+La Paz,058 Quartzsite Two,Councilmember,Town of Quartzsite,,Write-in,11
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Ray Barnett,51
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Leesa Bolden,52
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Melody Chatelier,42
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Gary Ensunsa,27
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Lynda Goldberg,19
+La Paz,064 Quartzsite Three,Councilmember,Town of Quartzsite,,Write-in,1

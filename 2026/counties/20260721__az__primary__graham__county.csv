@@ -1,0 +1,150 @@
+county,office,district,party,candidate,votes,election_day,early_voting,late_early_voting,provisional
+Graham,Registered Voters,,,,22743,,,,
+Graham,Ballots Cast,,,,5377,,,,
+Graham,U.S. House,2,REP,Eli Crane,7,4,2,1,0
+Graham,U.S. House,2,REP,Write-in,1,1,0,0,0
+Graham,U.S. House,6,REP,Juan Ciscomani,3734,858,2308,555,13
+Graham,U.S. House,6,REP,Write-in,33,9,23,1,0
+Graham,Governor,,REP,Andy Biggs,2962,703,1794,454,11
+Graham,Governor,,REP,Ken Miceli,134,27,93,13,1
+Graham,Governor,,REP,Scott Neely,298,67,188,40,3
+Graham,Governor,,REP,David Schweikert,449,92,292,65,0
+Graham,Governor,,REP,Write-in,21,4,16,1,0
+Graham,State Senate,6,REP,Lloyd Johnson,7,3,3,1,0
+Graham,State Senate,6,REP,Write-in,1,1,0,0,0
+Graham,State Senate,19,REP,Gail Griffin,3678,842,2291,534,11
+Graham,State Senate,19,REP,Write-in,17,2,15,0,0
+Graham,State Representative,6,REP,Write-in,0,0,0,0,0
+Graham,State Representative,19,REP,Cheryl Caswell,1287,292,804,186,5
+Graham,State Representative,19,REP,Lupe Diaz,2177,453,1393,320,11
+Graham,State Representative,19,REP,David Gowan,3024,694,1897,425,8
+Graham,State Representative,19,REP,Write-in,13,1,11,1,0
+Graham,Secretary of State,,REP,Alexander Kolodin,2044,499,1244,296,5
+Graham,Secretary of State,,REP,Gina Swoboda,1593,320,1036,230,7
+Graham,Secretary of State,,REP,Write-in,16,3,10,2,1
+Graham,Attorney General,,REP,Rodney Glassman,1614,391,985,234,4
+Graham,Attorney General,,REP,Warren Petersen,2160,471,1357,325,7
+Graham,Attorney General,,REP,Write-in,21,4,17,0,0
+Graham,State Treasurer,,REP,Katherine Haley,1688,372,1057,254,5
+Graham,State Treasurer,,REP,Elijah Norton,2024,475,1266,277,6
+Graham,State Treasurer,,REP,Write-in,11,2,9,0,0
+Graham,Superintendent of Public Instruction,,REP,Tom Horne,1722,407,1084,222,9
+Graham,Superintendent of Public Instruction,,REP,Kimberly Yee,2180,477,1349,350,4
+Graham,Superintendent of Public Instruction,,REP,Write-in,12,2,10,0,0
+Graham,State Mine Inspector,,REP,"Walter ""Les"" Presmyk",3467,781,2189,486,11
+Graham,State Mine Inspector,,REP,Write-in,23,6,15,2,0
+Graham,Corporation Commissioner,,REP,Ralph Heap,1812,387,1116,303,6
+Graham,Corporation Commissioner,,REP,"Nicholas ""Nick"" Myers",1972,447,1262,260,3
+Graham,Corporation Commissioner,,REP,Kevin Thompson,2322,535,1466,313,8
+Graham,Corporation Commissioner,,REP,Write-in,15,5,10,0,0
+Graham,Clerk of the Superior Court,,REP,Heidi Torrio,3607,823,2270,503,11
+Graham,Clerk of the Superior Court,,REP,Write-in,21,7,14,0,0
+Graham,Justice of the Peace,,REP,Michael R. Andazola,1275,284,839,147,5
+Graham,Justice of the Peace,,REP,Stephanie Newton,2487,577,1498,405,7
+Graham,Justice of the Peace,,REP,Write-in,18,6,10,2,0
+Graham,Judge of the Superior Court,,REP,Michael Peterson,3682,834,2303,534,11
+Graham,Judge of the Superior Court,,REP,Write-in,25,7,17,1,0
+Graham,U.S. House,2,DEM,Jonathan Nez,112,46,45,12,9
+Graham,U.S. House,2,DEM,Write-in,1,0,1,0,0
+Graham,U.S. House,6,DEM,Joanna Mendoza,1072,103,880,89,0
+Graham,U.S. House,6,DEM,Write-in,12,3,9,0,0
+Graham,Governor,,DEM,Katie Hobbs,1216,145,961,101,9
+Graham,Governor,,DEM,Write-in,14,6,8,0,0
+Graham,State Senate,6,DEM,Jamescita Peshlakai,39,14,15,7,3
+Graham,State Senate,6,DEM,Myron Tsosie,71,32,28,5,6
+Graham,State Senate,6,DEM,Write-in,1,0,1,0,0
+Graham,State Senate,19,DEM,Write-in,194,15,163,16,0
+Graham,State Representative,6,DEM,"Angela ""Walker"" Maloney",58,25,24,5,4
+Graham,State Representative,6,DEM,Mae Peshlakai,72,26,32,8,6
+Graham,State Representative,6,DEM,Ian Teller,30,12,12,4,2
+Graham,State Representative,6,DEM,Write-in,1,0,1,0,0
+Graham,State Representative,19,DEM,Jackie O'Donnell Anderson,888,84,738,66,0
+Graham,State Representative,19,DEM,Aiden Nicholette Swallow,828,64,696,68,0
+Graham,State Representative,19,DEM,Write-in,13,3,9,1,0
+Graham,Secretary of State,,DEM,Adrian Fontes,1176,144,927,97,8
+Graham,Secretary of State,,DEM,Write-in,9,2,7,0,0
+Graham,Attorney General,,DEM,Kris Mayes,1205,148,949,100,8
+Graham,Attorney General,,DEM,Write-in,10,3,7,0,0
+Graham,State Treasurer,,DEM,Nick Mansour,1169,147,921,94,7
+Graham,State Treasurer,,DEM,Write-in,12,2,9,1,0
+Graham,Superintendent of Public Instruction,,DEM,Brett Matthew Newby,217,31,177,9,0
+Graham,Superintendent of Public Instruction,,DEM,Teresa Leyba Ruiz,979,118,761,91,9
+Graham,Superintendent of Public Instruction,,DEM,Write-in,7,1,6,0,0
+Graham,State Mine Inspector,,DEM,Brian Matlock,1160,142,916,94,8
+Graham,State Mine Inspector,,DEM,Write-in,12,3,8,1,0
+Graham,Corporation Commissioner,,DEM,Jonathon Hill,889,95,715,73,6
+Graham,Corporation Commissioner,,DEM,Clara Pratte,1028,107,830,86,5
+Graham,Corporation Commissioner,,DEM,Write-in,4,1,3,0,0
+Graham,Clerk of the Superior Court,,DEM,Write-in,132,12,110,10,0
+Graham,Justice of the Peace,,DEM,Write-in,164,15,139,10,0
+Graham,Judge of the Superior Court,,DEM,Write-in,96,8,81,7,0
+Graham,U.S. House,2,LBT,Curtis Goodwin,0,0,0,0,0
+Graham,U.S. House,2,LBT,Write-in,0,0,0,0,0
+Graham,U.S. House,6,LBT,Jereme Lance Peters,7,1,6,0,0
+Graham,U.S. House,6,LBT,Write-in,2,0,1,1,0
+Graham,Governor,,LBT,Write-in,6,0,5,1,0
+Graham,State Senate,6,LBT,Write-in,0,0,0,0,0
+Graham,State Senate,19,LBT,Write-in,3,0,3,0,0
+Graham,State Representative,6,LBT,Write-in,0,0,0,0,0
+Graham,State Representative,19,LBT,Write-in,8,0,6,2,0
+Graham,Secretary of State,,LBT,Write-in,4,0,3,1,0
+Graham,Attorney General,,LBT,Write-in,5,0,4,1,0
+Graham,State Treasurer,,LBT,Write-in,4,0,3,1,0
+Graham,Superintendent of Public Instruction,,LBT,Write-in,4,0,3,1,0
+Graham,State Mine Inspector,,LBT,Write-in,4,0,3,1,0
+Graham,Corporation Commissioner,,LBT,Write-in,8,0,6,2,0
+Graham,Clerk of the Superior Court,,LBT,Write-in,3,0,3,0,0
+Graham,Justice of the Peace,,LBT,Write-in,3,0,3,0,0
+Graham,Judge of the Superior Court,,LBT,Write-in,2,0,2,0,0
+Graham,U.S. House,2,GRN,Write-in,0,0,0,0,0
+Graham,U.S. House,6,GRN,Write-in,1,0,1,0,0
+Graham,Governor,,GRN,Risa Lombardo,3,0,3,0,0
+Graham,Governor,,GRN,Write-in,0,0,0,0,0
+Graham,State Senate,6,GRN,Write-in,0,0,0,0,0
+Graham,State Senate,19,GRN,Write-in,0,0,0,0,0
+Graham,State Representative,6,GRN,Write-in,0,0,0,0,0
+Graham,State Representative,19,GRN,Write-in,2,0,2,0,0
+Graham,Secretary of State,,GRN,Duwayne Collier,3,0,3,0,0
+Graham,Secretary of State,,GRN,Write-in,0,0,0,0,0
+Graham,Attorney General,,GRN,Write-in,1,0,1,0,0
+Graham,State Treasurer,,GRN,Write-in,1,0,1,0,0
+Graham,Superintendent of Public Instruction,,GRN,Write-in,1,0,1,0,0
+Graham,State Mine Inspector,,GRN,Write-in,1,0,1,0,0
+Graham,Corporation Commissioner,,GRN,Write-in,2,0,2,0,0
+Graham,Clerk of the Superior Court,,GRN,Write-in,0,0,0,0,0
+Graham,Justice of the Peace,,GRN,Write-in,0,0,0,0,0
+Graham,Judge of the Superior Court,,GRN,Write-in,0,0,0,0,0
+Graham,U.S. House,2,NOL,Write-in,0,0,0,0,0
+Graham,U.S. House,6,NOL,Write-in,21,3,16,2,0
+Graham,Governor,,NOL,Teri Ann Hourihan,11,4,6,1,0
+Graham,Governor,,NOL,Hugh Lytle,16,2,10,4,0
+Graham,Governor,,NOL,Write-in,19,2,17,0,0
+Graham,State Senate,6,NOL,Write-in,0,0,0,0,0
+Graham,State Senate,19,NOL,Write-in,23,4,17,2,0
+Graham,State Representative,6,NOL,Write-in,0,0,0,0,0
+Graham,State Representative,19,NOL,Write-in,40,6,29,5,0
+Graham,Secretary of State,,NOL,Write-in,25,3,19,3,0
+Graham,Attorney General,,NOL,Write-in,25,3,19,3,0
+Graham,State Treasurer,,NOL,Write-in,24,3,18,3,0
+Graham,Superintendent of Public Instruction,,NOL,Write-in,25,3,19,3,0
+Graham,State Mine Inspector,,NOL,Write-in,23,2,18,3,0
+Graham,Corporation Commissioner,,NOL,Write-in,36,2,29,5,0
+Graham,Clerk of the Superior Court,,NOL,Write-in,22,3,17,2,0
+Graham,Justice of the Peace,,NOL,Write-in,18,4,13,1,0
+Graham,Judge of the Superior Court,,NOL,Write-in,16,2,13,1,0
+Graham,Councilmember,City of Safford,,Luke Arbizo,996,147,734,114,1
+Graham,Councilmember,City of Safford,,Mary Bingham,813,140,580,89,4
+Graham,Councilmember,City of Safford,,Jacob Garcia,450,79,317,53,1
+Graham,Councilmember,City of Safford,,Arnold Lopez,703,102,536,64,1
+Graham,Councilmember,City of Safford,,Steve McGaughey,773,126,553,94,0
+Graham,Councilmember,City of Safford,,Monique Ungerman,269,41,195,31,2
+Graham,Councilmember,City of Safford,,Write-in,0,0,0,0,0
+Graham,Councilmember,Town of Thatcher,,Ryan Allen,542,118,330,94,0
+Graham,Councilmember,Town of Thatcher,,Brandon Homer,318,62,193,62,1
+Graham,Councilmember,Town of Thatcher,,Jenny Howard,673,128,443,102,0
+Graham,Councilmember,Town of Thatcher,,Mike McEuen,552,81,394,77,0
+Graham,Councilmember,Town of Thatcher,,Erick Wright,476,93,312,70,1
+Graham,Councilmember,Town of Thatcher,,Write-in,1,0,1,0,0
+Graham,Councilmember,Town of Pima,,Teresa Bailey,373,74,235,64,0
+Graham,Councilmember,Town of Pima,,Brian Paull,395,84,239,72,0
+Graham,Councilmember,Town of Pima,,Write-in,2,0,2,0,0
